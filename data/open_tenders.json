@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-28T14:22:33.603960+00:00",
+ "last_run": "2026-11-29T14:25:29.407851+00:00",
  "tenders": {
   "ocds-h6vhtk-06f452": {
    "title": "UK DTE Projects (various upcoming)",
@@ -4991,23 +4991,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/112299-2026",
    "first_seen": "2026-10-28"
   },
-  "ocds-h6vhtk-06d833": {
-   "title": "Group Medical Insurance for Country-Based Staff (and qualified dependents) of British High Commission in Colombo (Sri Lanka)",
-   "buyer": "Foreign, Commonwealth and Development Office",
-   "value": 190000,
-   "deadline": "2026-11-28T17:00:00+00:00",
-   "published": "2026-10-28T06:32:13+00:00",
-   "category": "",
-   "cpv_codes": [
-    "66512220"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "Foreign, Commonwealth and Development Office (FCDO) intend to identify a competent insurance agency to provide a Group Medical Insurance Policy cover for Country-Based Staff (and their qualified dependents) of British High Commission in  Colombo (Sri Lanka). \nThe contract will be for a period of Three (3) years starting from 1st April 2027 till 31st March 2028, with a provision to further extension for Two (2) more years on (1+1 basis) subject to satisfactory performance by the selected supplier and continuous business requirement at BHC Colombo.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/101805-2026",
-   "first_seen": "2026-10-29"
-  },
   "ocds-h6vhtk-077b1d": {
    "title": "Provision of Pest Control Services",
    "buyer": "Simply Serve Ltd",
@@ -8628,23 +8611,6 @@
    "region": "South East",
    "summary": "MRC Harwell is seeking to replace the existing autoclave with the supply, installation and acceptance of a self-steaming generating autoclave",
    "link": "https://www.find-tender.service.gov.uk/Notice/103995-2026",
-   "first_seen": "2026-11-04"
-  },
-  "ocds-h6vhtk-07962b": {
-   "title": "Supply of Aluminium Sulphate",
-   "buyer": "YORKSHIRE WATER SERVICES LIMITED",
-   "value": 28600000,
-   "deadline": "2026-11-28T23:59:00+00:00",
-   "published": "2026-11-03T12:41:30+00:00",
-   "category": "",
-   "cpv_codes": [
-    "24313123"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "Yorkshire and the Humber",
-   "summary": "Three plus three year extension option for the Supply of Aluminium Sulphate\n•\tThe objective of this Procurement Process is to establish an agreement for the delivery of Aluminium Sulphate used for Clean sites.\n•\tThis framework agreement is envisaged to be the primary route for selecting suppliers for the delivery of the Aluminium Sulphate used for the sites in scope for the duration of the agreement.\n•\tYorkshire Water are seeking the supply of Aluminium Sulphate from supplier(s) covering 12 clean sites in the Yorkshire area.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/104200-2026",
    "first_seen": "2026-11-04"
   },
   "ocds-h6vhtk-07962c": {
@@ -17900,7 +17866,7 @@
    "buyer": "Natural England",
    "value": 49500,
    "deadline": "2026-12-04T17:00:00+00:00",
-   "published": "2026-11-12T14:33:50+00:00",
+   "published": "2026-11-29T07:26:03+00:00",
    "category": "",
    "cpv_codes": [
     "71420000",
@@ -17910,7 +17876,7 @@
    "status": "active",
    "region": "Not stated",
    "summary": "This contract will investigate how nature recovery can be effectively integrated into Spatial Development Strategies (SDS) in line with Land Use Framework principles and carried through into subsequent planning, investment and delivery. The project will develop and test a practical, evidence-based resource that helps those preparing and applying the SDS recognise and integrate nature recovery from the outset,  including its contribution to wider strategic priorities.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/107602-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/112829-2026",
    "first_seen": "2026-11-13"
   },
   "ocds-h6vhtk-07bab0": {
@@ -28121,7 +28087,7 @@
    "buyer": "Swanage Town Council",
    "value": 475000,
    "deadline": "2027-01-08T12:00:00+00:00",
-   "published": "2026-11-23T17:21:13+00:00",
+   "published": "2026-11-28T18:15:01+00:00",
    "category": "",
    "cpv_codes": [
     "90911000"
@@ -28129,8 +28095,8 @@
    "type": "services",
    "status": "active",
    "region": "South West",
-   "summary": "The Council invites response to this Invitation to Tender (ITT) from suitably qualified suppliers (\"Suppliers\") for the provision of cleaning services to the Council's public toilets.\nThe key objective of the Tender is to appoint a competent supplier to provide high-quality cleaning services to the Council's public toilets to provide a positive image of the area, both for the local community as well as visitors.\nThe public toilets in Swanage provide a vital community asset to an area that has a wide range of community-related attractions and events incorporating sporting, leisure, heritage and cultural activities in addition to its reputation as the 'Queen of English seaside towns'. \nThe current contract commenced on 4 April 2022.\nThe Tender is for the delivery of the Public Toilet cleanin",
-   "link": "https://www.find-tender.service.gov.uk/Notice/110807-2026",
+   "summary": "The Council invites response to this Invitation to Tender (ITT) from suitably qualified suppliers (\"Suppliers\") for the provision of cleaning services to the Council's public toilets.\nThe key objective of the Tender is to appoint a competent supplier to provide high-quality cleaning services to the Council's public toilets to provide a positive image of the area, both for the local community as well as visitors.\nThe public toilets in Swanage provide a vital community asset to an area that has a wide range of community-related attractions and events incorporating sporting, leisure, heritage and cultural activities in addition to its reputation as the 'Queen of English seaside towns'.\nThe current contract commenced on 4 April 2022.\nThe Tender is for the delivery of the Public Toilet cleaning",
+   "link": "https://www.find-tender.service.gov.uk/Notice/112827-2026",
    "first_seen": "2026-11-24"
   },
   "ocds-h6vhtk-07c1cb": {
@@ -32395,24 +32361,6 @@
    "region": "Wales",
    "summary": "We are currently seeking Subject Experts for specific subjects to work as part of our annual monitoring process, specifically focusing on National Qualifications in Wales, specifically GCSEs and A levels",
    "link": "https://www.find-tender.service.gov.uk/Notice/112562-2026",
-   "first_seen": "2026-11-27"
-  },
-  "ocds-h6vhtk-07c5ad": {
-   "title": "Outsourcing of Nous and General MRI Services",
-   "buyer": "Swansea Bay University Health Board",
-   "value": null,
-   "deadline": "2026-11-28T16:00:00+00:00",
-   "published": "2026-11-27T12:41:37+00:00",
-   "category": "Medical imaging services",
-   "cpv_codes": [
-    "85150000",
-    "85150000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Wales",
-   "summary": "Outsourcing of NOUS and General MRI Services",
-   "link": "https://www.find-tender.service.gov.uk/Notice/112566-2026",
    "first_seen": "2026-11-27"
   },
   "ocds-h6vhtk-07c5ae": {

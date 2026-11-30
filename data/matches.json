@@ -1,6 +1,58 @@
 {
- "updated": "2026-11-29T14:25:29.407851+00:00",
+ "updated": "2026-11-30T17:11:42.996122+00:00",
  "tenders": [
+  {
+   "title": "Independent Evaluation of the FIND Programme",
+   "buyer": "Barts Health NHS Trust",
+   "region": "London",
+   "value": 150000.0,
+   "deadline": "2027-01-04T12:00:00+00:00",
+   "first_seen": "2026-11-30",
+   "category": "",
+   "score": 7,
+   "why": "Evaluation consultancy, \"value for money\" in summary, \"evaluation\" in title",
+   "summary": "The FIND tender is for an independent evaluation of the FIND Programme across North East London. The programme uses a data-driven algorithm to identify patients at risk of kidney failure (and later other conditions) so they can receive earlier intervention and treatment. The procurement is seeking an external organisation to assess the programme's impact, outcomes, implementation and value for money over a three-year period",
+   "link": "https://www.find-tender.service.gov.uk/Notice/113169-2026"
+  },
+  {
+   "title": "UKRI-6285 - Transport Innovation–Monitoring and Evaluation Programme",
+   "buyer": "UK Research & Innovation (UKRI)",
+   "region": "Not stated",
+   "value": 181000.0,
+   "deadline": "2027-01-11T12:00:00+00:00",
+   "first_seen": "2026-11-30",
+   "category": "",
+   "score": 6,
+   "why": "Evaluation consultancy, \"evaluation\" in title",
+   "summary": "UKRI seeks to appoint a supplier to conduct impact monitoring and evaluation of 3 programmes within the Transport portfolio of the Department for Transport.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/113108-2026"
+  },
+  {
+   "title": "FLARE India Hospitality Consultant - Toolkits, Dissemination & Onboarding",
+   "buyer": "Waste & Resources Action Programme",
+   "region": "Not stated",
+   "value": null,
+   "deadline": "2026-12-07T23:45:00+00:00",
+   "first_seen": "2026-11-30",
+   "category": "",
+   "score": 3,
+   "why": "Business and management consultancy",
+   "summary": "As part of a three-year programme to reduce food loss and waste in India, WRAP and its subsidiary IFWC will engage extensively with the hospitality sector — hotels, restaurants, event spaces and catering outfits — to map key food waste hotspots and implement reduction strategies. \nAs part of this work, we are looking to engage an organisation with a strong network across India’s hospitality sector to: (a) support WRAP in developing a suite of food waste reduction toolkits, based on the technical content and findings that WRAP will provide from its diagnostic assessments at 10 hospitality sites; (b) disseminate the toolkits and programme to 5,000 hospitality businesses, including hotels, restaurants, catering companies, event spaces and wedding venues primarily via hotel and hospitality ass",
+   "link": "https://www.find-tender.service.gov.uk/Notice/112883-2026"
+  },
+  {
+   "title": "PL26.152- LCC- Digital Transformation Specialist (DTS)",
+   "buyer": "Lincolnshire County Council",
+   "region": "East Midlands",
+   "value": null,
+   "deadline": "2027-01-15T17:00:00+00:00",
+   "first_seen": "2026-11-30",
+   "category": "",
+   "score": 3,
+   "why": "General management consultancy",
+   "summary": "Provision of three Digital Transformation Specialists (DTSs) to support delivery of the Made Smarter East Midlands Programme across Greater Lincolnshire, Leicestershire and Northamptonshire. The service will provide specialist support to manufacturing SMEs through business engagement, digital road mapping, account management and referrals into programme interventions, including grants, leadership, training and Industrial Digital Technology Advice (IDTA) support. The contract is for an initial period of 12 months commencing 1 April 2027, with an option to extend for a further 12 months",
+   "link": "https://www.find-tender.service.gov.uk/Notice/113122-2026"
+  },
   {
    "title": "Station Hall Evaluation Services",
    "buyer": "Science Museum Group",
@@ -444,19 +496,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/109374-2026"
   },
   {
-   "title": "CBC-2198-T-SM Infrastructure Delivery Plan",
-   "buyer": "Central Bedfordshire Council",
-   "region": "East of England",
-   "value": 90000,
-   "deadline": "2026-12-02T10:00:00+00:00",
-   "first_seen": "2026-11-16",
-   "category": "",
-   "score": 3,
-   "why": "Urban planning",
-   "summary": "Central Bedfordshire Council is seeking to appoint suitably qualified consultants to prepare a comprehensive Infrastructure Delivery Plan (IDP) to support the new Local Plan for Central Bedfordshire which covers the period 2025-2050\nThe Council will provide as much support and information as it can to help guide you through the quotation process. Questions asked together with the response, will be made available to all tenderers, to ensure a fair and consistent approach to all. \nIf there is anything you are not sure about or need clarification on, please use the Correspondence facility within the In-tend electronic tendering system. Last date for receiving questions on the In-Tend system: 25th December 2026\nCompleted Quotations and attachments should be submitted electronically by the due ",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108385-2026"
-  },
-  {
    "title": "Framework for Student Recruitment Outreach and Marketing Services for NCG",
    "buyer": "NCG",
    "region": "Not stated",
@@ -624,32 +663,6 @@
    "why": "\"value for money\" in summary",
    "summary": "ICRIR wishes to establish a call-off framework/contract for the provision of independent external workplace mediation and conflict resolution services. The service will provide access to suitably qualified and experienced mediators to support the early resolution of workplace disputes, employee relations issues and conflict situations. The arrangement will operate on an as-required basis with no guarantee of work, enabling the organisation to access specialist mediation expertise only when required. The contract will support positive employee relations outcomes, reduce the risk of escalation into formal procedures, and provide value for money through a flexible, demand-led service model.",
    "link": "https://www.find-tender.service.gov.uk/Notice/104732-2026"
-  },
-  {
-   "title": "ITT - Security Turnstiles, Roller Shutters, Automatic Doors & Access Control Maintenance Service",
-   "buyer": "New College Swindon",
-   "region": "Not stated",
-   "value": 80000.0,
-   "deadline": "2026-12-02T10:00:00+00:00",
-   "first_seen": "2026-11-04",
-   "category": "",
-   "score": 1,
-   "why": "\"value for money\" in summary",
-   "summary": "New College Swindon is seeking to appoint a suitably qualified and experienced contractor to provide planned preventative maintenance (PPM), reactive repairs and emergency call-out support for security turnstiles, roller shutters, automatic doors and associated access control systems across its North Star and Queens Drive campuses. The contract includes routine servicing, statutory compliance activities, fault diagnosis, repairs, reporting and emergency response support for approximately 60 assets.\nThe contract term is four (4) years, with an estimated value of approximately £80,000 excluding VAT over the contract period. Suppliers will be required to attend a mandatory site visit and demonstrate relevant experience, technical competence and value for money. Full details are contained with",
-   "link": "https://www.find-tender.service.gov.uk/Notice/104263-2026"
-  },
-  {
-   "title": "Partners in Care and Health – External Evaluation of the Continuous Improvement Programme 2026-29",
-   "buyer": "Improvement and Development Agency for Local Government (IDeA)",
-   "region": "Not stated",
-   "value": 125000.0,
-   "deadline": "2026-12-02T17:00:00+00:00",
-   "first_seen": "2026-10-27",
-   "category": "",
-   "score": 3,
-   "why": "\"evaluation\" in title",
-   "summary": "Design and delivery of the evaluation of the Continuous Improvement Programme 2026-29, a grant funded programme commissioned by the Department of Health and Social Care to deliver improvement support to councils and systems that provide adult social care services.\nThe project will be delivered over the lifespan of the programme, requiring the design of the evaluation methodology in Year 1 and consequent undertaking of the evaluation in Years 2 and 3. The focus will be on capturing and assessing the value and impact of the programme, in line with contractual requirements specified in the grant funding terms and conditions.\nIn delivery of the External Evaluation project, PCH will require the following objectives to be delivered:\nPriority Objectives\n•\tTo develop and implement a robust and tra",
-   "link": "https://www.find-tender.service.gov.uk/Notice/101289-2026"
   },
   {
    "title": "Burnley Canalside Conservation Area Appraisal, Masterplan and Design Guide",

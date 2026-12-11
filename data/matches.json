@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-10T21:04:00.707875+00:00",
+ "updated": "2026-12-11T22:10:28.217047+00:00",
  "tenders": [
+  {
+   "title": "FTS061 Technical Accounting Advice and Support Framework",
+   "buyer": "Highlands and Islands Enterprise",
+   "region": "Scotland",
+   "value": 200000,
+   "deadline": "2027-01-26T12:00:00+00:00",
+   "first_seen": "2026-12-11",
+   "category": "Accounting, auditing and fiscal services",
+   "score": 3,
+   "why": "Financial consultancy",
+   "summary": "HIE is looking to procure a supplier to supplement our internal knowledge with specialist technical accounting advice and, when needed, get on-site support in Inverness to prepare and review HIE’s annual accounts.\nAlthough HIE will be the primary user, the Framework will also be available for use by:\n· Wave Energy Scotland Limited (WES)\n· Orkney Research Innovation Campus  LLP (ORIC)\n· HIE Caithness and Sutherland\n· HIE Orkney\n· HIE Ventures Ltd (HIEVL)\n· Cairngorm Mountain (Scotland) Ltd (CMSL)\n· any other Contracting Authority wholly or partly under the control of, or funded by HIE, at any point during the term of this Framework (subject to case-by-case approval by HIE).\nThe Framework will be non-exclusive, HIE reserves the right, in certain circumstances, to procure services out with th",
+   "link": "https://www.find-tender.service.gov.uk/Notice/117434-2026"
+  },
+  {
+   "title": "North Wales Fire and Rescue Service M&E Designs for High Occupancy Station Decarbonisation",
+   "buyer": "North Wales Fire and Rescue Service",
+   "region": "Wales",
+   "value": 29999.0,
+   "deadline": "2027-01-15T17:00:00+00:00",
+   "first_seen": "2026-12-11",
+   "category": "",
+   "score": 3,
+   "why": "\"decarbonisation\" in title",
+   "summary": "North Wales Fire and Rescue Service is seeking a suitably qualified Mechanical and \nElectrical Engineering Design Consultant to develop complete, coordinated RIBA Stage \n4 technical design packages across five high-occupancy operational fire stations: \nDeeside, Caernarfon, Colwyn Bay, Holyhead, and Dolgellau.\nThe objective of this commission is to produce unambiguous, tender-ready technical \ndocumentation for each station that enables NWFRS to proceed directly to a\ncompetitive capital works tender without further design development.\n***Please note that Station plans can be requested under NDA following site visits***",
+   "link": "https://www.find-tender.service.gov.uk/Notice/117636-2026"
+  },
+  {
+   "title": "External Audit Services for ELA Multi-Academy Trust",
+   "buyer": "EASTERN LEARNING ALLIANCE",
+   "region": "North East",
+   "value": 350000,
+   "deadline": "2027-01-29T23:59:59+00:00",
+   "first_seen": "2026-12-11",
+   "category": "",
+   "score": 1,
+   "why": "\"value for money\" in summary",
+   "summary": "Eastern Learning Alliance (ELA) invites tenders for the provision of external audit services. ELA is a Multi-Academy Trust operating across Cambridgeshire and Norfolk and comprises 9 schools and a Limited Company (ELA Active Ltd) that runs 3 commercial sports centres. One of the 9 schools (Mayfield Primary School) joined ELA on 1 November 2026, and so this will be the first financial year that it is part of the Trust.\nSubject to satisfactory performance in terms of quality, compliance and value for money, ELA intends to award a contract for an initial 3-year period, with annual performance reviews and the possibility of a further 2-year extension. We will re-tender for external auditors after a maximum 5-year term. The first year of the term will be for the financial year ending 31 August ",
+   "link": "https://www.find-tender.service.gov.uk/Notice/117776-2026"
+  },
   {
    "title": "T26-189HCO Feasibility Study for Community Centre Provision",
    "buyer": "Derry City and Strabane District Council",
@@ -51,7 +90,7 @@
    "score": 1,
    "why": "\"value for money\" in summary",
    "summary": "North East Lincolnshire Council is preparing for the re-procurement of its waste disposal contract and requires Consultant support to inform market engagement, options assessment, procurement documentation, evaluation, award and mobilisation. The appointment is intended to support continuity of statutory waste disposal services, provide technical assurance at key decision points, and ensure that the future procurement is evidence-based, deliverable, affordable and capable of achieving the Authority's intended service, environmental and value for money outcomes.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/116517-2026"
+   "link": "https://www.find-tender.service.gov.uk/Notice/117669-2026"
   },
   {
    "title": "Multi-Agency Community Safety Intelligence and Analytical Services",

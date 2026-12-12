@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-11T22:10:28.217047+00:00",
+ "last_run": "2026-12-12T20:54:30.713017+00:00",
  "tenders": {
   "ocds-h6vhtk-06f452": {
    "title": "UK DTE Projects (various upcoming)",
@@ -4985,25 +4985,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/105526-2026",
    "first_seen": "2026-11-07"
   },
-  "ocds-h6vhtk-0783ae": {
-   "title": "Refurbishment and Associated Building Works Framework",
-   "buyer": "West Yorkshire Fire and Rescue Service",
-   "value": 40000000,
-   "deadline": "2026-12-12T12:00:00+00:00",
-   "published": "2026-11-06T10:53:47+00:00",
-   "category": "",
-   "cpv_codes": [
-    "45453100",
-    "45453100",
-    "45453100"
-   ],
-   "type": "works",
-   "status": "active",
-   "region": "Yorkshire and the Humber",
-   "summary": "West Yorkshire Fire and Rescue Service (WYFRS) would like to establish a multi-supplier Open framework for the delivery of refurbishment and associated building works across its estate. The proposed framework will include other Fire and Rescue Services within the Yorkshire and Humberside region, promoting regional collaboration. Bidders can apply for one or all FRS’s. WYFRS are acting as lead contracting authority, and FRS’s named on the framework will be:-\n•\tWest Yorkshire Fire and Rescue Service.\n•\tHumberside Fire and Rescue Service.\n•\tSouth Yorkshire Fire and Rescue Service.\nWe are aiming to award local contractors on the framework and are encouraging SME’s to tender for the value lots available. As such all bidders must have a registered office within the Yorkshire and Humberside regio",
-   "link": "https://www.find-tender.service.gov.uk/Notice/105582-2026",
-   "first_seen": "2026-11-07"
-  },
   "ocds-h6vhtk-07b62b": {
    "title": "PROVISION OF CM METERING AUDIT & TEST ASSURANCE SERVICES",
    "buyer": "Low Carbon Contracts Company",
@@ -5177,23 +5158,6 @@
    "region": "Yorkshire and the Humber",
    "summary": "The Sheffield College is seeking to establish a multi-supplier framework agreement for the provision of temporary agency workers and recruitment services across a range of academic, curriculum support, business support, technical, professional and specialist roles.\nThe framework will provide a compliant route for the engagement of temporary agency workers and the recruitment of permanent and fixed-term employees where required. Services may include temporary staffing, permanent recruitment, executive search, candidate sourcing, advertising, screening, safeguarding checks and associated recruitment support services.\nThe framework is anticipated to commence on 1st April 2027 for an initial period of two (2) years, with the option to extend for up to a further twenty-four (24) months at the C",
    "link": "https://www.find-tender.service.gov.uk/Notice/105654-2026",
-   "first_seen": "2026-11-07"
-  },
-  "ocds-h6vhtk-07b65c": {
-   "title": "Tender for building improvement works at The Ryefields Centre, Ross-On-Wye",
-   "buyer": "Herefordshire Council",
-   "value": 1500000,
-   "deadline": "2026-12-11T23:59:00+00:00",
-   "published": "2026-11-11T08:49:18+00:00",
-   "category": "",
-   "cpv_codes": [
-    "45000000"
-   ],
-   "type": "works",
-   "status": "active",
-   "region": "West Midlands",
-   "summary": "Herefordshire Council is seeking to appoint a suitably qualified and experienced contractor to deliver improvement and refurbishment works at the Ryefield Centre, Ross on Wye. The project will support the provision of additional educational accommodation for pupils with additional educational needs.\nThe works include, but are not limited to:\nReplacement of existing pitched and flat roof systems.\nReplacement of external windows.\nDamp remediation and associated building fabric repairs.\nLocalised refurbishment and adaptation of part of the existing accommodation to create facilities for an additional educational needs school.\nAssociated mechanical, electrical, fire safety, drainage and building works required to deliver a fully operational education facility.\nContractor-designed elements as i",
-   "link": "https://www.find-tender.service.gov.uk/Notice/106921-2026",
    "first_seen": "2026-11-07"
   },
   "ocds-h6vhtk-07b667": {
@@ -6535,24 +6499,6 @@
    "region": "Scotland",
    "summary": "The Scottish Government is seeking a Service Provider to provide a demand led service to engage with children (aged 12-15) to seek their views to support them to exercise their rights under the Education (Additional Support for Learning Act) 2004 (as amended) (the 2004 Act).",
    "link": "https://www.find-tender.service.gov.uk/Notice/107250-2026",
-   "first_seen": "2026-11-12"
-  },
-  "ocds-h6vhtk-07b9fc": {
-   "title": "2026 WS3200788718 Software Resellers",
-   "buyer": "Anglian Water Services Limited",
-   "value": 15000000,
-   "deadline": "2026-12-11T23:00:00+00:00",
-   "published": "2026-11-11T16:35:35+00:00",
-   "category": "",
-   "cpv_codes": [
-    "72000000",
-    "48700000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "East of England",
-   "summary": "Procurement of Primary Software License Resellers. To be able to work and assist Anglian Water Services (AWS) with the IT Licence procurement services, Software audit advisory services, IT Software Product and Licence advisory services and Software Support & Maintenance renewals.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/107277-2026",
    "first_seen": "2026-11-12"
   },
   "ocds-h6vhtk-07ba01": {
@@ -8689,23 +8635,6 @@
    "region": "West Midlands",
    "summary": "The Police and Crime Commissioner for Warwickshire invites tenders for the provision of Vehicle Recovery Services to Warwickshire Police. Warwickshire Police requires a comprehensive vehicle recovery service to support operational policing activities across the county, including the recovery, removal, transportation, storage, release and disposal of vehicles and associated property, together with related administration and contract management services. The service is required to ensure that vehicles which are illegally, dangerously or obstructively parked, have broken down, are collision damaged, abandoned, stolen or otherwise require police intervention can be removed, recovered, stored and processed safely and efficiently.\nThe service must also provide for the recovery, storage and proce",
    "link": "https://www.find-tender.service.gov.uk/Notice/108461-2026",
-   "first_seen": "2026-11-16"
-  },
-  "ocds-h6vhtk-07bcb6": {
-   "title": "Post Office Branch - Ferndale",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-11T23:59:59+00:00",
-   "published": "2026-11-16T13:12:58+00:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "South East",
-   "summary": "Post Office Ltd is looking for a successful retailer to incorporate a Post Office Main into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Main branch - a dedicated Post Office area, a full range of services. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £12,500 - £16,000 per annum.\nFurther information can be found at: https://runapostoffice.co.uk/branch/ferndale-post-office-new-milton-bh25-5ey?search_term=BH25 5EY",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108462-2026",
    "first_seen": "2026-11-16"
   },
   "ocds-h6vhtk-07bcb8": {
@@ -18605,25 +18534,6 @@
    "region": "Northern Ireland",
    "summary": "The Northern Ireland Housing Executive has a requirement to establish a Framework Agreement for the supply and delivery of internal doors.",
    "link": "https://www.find-tender.service.gov.uk/Notice/112554-2026",
-   "first_seen": "2026-11-27"
-  },
-  "ocds-h6vhtk-07c5a4": {
-   "title": "FLARE India Hospitality Consultant - Diagnostic Assessments & Implementation Pilots",
-   "buyer": "Waste & Resources Action Programme",
-   "value": null,
-   "deadline": "2026-12-11T23:45:00+00:00",
-   "published": "2026-11-27T12:28:08+00:00",
-   "category": "",
-   "cpv_codes": [
-    "79400000",
-    "73200000",
-    "90700000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "As part of a three-year programme to reduce food loss and waste in India, WRAP and its subsidiary IFWC will engage extensively with the hospitality sector — hotels, restaurants, events spaces, and catering outfits — to map key food waste hotspots and implement reduction strategies. \nAs part of this work, we are looking to engage an organisation or individual to deliver diagnostic pilots at 10 sites, using the IFWC hotspot mapping methodology, across a representative spread of hospitality segments (e.g. hotel groups, SME hotels, catering, banqueting/events, and sports & leisure).\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.delta-esourcing.com/tenders/UK-UK-Banbury:-Business-and-management-consultancy-and-related-services./THMP77GDB2\nTo res",
-   "link": "https://www.find-tender.service.gov.uk/Notice/112556-2026",
    "first_seen": "2026-11-27"
   },
   "ocds-h6vhtk-07c5a8": {
@@ -31826,6 +31736,23 @@
    "summary": "Bury Council is establishing a multi-provider framework for Specialist and Complex Short Breaks for children and young people with special educational needs and disabilities (SEND).\nThe services are for children and young people aged 17 and under who live in Bury and have a permanent or substantial disability, a chronic life-limiting condition, or a life-threatening or terminal illness. Access follows a statutory Social Worker needs assessment. The Council's Disability Resource Panel sets each child's package of support, including the staffing ratio.\nThe framework has two lots. Lot 1 is community-based social opportunities activity, respite and transition services, delivered through Ofsted registered provision. Lot 2 is specialist home care, delivered by Care Quality Commission (CQC) regis",
    "link": "https://www.find-tender.service.gov.uk/Notice/117869-2026",
    "first_seen": "2026-12-11"
+  },
+  "ocds-h6vhtk-07d11f": {
+   "title": "Maldon Town Council - Grounds Maintenance and Floral Displays Contract 2027-2030",
+   "buyer": "Maldon Town Council",
+   "value": 315000,
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "published": "2026-12-12T15:37:13+00:00",
+   "category": "",
+   "cpv_codes": [
+    "77314000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "East of England",
+   "summary": "Maldon Town Council invites tenders from suitably qualified and experienced contractors for the provision of grounds maintenance and floral display services within Maldon, Essex.\nThe contract will commence on 1 April 2027 for an initial period of three years, ending on 31 March 2030, with the option to extend by up to a further two years, subject to satisfactory performance and mutual agreement.\nThe services include:\n- Grounds maintenance of three closed churchyards, two public gardens, four allotment sites and various open spaces.\n- Grass cutting, hedge cutting, shrub and flower bed maintenance and other associated grounds maintenance activities.\n- Provision, planting, installation, watering, maintenance and seasonal removal of summer and autumn/winter floral displays, including hanging b",
+   "link": "https://www.find-tender.service.gov.uk/Notice/117878-2026",
+   "first_seen": "2026-12-12"
   }
  }
 }

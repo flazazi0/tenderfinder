@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-12T20:54:30.713017+00:00",
+ "last_run": "2026-12-13T20:06:40.395938+00:00",
  "tenders": {
   "ocds-h6vhtk-06f452": {
    "title": "UK DTE Projects (various upcoming)",
@@ -8178,23 +8178,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/108262-2026",
    "first_seen": "2026-11-16"
   },
-  "ocds-h6vhtk-07bc3d": {
-   "title": "ITT for Exam Venue Hire Services for South Africa",
-   "buyer": "British Council",
-   "value": 170000.0,
-   "deadline": "2026-12-12T23:59:00+00:00",
-   "published": "2026-11-16T08:55:46+00:00",
-   "category": "",
-   "cpv_codes": [
-    "55100000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "The British Council Exams conducts IELTS exams across South Africa. We require exam venues in the category of schools, colleges, institute and /universities, in the enlisted cities / locations. If your venue is in these areas, you are requested to submit a response",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108269-2026",
-   "first_seen": "2026-11-16"
-  },
   "ocds-h6vhtk-07bc41": {
    "title": "Water Hygiene Monitoring Services",
    "buyer": "Eastbourne Borough Council",
@@ -9637,24 +9620,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/108802-2026",
    "first_seen": "2026-11-19"
   },
-  "ocds-h6vhtk-07bd77": {
-   "title": "NorTMS External Audit",
-   "buyer": "Transport for the North",
-   "value": null,
-   "deadline": "2026-12-12T23:59:00+00:00",
-   "published": "2026-11-17T11:04:49+00:00",
-   "category": "",
-   "cpv_codes": [
-    "72800000",
-    "79212000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "North West",
-   "summary": "Transport for the North (TfN) has a requirement for audits as required of the Northern Transport Modelling System (NorTMS), a Cube-based VDM with a focus on intercity rail in the North of England. The audits will be required on a call-off basis when a stable model release becomes available or to cover specific models and releases. After each audit the supplier will be expected to provide an audit report with recommendations for areas requiring improvement. This contract will run for up to three years, with a decision point at the end of each year subject to TfN funding and supplier performance. Within each year the contract will operate on a call-off basis. This commission has a total value of £100,000 per year, however there is no commitment on a minimum spend.\nTfN requires a supplier who",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108812-2026",
-   "first_seen": "2026-11-19"
-  },
   "ocds-h6vhtk-07bd7b": {
    "title": "National Resilience Wales Modular Building",
    "buyer": "South Wales Fire and Rescue Service",
@@ -10025,7 +9990,7 @@
    "buyer": "East Coast College",
    "value": null,
    "deadline": "2026-12-22T12:00:00+00:00",
-   "published": "2026-11-17T17:06:08+00:00",
+   "published": "2026-12-12T21:00:42+00:00",
    "category": "",
    "cpv_codes": [
     "39000000"
@@ -10034,7 +9999,7 @@
    "status": "active",
    "region": "East of England",
    "summary": "Supply  and delivery of loose classroom, office and breakout furniture for a new main building at East Coast College's Great Yarmouth campus which is currently under construction NR31 0ED.  Value ca £500,000 incl VAT.  Delivery of furniture  31 May to 9 June 2027.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/109039-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/117879-2026",
    "first_seen": "2026-11-19"
   },
   "ocds-h6vhtk-07be02": {
@@ -31753,6 +31718,25 @@
    "summary": "Maldon Town Council invites tenders from suitably qualified and experienced contractors for the provision of grounds maintenance and floral display services within Maldon, Essex.\nThe contract will commence on 1 April 2027 for an initial period of three years, ending on 31 March 2030, with the option to extend by up to a further two years, subject to satisfactory performance and mutual agreement.\nThe services include:\n- Grounds maintenance of three closed churchyards, two public gardens, four allotment sites and various open spaces.\n- Grass cutting, hedge cutting, shrub and flower bed maintenance and other associated grounds maintenance activities.\n- Provision, planting, installation, watering, maintenance and seasonal removal of summer and autumn/winter floral displays, including hanging b",
    "link": "https://www.find-tender.service.gov.uk/Notice/117878-2026",
    "first_seen": "2026-12-12"
+  },
+  "ocds-h6vhtk-06a2e2": {
+   "title": "Healthy Homes Dorset 2027",
+   "buyer": "Dorset Council",
+   "value": 16000000,
+   "deadline": "2027-01-14T14:00:00+00:00",
+   "published": "2026-12-13T11:01:14+00:00",
+   "category": "",
+   "cpv_codes": [
+    "45232141",
+    "45321000",
+    "71314300"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "South West",
+   "summary": "The Healthy Homes Dorset (HHD) programme has provided advice to thousands of residents and improved hundreds of homes to help reduce illness, maintain independence, reduce costs and Carbon emissions and improve air quality, while supporting construction industry skills and jobs.\nThis contract will be for the delivery of the HHD programme from April 2026 for a proposed period of up to 4 years.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/117880-2026",
+   "first_seen": "2026-12-13"
   }
  }
 }

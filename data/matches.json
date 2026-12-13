@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:54:30.713017+00:00",
+ "updated": "2026-12-13T20:06:40.395938+00:00",
  "tenders": [
   {
    "title": "FTS061 Technical Accounting Advice and Support Framework",
@@ -600,19 +600,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/111412-2026"
   },
   {
-   "title": "ID 6541768 - DFE - INVEST NI - CLUSTER STRATEGY, LEADERSHIP AND SYSTEM-BUILDING PROGRAMME FOR PHOTONICS AND BIOTECH",
-   "buyer": "Invest Northern Ireland",
-   "region": "Northern Ireland",
-   "value": 240000,
-   "deadline": "2026-12-15T15:00:00+00:00",
-   "first_seen": "2026-11-21",
-   "category": "",
-   "score": 3,
-   "why": "Business and management consultancy",
-   "summary": "Invest Northern Ireland (Invest NI) (the Buyer) is the regional business development agency for Northern Ireland. Through the Enhanced Investment Zone (EIZ), Invest NI is investing in the development of innovation intensive clusters that can deliver long term productivity growth, attract private investment and anchor high value jobs. As part of this ambition, Invest NI is a Supplier to support the strategic development of the Photonics and Biotech and Life and Health Sciences emerging clusters. The Supplier must design and deliver a tailored, blended (in person and online) programme to strengthen strategic capability, leadership practice and international connectivity across the Photonics and Biotech clusters. Suppliers should refer to the Specification Schedule for full detail on the requ",
-   "link": "https://www.find-tender.service.gov.uk/Notice/109851-2026"
-  },
-  {
    "title": "Provision of Consultancy Services for the Development of a Hillingdon Circus Junction Movement and Public Realm Strategy",
    "buyer": "London Borough of Hillingdon",
    "region": "London",
@@ -624,45 +611,6 @@
    "why": "Feasibility study",
    "summary": "Hillingdon Circus is strategically located at the junction of Long Lane and the A40 Western Avenue, with Hillingdon Underground Station to the north and the Master Brewer development site occupying the land to the east of Long Lane, between the A40 and Freezeland Way.\nThe Circus functions as an important multimodal gateway, connecting strategic movement along the A40 with Underground, bus and coach services, alongside local walking and cycling routes. Long Lane forms an important north-south corridor, linking Ickenham and areas to the north of the A40 with Hillingdon, Uxbridge Road and neighbourhoods to the south, while also connecting local shops, schools and community facilities.\nHowever, this strong strategic connectivity is accompanied by highway-dominated infrastructure and complex tr",
    "link": "https://www.find-tender.service.gov.uk/Notice/110099-2026"
-  },
-  {
-   "title": "Tender 69/2026 - Mentoring Programme  “Empowering Business Through Artificial Intelligence (AI) Awareness”",
-   "buyer": "Newry, Mourne and Down District Council (NMD)",
-   "region": "Not stated",
-   "value": 90000.0,
-   "deadline": "2026-12-15T12:00:00+00:00",
-   "first_seen": "2026-11-19",
-   "category": "",
-   "score": 3,
-   "why": "Business and management consultancy",
-   "summary": "Newry Mourne and Down District Council (the Council), on behalf of the Newry Mourne and Down Local Economic Partnership (LEP), is seeking tenders from suitably experienced organisation(s) to undertake the delivery of a Mentoring Programme “Empowering Business Through AI Awareness”.\nThe appointed Contractor will be required to develop and deliver the Mentoring Programme “Empowering Business Through AI Awareness” to 50 eligible micro and small businesses from all sectors (excluding primary agriculture/forestry and fisheries).",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108853-2026"
-  },
-  {
-   "title": "Technology Enabled Care, Community Equipment and other associated services Strategic Diagnostic and Transformation Design Review",
-   "buyer": "Gloucestershire County Council",
-   "region": "South West",
-   "value": null,
-   "deadline": "2026-12-15T12:00:00+00:00",
-   "first_seen": "2026-11-19",
-   "category": "",
-   "score": 3,
-   "why": "General management consultancy",
-   "summary": "Gloucestershire County Council is seeking to appoint a suitably qualified and experienced consultancy provider to undertake a Strategic Diagnostic and Transformation Design Review of Community Equipment Services, including the Gloucestershire Equipment Loan Service (GELS), Technology Enabled Care (TEC), telecare, assistive technology, minor adaptations and associated services.  The review will assess current service arrangements, performance, demand, costs and outcomes, identify opportunities for improvement, integration and efficiencies, and develop evidence-based recommendations, future operating model options and a high-level transformation roadmap to inform future commissioning, investment and service delivery decisions.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/109373-2026"
-  },
-  {
-   "title": "ID 6541768 - DFE - INVEST NI - CLUSTER STRATEGY, LEADERSHIP AND SYSTEM-BUILDING PROGRAMME FOR PHOTONICS AND BIOTECH",
-   "buyer": "Invest Northern Ireland",
-   "region": "Northern Ireland",
-   "value": 240000,
-   "deadline": "2026-12-15T15:00:00+00:00",
-   "first_seen": "2026-11-19",
-   "category": "",
-   "score": 3,
-   "why": "Business and management consultancy",
-   "summary": "Invest Northern Ireland (Invest NI) (the Buyer) is the regional business development agency for Northern Ireland. Through the Enhanced Investment Zone (EIZ), Invest NI is investing in the development of innovation intensive clusters that can deliver long term productivity growth, attract private investment and anchor high value jobs. As part of this ambition, Invest NI is a Supplier to support the strategic development of the Photonics and Biotech and Life and Health Sciences emerging clusters. The Supplier must design and deliver a tailored, blended (in person and online) programme to strengthen strategic capability, leadership practice and international connectivity across the Photonics and Biotech clusters. Suppliers should refer to the Specification Schedule for full detail on the requ",
-   "link": "https://www.find-tender.service.gov.uk/Notice/109661-2026"
   },
   {
    "title": "Management Information System (MIS) for the Adult College",

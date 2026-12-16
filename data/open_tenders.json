@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16T01:24:29.778965+00:00",
+ "last_run": "2026-12-16T16:09:32.370491+00:00",
  "tenders": {
   "ocds-h6vhtk-06f452": {
    "title": "UK DTE Projects (various upcoming)",
@@ -620,40 +620,6 @@
    "region": "Not stated",
    "summary": "NHS Supply Chain intends to etablish a National Framework Agreement for the provision of Diagnostic and Capital Equipment and Related Accessories and Services.\nThe requirements have been divided into the following Lots:\nLot 1 – Diagnostic Imaging and Radiology \nLot 2 – Specialist Imaging Equipment\nLot 3 – Decontamination Capital Equipment \nLot 4 –  Radiotherapy  \nLot 5 – Endoscopic Imaging Equipment, Reusable Endoscopes and Robotics \nLot 6 – Internal Radiation Therapies \nLot 7 – Capital Medical Devices \nThe Authority intends to establish an eight (8) year Open Framework. This Tender Notice relates to the award of the first Framework under the Open Framework, which will have a term of three (3) years.\nThe Authority estimates that the total value of purchases under the first three (3) year F",
    "link": "https://www.find-tender.service.gov.uk/Notice/108075-2026",
-   "first_seen": "2026-10-08"
-  },
-  "ocds-h6vhtk-077b8b": {
-   "title": "PRO005084-Services-Framework-DNM Linear Monitor Installs",
-   "buyer": "United Utilities Water Limited",
-   "value": 25000000,
-   "deadline": "2026-12-16T14:00:00+00:00",
-   "published": "2026-09-29T08:28:30+01:00",
-   "category": "",
-   "cpv_codes": [
-    "71700000",
-    "32441200",
-    "38810000",
-    "48610000",
-    "50000000",
-    "50410000",
-    "50433000",
-    "51100000",
-    "51210000",
-    "51230000",
-    "51900000",
-    "71631440",
-    "72313000",
-    "72314000",
-    "72316000",
-    "72321000",
-    "90711500",
-    "90733100"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "North West",
-   "summary": "The purpose of this framework is to appoint three end-to-end delivery partners to support the continued deployment of battery-powered level monitoring across the wastewater network during the mid to late stages of AMP8. The programme is expected to deliver approximately 15,000 monitors through a phased rollout over an initial three-year term, with the option to extend for a further five years. In addition to level monitoring, the framework is intended to facilitate the deployment of a broader range of sensing technologies, including, but not limited to, flow, pressure, rainfall, water quality and asset condition monitoring. United Utilities (UU) requires suppliers capable of delivering robust, interoperable monitoring solutions that integrate seamlessly with existing telemetry systems, dat",
-   "link": "https://www.find-tender.service.gov.uk/Notice/091633-2026",
    "first_seen": "2026-10-08"
   },
   "ocds-h6vhtk-077ba3": {
@@ -1875,32 +1841,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/099557-2026",
    "first_seen": "2026-10-22"
   },
-  "ocds-h6vhtk-068746": {
-   "title": "Medical Electrodes, CTG Monitoring and Gels",
-   "buyer": "SUPPLY CHAIN COORDINATION LIMITED",
-   "value": 14000000,
-   "deadline": "2026-12-16T15:00:00+00:00",
-   "published": "2026-10-22T11:09:41+01:00",
-   "category": "",
-   "cpv_codes": [
-    "33140000",
-    "33121500",
-    "33123200",
-    "33121100",
-    "33124000",
-    "33124130",
-    "33123210",
-    "33195000",
-    "33140000",
-    "33124130"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "London",
-   "summary": "This framework is for Medical Electrodes, CTG monitoring and Gels including and not limited to those listed below. Precise quantities are unknown. It is anticipated that the initial expenditure under the Framework will be approximately £30,000,000 ex VAT in the first year of this Framework Agreement, however this is approximate only and the values may vary depending on the requirements of those bodies purchasing under the Framework Agreement. Estimated value over the total Framework Agreement term is approximately £140,000,000 ex VAT.\nThe intended Lot Structure for this procurement is set out as follows:\nLot 1 - Medical Electrodes, CTG Monitoring and Associated Products\nLot 2 - Ultrasound Gels, Conductive Gels and Associated Products\nThe Framework will be between the Authority and individu",
-   "link": "https://www.find-tender.service.gov.uk/Notice/099871-2026",
-   "first_seen": "2026-10-23"
-  },
   "ocds-h6vhtk-06b394": {
    "title": "Equals Trust - Provision of ICT Managed Services Stage 1",
    "buyer": "Equals Trust",
@@ -2063,244 +2003,6 @@
    "region": "South East",
    "summary": "For the supply of Education Recruitment Advertising, Marketing, Attraction and Student Recruitment Services",
    "link": "https://www.find-tender.service.gov.uk/Notice/100165-2026",
-   "first_seen": "2026-10-23"
-  },
-  "ocds-h6vhtk-066a54": {
-   "title": "In-Vitro Diagnostics, Point of Care Testing & Pathology Services Project_1717",
-   "buyer": "SUPPLY CHAIN COORDINATION LIMITED",
-   "value": 703101796,
-   "deadline": "2026-12-16T15:00:00+00:00",
-   "published": "2026-10-28T11:42:27+00:00",
-   "category": "",
-   "cpv_codes": [
-    "85111800",
-    "33127000",
-    "33124100",
-    "33124130",
-    "33124131",
-    "33140000",
-    "33141500",
-    "33141625",
-    "33186200",
-    "33192500",
-    "33696000",
-    "33696100",
-    "33696200",
-    "33696300",
-    "33696500",
-    "33698100",
-    "33790000",
-    "33793000",
-    "33900000",
-    "33910000",
-    "33930000",
-    "33931000",
-    "33932000",
-    "33933000",
-    "33936000",
-    "33937000",
-    "33944000",
-    "33945000",
-    "33946000",
-    "33947000",
-    "38434000",
-    "38434500",
-    "38434510",
-    "38434520",
-    "38434530",
-    "38434540",
-    "38434550",
-    "38434560",
-    "38434570",
-    "38434580",
-    "38435000",
-    "38436000",
-    "38436150",
-    "38436160",
-    "38436170",
-    "38436300",
-    "38436310",
-    "38436320",
-    "38437000",
-    "38437100",
-    "38437110",
-    "38437120",
-    "38500000",
-    "38520000",
-    "38544000",
-    "38540000",
-    "38911000",
-    "38912000",
-    "38950000",
-    "38951000",
-    "39180000",
-    "39181000",
-    "39711100",
-    "42122500",
-    "42513000",
-    "42513100",
-    "42513200",
-    "45215146",
-    "48180000",
-    "71900000",
-    "73111000",
-    "85111810",
-    "85111820",
-    "85145000",
-    "85111800",
-    "33127000",
-    "33124100",
-    "33124130",
-    "33124131",
-    "33140000",
-    "33141500",
-    "33141625",
-    "33186200",
-    "33192500",
-    "33696000",
-    "33696100",
-    "33696200",
-    "33696300",
-    "33696500",
-    "33698100",
-    "33790000",
-    "33793000",
-    "33900000",
-    "33910000",
-    "33930000",
-    "33931000",
-    "33932000",
-    "33933000",
-    "33936000",
-    "33937000",
-    "33944000",
-    "33945000",
-    "33946000",
-    "33947000",
-    "38434000",
-    "38434500",
-    "38434510",
-    "38434520",
-    "38434530",
-    "38434540",
-    "38434550",
-    "38434560",
-    "38434570",
-    "38434580",
-    "38435000",
-    "38436000",
-    "38436150",
-    "38436160",
-    "38436170",
-    "38436300",
-    "38436310",
-    "38436320",
-    "38437000",
-    "38437100",
-    "38437110",
-    "38437120",
-    "38500000",
-    "38520000",
-    "38544000",
-    "38540000",
-    "38911000",
-    "38912000",
-    "38950000",
-    "38951000",
-    "39180000",
-    "39181000",
-    "39711100",
-    "42122500",
-    "42513000",
-    "42513100",
-    "42513200",
-    "45215146",
-    "48180000",
-    "71900000",
-    "73111000",
-    "85111810",
-    "85111820",
-    "85145000",
-    "85111800",
-    "33127000",
-    "33124100",
-    "33124130",
-    "33124131",
-    "33140000",
-    "33141500",
-    "33141625",
-    "33186200",
-    "33192500",
-    "33696000",
-    "33696100",
-    "33696200",
-    "33696300",
-    "33696500",
-    "33698100",
-    "33790000",
-    "33793000",
-    "33900000",
-    "33910000",
-    "33930000",
-    "33931000",
-    "33932000",
-    "33933000",
-    "33936000",
-    "33937000",
-    "33944000",
-    "33945000",
-    "33946000",
-    "33947000",
-    "38434000",
-    "38434500",
-    "38434510",
-    "38434520",
-    "38434530",
-    "38434540",
-    "38434550",
-    "38434560",
-    "38434570",
-    "38434580",
-    "38435000",
-    "38436000",
-    "38436150",
-    "38436160",
-    "38436170",
-    "38436300",
-    "38436310",
-    "38436320",
-    "38437000",
-    "38437100",
-    "38437110",
-    "38437120",
-    "38500000",
-    "38520000",
-    "38544000",
-    "38540000",
-    "38911000",
-    "38912000",
-    "38950000",
-    "38951000",
-    "39180000",
-    "39181000",
-    "39711100",
-    "42122500",
-    "42513000",
-    "42513100",
-    "42513200",
-    "45215146",
-    "48180000",
-    "71900000",
-    "73111000",
-    "85111810",
-    "85111820",
-    "85145000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "NHS Supply Chain intends to launch a National Framework Agreement for the provision of In-Vitro Diagnostic Devices, Point of Care Testing Products & Related Pathology Services, this will include:\n- Pathology Managed Services\n- Reagent Rental Agreements\n- Pathology Software\n- Core Laboratory Equipment, Instruments & Consumables, to cover all pathology disciplines such as but not limited to Biochemistry, Microbiology, Immunology, Cellular Pathology, Virology, Haematology, Genomics & Molecular Testing and Reproductive Sciences\n- Point of Care Testing\n- Specimen Collection\n- Specimen Storage",
-   "link": "https://www.find-tender.service.gov.uk/Notice/101987-2026",
    "first_seen": "2026-10-23"
   },
   "ocds-h6vhtk-06f050": {
@@ -3837,23 +3539,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/103835-2026",
    "first_seen": "2026-11-03"
   },
-  "ocds-h6vhtk-06828a": {
-   "title": "Insurance brokerage and associated services III",
-   "buyer": "Yorkshire Purchasing Organisation",
-   "value": 10000000,
-   "deadline": "2026-12-16T14:00:00+00:00",
-   "published": "2026-12-08T09:08:59+00:00",
-   "category": "",
-   "cpv_codes": [
-    "66000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "YPO as the lead authority, together with collaborating authorities ESPO and NEPO, are seeking to establish a compliant route to market for the provision of insurance brokerage and associated services, for use across the whole public sector. YPO is managing this procurement process in accordance with the Procurement Act 2023. This is a service Framework being procured under the open procedure.\nThe aim of the solution is to provide high-quality insurance brokerage services to public sector organisations who often have complex liabilities and require specialised, high-capacity insurance products. YPO seeks to appoint brokers who have scope and capacity to provide all services and products that public sector contracting authorities may require.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/115878-2026",
-   "first_seen": "2026-11-03"
-  },
   "ocds-h6vhtk-068355": {
    "title": "CHIC Roofing Framework",
    "buyer": "Communities & Housing Investment Consortium Ltd (CHIC)",
@@ -4047,67 +3732,6 @@
    "region": "Not stated",
    "summary": "The East of England Service NHS Trust (“the Authority”) covers the six counties which make up the East of England – Bedfordshire, Cambridgeshire, Essex, Hertfordshire, Norfolk and Suffolk and provides a range of services, but is best known for the 999-emergency service.  Our dedicated and skilled staff work 365 days a year, 24 hours a day to make sure patients receive the best possible care.<br/> <br/>Our diverse area is spread over about 7,500 square miles and contains a mix of rural, coastal and urban areas – from Watford to Wisbech and Cromer to Canvey Island.  Our services are tailored to meet the needs of each community’s differing environmental and medical needs.<br/> <br/>The Authority employs more than 5,000 staff and 1,000 volunteers to deal with 1,384,547 emergency calls every ye",
    "link": "https://www.find-tender.service.gov.uk/Notice/104526-2026",
-   "first_seen": "2026-11-05"
-  },
-  "ocds-h6vhtk-065a37": {
-   "title": "Independent Learning Responses",
-   "buyer": "East of England NHS collaborative Procurement Hub",
-   "value": 20000000,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-04T10:31:03+00:00",
-   "category": "",
-   "cpv_codes": [
-    "71317200",
-    "71317210",
-    "79417000",
-    "79720000",
-    "85100000",
-    "71317200",
-    "71317210",
-    "79417000",
-    "79720000",
-    "85100000",
-    "71317200",
-    "71317210",
-    "79417000",
-    "79720000",
-    "85100000",
-    "71317200",
-    "71317210",
-    "79417000",
-    "79720000",
-    "85100000",
-    "71317200",
-    "71317210",
-    "79417000",
-    "79720000",
-    "85100000",
-    "71317200",
-    "71317210",
-    "79417000",
-    "79720000",
-    "85100000",
-    "71317200",
-    "71317210",
-    "79417000",
-    "79720000",
-    "85100000",
-    "71317200",
-    "71317210",
-    "79417000",
-    "79720000",
-    "85100000",
-    "71317200",
-    "71317210",
-    "79417000",
-    "79720000",
-    "85100000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "This procurement is required to modernise and strengthen the independent investigations supply market, to align with national expectations for learning responses. The proposed framework will be used by NHS England independent investigation teams, national commissioning teams and other authorised NHS commissioners who require independent, system‑based investigations or assurance/learning reviews.\nThe framework will be divided into Lots:\nLot 1. Specialist Advisor Role\nIncluding: \nLot 1a: Investigation Lead\nLot 1b: Specialist Clinical / Subject Matter Expert\nLot 1c: Systems Based Learning Response Expert Advisor \nLot 1d: Patient/Family Liaison\nLot 2: Quality Governance Review\nLot 3: Systems Based Learning Response (including patient safety incident investigation)\nLot 4: Thematic Review\nLot 5:",
-   "link": "https://www.find-tender.service.gov.uk/Notice/104535-2026",
    "first_seen": "2026-11-05"
   },
   "ocds-h6vhtk-07b315": {
@@ -4623,23 +4247,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/105526-2026",
    "first_seen": "2026-11-07"
   },
-  "ocds-h6vhtk-07b62b": {
-   "title": "PROVISION OF CM METERING AUDIT & TEST ASSURANCE SERVICES",
-   "buyer": "Low Carbon Contracts Company",
-   "value": 483953.0,
-   "deadline": "2026-12-16T14:00:00+00:00",
-   "published": "2026-11-06T10:55:14+00:00",
-   "category": "",
-   "cpv_codes": [
-    "71314000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "The Authority requires a suitable partner to provide technical assurance for metering, measurement, and related requirements under the Capacity Market (CM) Scheme. This will be for a period of 36 months (3 years) with an option for the Authority to extend the contract term by up to a maximum of 12 months.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.delta-esourcing.com/tenders/UK-UK-London:-Energy-and-related-services./CW9T55SY95\nTo respond to this opportunity, please click here: \nhttps://www.delta-esourcing.com/respond/CW9T55SY95",
-   "link": "https://www.find-tender.service.gov.uk/Notice/105584-2026",
-   "first_seen": "2026-11-07"
-  },
   "ocds-h6vhtk-07b631": {
    "title": "UKRI-7481 Downhole geophysical equipment for hydrogeological investigations",
    "buyer": "UK Research & Innovation (UKRI)",
@@ -4870,28 +4477,6 @@
    "region": "East of England",
    "summary": "London Luton Airport Operations Limited (“LLA”) is voluntarily advertising this opportunity through Find a Tender solely to enhance the profile and visibility of the opportunity. LLA does not consider to be subject to the Procurement Act 2023 and publication of this notice does not constitute an acceptance that the Procurement Act 2023 applies to LLA or to this procurement.\nThis tender is for an automated, scalable sales and analytics solution for Duty Free and terminal retail, integrating with multiple POS systems to provide accurate reporting and actionable insights.",
    "link": "https://www.find-tender.service.gov.uk/Notice/105838-2026",
-   "first_seen": "2026-11-07"
-  },
-  "ocds-h6vhtk-07b6ce": {
-   "title": "Somerset Health and Social Care Training, Workforce Development and Innovation Open Framework",
-   "buyer": "Somerset NHS Foundation Trust",
-   "value": 5000000.0,
-   "deadline": "2026-12-16T13:00:00+00:00",
-   "published": "2026-11-06T15:23:07+00:00",
-   "category": "",
-   "cpv_codes": [
-    "80000000",
-    "80000000",
-    "80000000",
-    "80000000",
-    "80000000",
-    "80000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "South West",
-   "summary": "Somerset Health and Care Academy (“the Academy”) is a strategic partnership established through a contractual joint venture between Somerset Council (SC), Somerset NHS Foundation Trust (SFT), and NHS Somerset Integrated Care Board (ICB). The purpose of the Academy is to establish a high-quality, flexible and scalable provider base to deliver training, workforce development, and innovation services aligned to system-wide workforce priorities, with a particular focus on providing high quality social care training programmes. SFT is running this procurement on behalf of the Academy.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/105842-2026",
    "first_seen": "2026-11-07"
   },
   "ocds-h6vhtk-06f9ca": {
@@ -5761,37 +5346,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/107036-2026",
    "first_seen": "2026-11-11"
   },
-  "ocds-h6vhtk-065984": {
-   "title": "DfI Rivers Directorate Framework for Watercourse Maintenance",
-   "buyer": "DfI Transport and Road Asset Management (TRAM)",
-   "value": 13100000,
-   "deadline": "2026-12-16T15:00:00+00:00",
-   "published": "2026-12-02T14:03:45+00:00",
-   "category": "",
-   "cpv_codes": [
-    "45200000",
-    "45240000",
-    "45246000",
-    "45200000",
-    "45240000",
-    "45246000",
-    "45200000",
-    "45240000",
-    "45246000",
-    "45200000",
-    "45240000",
-    "45246000",
-    "45200000",
-    "45240000",
-    "45246000"
-   ],
-   "type": "works",
-   "status": "active",
-   "region": "Northern Ireland",
-   "summary": "The Department for Infrastructure Rivers Directorate is establishing a Watercourse Maintenance Framework for the delivery of watercourse maintenance and flood defence related works across Northern Ireland. The Framework is intended to support the management of flood risk, maintenance of designated watercourses and associated drainage infrastructure, and the preservation of hydraulic capacity within the river network. \nThe Framework will operate for a period of four years and will be divided into five geographical Lots; comprising of: \n- Lot 1 (WME1) Lisburn and Greater Belfast, \n- Lot 2 (WMW1) Coleraine, \n- Lot 3 (WMW2) Omagh, \n- Lot 4 (WME2) Armagh, and \n- Lot 5 (WMW3) Fermanagh. \nFor each Lot, the Authority intends to appoint a Primary Supplier and a Reserve Supplier. Call off contracts ",
-   "link": "https://www.find-tender.service.gov.uk/Notice/114152-2026",
-   "first_seen": "2026-11-11"
-  },
   "ocds-h6vhtk-07b991": {
    "title": "Manual Total Stations",
    "buyer": "Aston University",
@@ -5851,23 +5405,6 @@
    "region": "London",
    "summary": "Westminster City Council (WCC) have a requriement to re-procure cycling training and services. The current contract is due to expire in May 2027.\nWCC are looking for comprehensive cycle training and services which meet, and aim to exceed, nationally recognised standards. Delivering high quality services to serve residents and visitors of the City, and to overcome any cycling barriers to all ages and abilities to encourage active travel. \nIt must be noted that the advertised total estimate of £2,300,000 (exc. VAT) within the relevant documents represents the maximum potential value of the arrangement over its term and should not be interpreted as a commitment by the Council to spend that amount. The figure has been included to provide sufficient flexibility to accommodate future funding opp",
    "link": "https://www.find-tender.service.gov.uk/Notice/114363-2026",
-   "first_seen": "2026-11-12"
-  },
-  "ocds-h6vhtk-0791df": {
-   "title": "Children’s Service - Seeking Children’s Views",
-   "buyer": "Scottish Government",
-   "value": 520876,
-   "deadline": "2026-12-16T10:00:00+00:00",
-   "published": "2026-11-11T16:01:46+00:00",
-   "category": "Welfare services for children and young people",
-   "cpv_codes": [
-    "85311300"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Scotland",
-   "summary": "The Scottish Government is seeking a Service Provider to provide a demand led service to engage with children (aged 12-15) to seek their views to support them to exercise their rights under the Education (Additional Support for Learning Act) 2004 (as amended) (the 2004 Act).",
-   "link": "https://www.find-tender.service.gov.uk/Notice/107250-2026",
    "first_seen": "2026-11-12"
   },
   "ocds-h6vhtk-07ba01": {
@@ -6893,8 +6430,8 @@
    "title": "Electronic Payment Services",
    "buyer": "Plus Dane Housing Limited",
    "value": null,
-   "deadline": "2027-01-04T09:00:00+00:00",
-   "published": "2026-11-13T16:58:11+00:00",
+   "deadline": "2027-01-15T16:00:00+00:00",
+   "published": "2026-12-16T15:05:37+00:00",
    "category": "",
    "cpv_codes": [
     "66170000",
@@ -6903,8 +6440,8 @@
    "type": "services",
    "status": "active",
    "region": "North West",
-   "summary": "The scope of the procurement is for the provision of a fully integrated electronic payment solution to support Plus Dane customers to make payments through a range of channels.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.delta-esourcing.com/tenders/UK-UK-Liverpool:-Financial-and-insurance-services./A8ZEZ93MV8\nTo respond to this opportunity, please click here: \nhttps://www.delta-esourcing.com/respond/A8ZEZ93MV8",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108204-2026",
+   "summary": "The scope of the procurement is for the provision of a fully integrated electronic payment solution to support Plus Dane customers to make payments through a range of channels.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119308-2026",
    "first_seen": "2026-11-14"
   },
   "ocds-h6vhtk-07bc28": {
@@ -6977,25 +6514,6 @@
    "region": "South East",
    "summary": "The Councils invites tenders for their Water Hygiene Monitoring contract. \nThe contract term will be for 2 years and 1 month (1st March 2027 – 31st March 2029) with an option to extend by up to 24 months.\nEastbourne Borough Council and Lewes District Council are separate and distinct local authorities that have combined to share the provision of their respective services to deliver these in an efficient and cost-effective way.\nThe Corporate Property Portfolios of the Councils are managed by a centralised unit known as Corporate Landlord which organises the maintenance, repair, servicing and statutory compliance across each of the Councils’ Commercial Assets.  The contractor is to work in partnership with the Property & Development Team and the end user clients to deliver a professional and",
    "link": "https://www.find-tender.service.gov.uk/Notice/108276-2026",
-   "first_seen": "2026-11-16"
-  },
-  "ocds-h6vhtk-07bc49": {
-   "title": "NHSGGC Maternity (Blossom) Financial Inclusion & Advocacy Services",
-   "buyer": "NHS Greater Glasgow and Clyde",
-   "value": 250000,
-   "deadline": "2026-12-16T13:00:00+00:00",
-   "published": "2026-11-16T09:34:31+00:00",
-   "category": "Health and social work services",
-   "cpv_codes": [
-    "85000000",
-    "85000000",
-    "85000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Scotland",
-   "summary": "The overall aim of the service(s) is to provide an accessible, trauma-informed and person-centred financial inclusion and advocacy service for pregnant women and women in the postnatal period across NHSGGC, with a particular focus on women experiencing, or at risk of, financial hardship and inequality.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108289-2026",
    "first_seen": "2026-11-16"
   },
   "ocds-h6vhtk-07bc54": {
@@ -7101,76 +6619,6 @@
    "region": "Not stated",
    "summary": "This framework is for Infant Feeding and Accessories including and not limited to those listed below. Precise quantities are unknown. It is anticipated that the initial expenditure under the Framework will be approximately £9,608,993 ex VAT in the first year of this Framework Agreement, however this is approximate only and the values may vary depending on the requirements of those bodies purchasing under the Framework Agreement. Estimated value over the total Framework Agreement term is approximately £42,980,277 ex VAT.\nThe intended Lot Structure for this procurement is set out as follows:\nLot 1 - Infant Food and Formula\nLot 2 - Infant Feeding Equipment, Accessories and Post Pregnancy Products\nThe Framework will be between the Authority and individual Supplier(s). The Authority will be ent",
    "link": "https://www.find-tender.service.gov.uk/Notice/108334-2026",
-   "first_seen": "2026-11-16"
-  },
-  "ocds-h6vhtk-07b3e7": {
-   "title": "Supply, Delivery, Installation, Commissioning and Post-Warranty Maintenance of Digital PCR (dPCR) System for Haemoto-oncology Assays",
-   "buyer": "CAMBRIDGE UNIVERSITY HOSPITALS NHS FOUNDATION TRUST",
-   "value": 270000,
-   "deadline": "2026-12-16T13:00:00+00:00",
-   "published": "2026-11-16T10:30:25+00:00",
-   "category": "",
-   "cpv_codes": [
-    "38950000"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "East of England",
-   "summary": "The Cambridge Genomics Lab provides a comprehensive range of genomic testing for patients with haematological malignancies (haem-onc), with solid cancer, and with rare disease. In the haem-onc setting, we currently utilise a range of molecular techniques including Next-generation sequencing, quantitative PCR, and fragment analysis to identify and monitor clinically significant genomic alterations. However, there is an increasing requirement for high sensitivity, quantitative molecular testing both to support diagnosis and for disease monitoring / assessment of therapeutic response.\nWe are therefore looking to procure a Digital / Digital Droplet (dPCR / ddPCR) system to complement the laboratory’s existing molecular testing capabilities. This would also intend to facilitate the consolidatio",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108335-2026",
-   "first_seen": "2026-11-16"
-  },
-  "ocds-h6vhtk-07bc6a": {
-   "title": "General Practice Primary Care Medical Services at New Quay",
-   "buyer": "Hywel Dda University Health Board",
-   "value": 9806760,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-16T10:51:26+00:00",
-   "category": "Medical practice services",
-   "cpv_codes": [
-    "85121000",
-    "85121000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Wales",
-   "summary": "Hywel Dda University Health Board (HDUHB) is seeking bids from forward-thinking and innovative partnerships wishing to provide primary medical services for the General Medical Services (GMS) or Alternative Provider of Medical Services (APMS) Contract in the New Quay area.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108349-2026",
-   "first_seen": "2026-11-16"
-  },
-  "ocds-h6vhtk-07bc74": {
-   "title": "Framework Agreement for the Delivery of Creative Learning for Heritage Site Projects",
-   "buyer": "Historic Environment Scotland",
-   "value": null,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-16T11:08:36+00:00",
-   "category": "Education and training services",
-   "cpv_codes": [
-    "80000000",
-    "80000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Scotland",
-   "summary": "HES is looking to set up a Framework Agreement for creative arts organisations who can deliver creative learning co-design projectsand activities inspired by HES sites, collections and archives.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108364-2026",
-   "first_seen": "2026-11-16"
-  },
-  "ocds-h6vhtk-06811a": {
-   "title": "Prif Waith CFG Prestatyn | Prestatyn LUF Project Main Works",
-   "buyer": "Denbighshire County Council",
-   "value": 1250000.0,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-16T11:42:14+00:00",
-   "category": "",
-   "cpv_codes": [
-    "45200000"
-   ],
-   "type": "works",
-   "status": "active",
-   "region": "Wales",
-   "summary": "Tendr y Prif Weithiau ar gyfer Prosiect Cronfa Ffyniant Gyffredin Prestatyn. \nMain Works tender for the Prestatyn Levelling Up Fund Project.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108386-2026",
    "first_seen": "2026-11-16"
   },
   "ocds-h6vhtk-0780b2": {
@@ -7324,36 +6772,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/115002-2026",
    "first_seen": "2026-11-16"
   },
-  "ocds-h6vhtk-07bcc2": {
-   "title": "NP50427 - Ophthalmology Consumables and Associated Equipment",
-   "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
-   "value": 52000000,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-16T13:49:32+00:00",
-   "category": "Medical consumables",
-   "cpv_codes": [
-    "33140000",
-    "33140000",
-    "33140000",
-    "33140000",
-    "33140000",
-    "33140000",
-    "33140000",
-    "33140000",
-    "33140000",
-    "33140000",
-    "33140000",
-    "33140000",
-    "33100000",
-    "33140000"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "Scotland",
-   "summary": "Products included in this framework are: Monofocal Toric/ Non-Toric lenses to treat cataract and astigmatism. It also includes viscoelastic used to avoid the eye collapsing during surgery, Phaco emulsification machines, with associated cassette packs, Ophthalmology procedure packs, Ophthalmology surgical instruments & accessories, Liquids, gases, dyes & tamponades, Ocular implants & oculoplastic, Glaucoma devices & implants, Corneal, graft, tissue & serum products as well as Medical & prosthetic contact lenses.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108491-2026",
-   "first_seen": "2026-11-16"
-  },
   "ocds-h6vhtk-07bcc3": {
    "title": "P27-0003: External Venues and Meetings (UK and Overseas)",
    "buyer": "Scottish Enterprise",
@@ -7376,28 +6794,6 @@
    "region": "Scotland",
    "summary": "The purpose of this Invitation to Tender (ITT) is to appoint a supplier to deliver a meeting and event venue hire contract within the UK and internationally for Scottish Enterprise (SE), South of Scotland Enterprise (SoSE) and Forestry and Land Scotland (FLS).  This will support  current internal meeting space when these venues are either unavailable or not suitable.  The successful supplier will work alongside SE Facilities Management (FM) who will manage the contract and SE Enquiry Fulfilment and Research Service (EFRS) and SE Health & Safety (H&S) who will ensure the suitability of venues and manage the risk assessments.  Please note there may be local arrangements required for SoSE and FLS.  There will be an option to source this via an online booking system and an offline team. The on",
    "link": "https://www.find-tender.service.gov.uk/Notice/108494-2026",
-   "first_seen": "2026-11-19"
-  },
-  "ocds-h6vhtk-07bccf": {
-   "title": "Heating Contract - South and East Belfast + Lisburn and Castlereagh",
-   "buyer": "Northern Ireland Housing Executive",
-   "value": 67409571,
-   "deadline": "2026-12-16T15:00:00+00:00",
-   "published": "2026-11-16T14:26:03+00:00",
-   "category": "",
-   "cpv_codes": [
-    "09331000",
-    "42511110",
-    "45331000",
-    "09331000",
-    "42511110",
-    "45331000"
-   ],
-   "type": "works",
-   "status": "active",
-   "region": "Northern Ireland",
-   "summary": "The Contracting Authority intends to enter into a NEC4 Term Service Contract with the successful Supplier(s) for the installation, maintenance, repair, servicing, replacement of boilers and heating systems within its properties to meet its obligations as a landlord. Full details can be found within the tender documents.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108516-2026",
    "first_seen": "2026-11-19"
   },
   "ocds-h6vhtk-06f4e3": {
@@ -7557,25 +6953,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/108574-2026",
    "first_seen": "2026-11-19"
   },
-  "ocds-h6vhtk-07bcf1": {
-   "title": "Repair and Maintenance of Passenger Lifts",
-   "buyer": "Bournemouth, Christchurch and Poole Council",
-   "value": 1650000.0,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-16T15:36:36+00:00",
-   "category": "",
-   "cpv_codes": [
-    "50710000",
-    "50750000",
-    "50760000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "South West",
-   "summary": "BCP Council is procuring a contract for the maintenance, repair and emergency breakdown response of passenger lifts. The Supplier will have the capacity and expertise to offer a reliable call out service with sufficient resource to maintain all lifts at multiple sites throughout BCP Council's estate",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108576-2026",
-   "first_seen": "2026-11-19"
-  },
   "ocds-h6vhtk-07bd03": {
    "title": "UK4 -  715960471 - The Provision of Security Screening for HMP Dhekelia",
    "buyer": "Ministry of Defence",
@@ -7610,64 +6987,6 @@
    "region": "South East",
    "summary": "Milton Keynes City Council are currently out to tender for the provision of Specialist External Job Advertising \nSuppliers that would like to take part in this tender process are invited to \"Express Interest\" upon which they will be given access to the full tender documentation through this E Tendering system https://in-tendhost.co.uk/milton-keynes/ \nSuppliers will be notified by email and the tender documents can be accessed from the \"My Tenders\" area of this website be electing the \"view details\" button for this tender\nDeadline for submissions for this tender will be 12 Noon 18th January 2027",
    "link": "https://www.find-tender.service.gov.uk/Notice/108599-2026",
-   "first_seen": "2026-11-19"
-  },
-  "ocds-h6vhtk-07bd0d": {
-   "title": "CBC-2107-FW-SK -  Alternative Education and Provision",
-   "buyer": "Central Bedfordshire Council",
-   "value": 25500000,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-16T15:58:53+00:00",
-   "category": "",
-   "cpv_codes": [
-    "80000000",
-    "80100000",
-    "80200000",
-    "80212000",
-    "80211000",
-    "80300000",
-    "80340000",
-    "80000000",
-    "80100000",
-    "80200000",
-    "80212000",
-    "80211000",
-    "80300000",
-    "80340000",
-    "80000000",
-    "80100000",
-    "80200000",
-    "80212000",
-    "80211000",
-    "80300000",
-    "80340000",
-    "80000000",
-    "80100000",
-    "80200000",
-    "80212000",
-    "80211000",
-    "80300000",
-    "80340000",
-    "80000000",
-    "80100000",
-    "80200000",
-    "80212000",
-    "80211000",
-    "80300000",
-    "80340000",
-    "80000000",
-    "80100000",
-    "80200000",
-    "80212000",
-    "80211000",
-    "80300000",
-    "80340000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "East of England",
-   "summary": "Central Bedfordshire Council and Bedford Borough Council invite suitably qualified suppliers to apply for admission to the Alternative Education and Provision Framework.\nThis Framework is established for Light Touch Services and will provide access to high-quality alternative education and support services for children and young people aged 5 to 25 who are unable to access, or fully engage with, mainstream education.\nThe Framework will support children and young people with a range of needs, including Special Educational Needs and Disabilities (SEND), Social, Emotional and Mental Health (SEMH) needs, medical needs, and other barriers to learning. Provision may include, but is not limited to, alternative education programmes, outreach support, mentoring, therapeutic interventions, vocationa",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108613-2026",
    "first_seen": "2026-11-19"
   },
   "ocds-h6vhtk-06ea80": {
@@ -7779,32 +7098,6 @@
    "region": "North West",
    "summary": "The service will be at separate sites described in the Scheme Specific Task Order Information, located anywhere within the Metropolitan Borough of Sefton.\nThis service contract provides for the delivery of a broad range of highway related civil engineering schemes. Individual Task Orders will each be up to a maximum value of £500,000 (five hundred thousand) as given in the Scheme Specific\nWorks Information Anticipated works type to be undertaken under the proposed service contract:\na. Local Safety and Accident Reduction schemes including:\n• Traffic calming schemes - speed cushions, road humps, etc;\n• Uncontrolled crossings - pedestrian refuges, traffic signs, tactile paving\n• Controlled crossings - Zebra crossings, PUFFIN Crossings and TOUCAN Crossings for new crossings and upgrade of exis",
    "link": "https://www.find-tender.service.gov.uk/Notice/108676-2026",
-   "first_seen": "2026-11-19"
-  },
-  "ocds-h6vhtk-07bd29": {
-   "title": "Landscape Maintenance and Common Close Cleaning Services Contract 2027-2029",
-   "buyer": "Southside Housing Association Ltd",
-   "value": 1165000,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-16T17:11:56+00:00",
-   "category": "Cleaning services",
-   "cpv_codes": [
-    "90910000",
-    "90911000",
-    "90911100",
-    "71421000",
-    "77211500",
-    "77310000",
-    "77311000",
-    "77313000",
-    "77314000",
-    "77312100"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Scotland",
-   "summary": "The Contract will principally comprise landscape maintenance and common close cleaning services.\nThe landscape maintenance services will mainly include litter picking, grass cutting, shrub bed, hedging and leaf collection to existing properties and common landscaped areas throughout Cardonald and Pollokshields, Glasgow to the areas detailed within the Landscape Architects tender drawings.  The Contract may also include tree maintenance services, tree and stump removal works, and repairs to existing damaged grass and other landscaped areas.\nThe landscape maintenance will initially be undertaken to estates located at St Andrews Drive, Queensland Community Garden and Halfway Community Park, however Southside Housing Association may introduce additional estates during the Contract that are loc",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108677-2026",
    "first_seen": "2026-11-19"
   },
   "ocds-h6vhtk-07bd2a": {
@@ -7952,24 +7245,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/108761-2026",
    "first_seen": "2026-11-19"
   },
-  "ocds-h6vhtk-07bd72": {
-   "title": "Layard House - Wastewater Removal",
-   "buyer": "Ipswich Borough Council",
-   "value": 65000,
-   "deadline": "2026-12-16T11:00:00+00:00",
-   "published": "2026-11-17T10:59:20+00:00",
-   "category": "",
-   "cpv_codes": [
-    "63726000",
-    "90733400"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "East of England",
-   "summary": "Ipswich Borough Council requires a contract for the maintenance of the recycled water drainage system serving the vehicle washdown facility located at Layard House",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108802-2026",
-   "first_seen": "2026-11-19"
-  },
   "ocds-h6vhtk-07bd85": {
    "title": "UK Space Agency- Strategic Support to the International Charter: Space and Major Disasters",
    "buyer": "Department for Science, Innovation & Technology",
@@ -8023,23 +7298,6 @@
    "region": "East of England",
    "summary": "This Invitation to Tender (ITT) relates to Broadland’s requirement to procure staff benefits which includes:\n-Private Medical Insurance\n-Health Cash Plan\n-Group Income Protection / Permanent Health Insurance\n-Employee Assistance Programme (EAP)\nBroadland’s spend during 2026/27 on these services was approx. £76,000 inc VAT, however, Broadland does not guarantee any volume of work under this contract.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.delta-esourcing.com/tenders/UK-UK-Norwich:-Insurance-services./R4H3P4D577\nTo respond to this opportunity, please click here: \nhttps://www.delta-esourcing.com/respond/R4H3P4D577",
    "link": "https://www.find-tender.service.gov.uk/Notice/108863-2026",
-   "first_seen": "2026-11-19"
-  },
-  "ocds-h6vhtk-07bda7": {
-   "title": "Fall Arrest and Lightning Maintenance",
-   "buyer": "Moat Homes Limited",
-   "value": 400000,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-17T12:54:57+00:00",
-   "category": "",
-   "cpv_codes": [
-    "71315400"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "East of England",
-   "summary": "Annual inspection, service and maintenance of all fall arrest and lightning conductors across Moat's stock.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/108890-2026",
    "first_seen": "2026-11-19"
   },
   "ocds-h6vhtk-0671c4": {
@@ -8176,59 +7434,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/117879-2026",
    "first_seen": "2026-11-19"
   },
-  "ocds-h6vhtk-07be0c": {
-   "title": "WNC Stop Smoking Service Provision of Nicotine Replacement Therapy",
-   "buyer": "West Northamptonshire Council",
-   "value": 451200,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-17T17:42:29+00:00",
-   "category": "",
-   "cpv_codes": [
-    "33600000"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "East Midlands",
-   "summary": "West Northamptonshire Council (\"Authority\") wishes to invite tenders for the provision of nicotine replacement therapy (NRT) for the West Northamptonshire Stop Smoking Service.  \nGoods the authority wish to procure under this framework include the supply and delivery of targeted NRT products in a range of strengths and flavours. \nThese include: \n- Nicotine 16hr Patches (in strengths: 10mg, 15mg and 25mg) \n- Nicotine Chewing Gum 2mg (mint, and fruit flavours) \n- Mouth spray Single Nicotine Mouth Spray (equivalent to 150 sprays) \n- Nicotine Lozenges Cools (2mg) \nThe award of this contract will be for an initial 10 months to March 31 2028, with an option to extend for up to a further 12 months making a maximum of 22 months in total.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/109065-2026",
-   "first_seen": "2026-11-19"
-  },
-  "ocds-h6vhtk-07be0d": {
-   "title": "Tier 2 Adult Weight Management Service 2027",
-   "buyer": "Hampshire County Council",
-   "value": 5642868,
-   "deadline": "2026-12-16T14:00:00+00:00",
-   "published": "2026-11-17T17:43:16+00:00",
-   "category": "Health services",
-   "cpv_codes": [
-    "85100000",
-    "85100000",
-    "85100000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "South East",
-   "summary": "This procurement is being conducted in accordance with the Health Care Services (Provider Selection Regime) Regulations 2023. Hampshire County Council's Public Health is seeking to procure a tier 2 adult weight management service designed to meet the needs of eligible Hampshire residents, based on National Institute of Health and Care Excellence (NICE) guidelines. The service will be in two lots.\nLot 1: Universal service\na) A tier two weight management service, delivered face to face, at accessible venues across Hampshire along with a remote service (group or individual service) for people unable to access physical venues. The Provider will be expected to provide the service at\na minimum of 70 locations across the County of Hampshire.\nb) A physical activity based tier 2 weight management s",
-   "link": "https://www.find-tender.service.gov.uk/Notice/109066-2026",
-   "first_seen": "2026-11-19"
-  },
-  "ocds-h6vhtk-07be14": {
-   "title": "Dangosfwrdd Map Gwasanaethau Chwaraeon / Sport Wales Service Map Dashboard",
-   "buyer": "Sport Wales",
-   "value": 40000.0,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-12-07T13:29:17+00:00",
-   "category": "",
-   "cpv_codes": [
-    "48000000"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "Wales",
-   "summary": "Mae Chwaraeon Cymru wedi datblygu diffiniad cyffredin o wasanaeth, tacsonomeg ar draws y sefydliad, tirlun gwasanaethau gweledol a fframwaith cardiau gwasanaeth. Mae'r gwaith yn darparu sylfaen ar gyfer cynllunio strategol, blaenoriaethu, gwella gwasanaethau a gwneud penderfyniadau’n seiliedig ar dystiolaeth. Cynhelir y tirlun gweledol presennol yn Miro. Mae'n ddefnyddiol ar gyfer gweithdai a golygu cydweithredol, ond rydym wedi nodi angen am fersiwn sydd wedi'i godio a’i lywodraethu'n ganolog y gellir ei weld ar draws y sefydliad a'i ddefnyddio i hidlo, cymharu a throshaenu gwasanaethau ar raddfa fawr. Bwriad y caffael hwn yw troi cynnwys y map gwasanaethau, y dacsonomeg a'r cardiau gwasanaeth presennol yn gynnyrch digidol cynaliadwy fedr esblygu wrth i wasanaethau, blaenoriaethau sefydli",
-   "link": "https://www.find-tender.service.gov.uk/Notice/115619-2026",
-   "first_seen": "2026-11-19"
-  },
   "ocds-h6vhtk-07be17": {
    "title": "Diogelu Dyfodol Chwaraeon Perfformiad i Bobl Anabl yng Nghymru / Future-Proofing Para Performance Sport in Wales",
    "buyer": "Sport Wales",
@@ -8252,41 +7457,6 @@
    "region": "Wales",
    "summary": "Mae Chwaraeon Cymru a Chwaraeon Anabledd Cymru yn chwilio am ymgynghorydd, ymgynghoriaeth neu sefydliad sydd â phrofiad addas i ymgymryd â rhaglen adolygu a datblygu strategol sy'n canolbwyntio ar ddyfodol chwaraeon para-berfformiad yng Nghymru.\nSport Wales and Disability Sport Wales are seeking a suitably experienced consultant, consultancy, or organisation to undertake a strategic review and development programme focused on the future of para performance sport in Wales.",
    "link": "https://www.find-tender.service.gov.uk/Notice/109204-2026",
-   "first_seen": "2026-11-19"
-  },
-  "ocds-h6vhtk-07be18": {
-   "title": "Commercial Kitchen Extractor Fan Servicing and Maintenance",
-   "buyer": "SAXON WEALD",
-   "value": 162500,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-17T21:30:08+00:00",
-   "category": "",
-   "cpv_codes": [
-    "50710000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "South East",
-   "summary": "Saxon Weald wish to appoint a competent and experienced service provider to undertake the servicing and maintenance of commercial kitchen extractor fans and associated works at properties owned and / or managed by Saxon Weald. \nFull details related to the scope of services to be procured are included within the tender documentation.\nIt is intended that the contract established following the procurement will run for an initial term of two years, extendable for a further term of up to three years in any combination.  Any extension will be at the discretion of Saxon Weald. \nSaxon Weald will utilise a JCT Measured Term Contract 2024 with amendments, in addition, the successful service provider will be required to enter into Saxon Weald's Data Processing Agreement.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/109083-2026",
-   "first_seen": "2026-11-19"
-  },
-  "ocds-h6vhtk-07be1c": {
-   "title": "Contract for the Provision of Window Cleaning Services across Durham County Council Premises",
-   "buyer": "Durham County Council",
-   "value": 400000,
-   "deadline": "2026-12-16T10:00:00+00:00",
-   "published": "2026-11-18T08:23:43+00:00",
-   "category": "",
-   "cpv_codes": [
-    "79993100",
-    "90911300"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "North East",
-   "summary": "Durham County Council (DCC) requires a contract to be in place for the provision of window cleaning services across its estate. The Council currently has over 300 establishments that require a window cleaning service to be delivered on a range of frequencies, including monthly, quarterly, and biannual schedules, to meet operational and service specific cleaning standards. The building types that are included but not limited to are administrative offices, educational establishments, community buildings and operational sites.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/109089-2026",
    "first_seen": "2026-11-19"
   },
   "ocds-h6vhtk-07be1f": {
@@ -8534,25 +7704,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/109211-2026",
    "first_seen": "2026-11-19"
   },
-  "ocds-h6vhtk-06c3fe": {
-   "title": "Bristol Respite Rooms",
-   "buyer": "Bristol City Council",
-   "value": 707778,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-18T11:54:10+00:00",
-   "category": "",
-   "cpv_codes": [
-    "55250000",
-    "70333000",
-    "85311000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "South West",
-   "summary": "Bristol Respite Rooms (BRR) is funded by the Homelessness, Rough Sleeping and Domestic Abuse Grant from MHCLG. It aims to fulfil a key priority of the government's latest strategy, A National Plan to End Homelessness, which is to support people at higher risk of homelessness, recognising domestic abuse is a significant driver for homelessness.\nBRR offers short stay accommodation and a safe space, with appropriate support, for vulnerable women who may have experience of rough sleeping with histories of domestic abuse/ wider Violence Against Women and Girls (VAWG). We consider rough sleeping in the broader, gender informed definition as not having anywhere safe to stay.\nThe service is delivered as a collaboration between the provider of accommodation and support (as outlined in this service ",
-   "link": "https://www.find-tender.service.gov.uk/Notice/109233-2026",
-   "first_seen": "2026-11-19"
-  },
   "ocds-h6vhtk-06d474": {
    "title": "Management Information System (MIS) for the Adult College",
    "buyer": "London Borough of Barking and Dagenham",
@@ -8631,7 +7782,7 @@
    "buyer": "Leicestershire County Council",
    "value": 7000000.0,
    "deadline": "2027-01-15T14:00:00+00:00",
-   "published": "2026-12-08T14:13:48+00:00",
+   "published": "2026-12-16T14:10:27+00:00",
    "category": "",
    "cpv_codes": [
     "90700000",
@@ -8639,9 +7790,9 @@
    ],
    "type": "services",
    "status": "active",
-   "region": "East Midlands",
+   "region": "Not stated",
    "summary": "This procurement is being conducted to secure at least three Delivery Point contracts where Waste Wood can be delivered for subsequent treatment / recycling by the contractor.\nEach Contract will comprise of at least one Delivery Point located within one of three geographic zones. Waste Wood is derived from various Council civic amenity and recycling centres located within the boundaries of Leicestershire County Council, and potentially, at a later date, Rutland County Council, Warwickshire County Council and,/or Leicester City Council. Waste Wood will be delivered to a Delivery Point in bulk by the Council.  Each Delivery Point will have a specified minimum contracted annual tonnage input and a maximum potential tonnage input.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/116132-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119237-2026",
    "first_seen": "2026-11-19"
   },
   "ocds-h6vhtk-07bea1": {
@@ -8809,25 +7960,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/109364-2026",
    "first_seen": "2026-11-19"
   },
-  "ocds-h6vhtk-06e603": {
-   "title": "Provision of Security and physical guarding services",
-   "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
-   "value": 765000,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-18T15:07:35+00:00",
-   "category": "Security services",
-   "cpv_codes": [
-    "79710000",
-    "79710000",
-    "79710000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Scotland",
-   "summary": "PSD Scotland are seeking to put in place a contract for the provision of security and physical guarding services.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/109367-2026",
-   "first_seen": "2026-11-19"
-  },
   "ocds-h6vhtk-067119": {
    "title": "509_27 Parking Management Solutions",
    "buyer": "Leicestershire County Council, trading as ESPO",
@@ -8915,34 +8047,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/109375-2026",
    "first_seen": "2026-11-19"
   },
-  "ocds-h6vhtk-06e138": {
-   "title": "Supply and Maintenance of Instrumentation Control and Automation Equipment",
-   "buyer": "NI Water and its subsidiaries",
-   "value": null,
-   "deadline": "2026-12-16T09:00:00+00:00",
-   "published": "2026-11-20T15:10:23+00:00",
-   "category": "",
-   "cpv_codes": [
-    "31682210",
-    "31682210",
-    "31682210",
-    "31682210",
-    "31682210",
-    "31682210",
-    "31682210",
-    "31682210",
-    "31682210",
-    "31682210",
-    "31682210",
-    "31682210"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "Northern Ireland",
-   "summary": "The goods and services required are the supply and specialist maintenance and repair of Instrumentation Control and Automation (ICA) process equipment. The requirement includes original equipment manufacturer equipment, spares, consumables and specialist support associated with Siemens, Hach Lange, ABB, Endress+Hauser, Omron, Allen Bradley, Socomec, Mitsubishi, Palintest, Refex, Badger and Metasphere (Grundfos). The longer-term strategy is to improve standardisation and whole-life value while retaining support for legacy ICA equipment. The requirement supports core water and wastewater operations, drinking-water and wastewater quality obligations, operational resilience, value for money and protection of public health and the environment",
-   "link": "https://www.find-tender.service.gov.uk/Notice/110249-2026",
-   "first_seen": "2026-11-19"
-  },
   "ocds-h6vhtk-07beda": {
    "title": "ID 6698351 - DoJ - FSNI - Calibration, Maintenance and Repairs of Pipettes",
    "buyer": "Forensic Science Northern Ireland",
@@ -9014,24 +8118,6 @@
    "region": "North East",
    "summary": "The demand for accessible, high-quality and innovative sexual health services continues to evolve in response to changing population needs, advances in clinical practice, increasing digital delivery models and the ongoing focus on reducing health inequalities.\nThe Framework will provide Relevant Authorities with a fully compliant route for the provision of sexual health services, supporting the commissioning of integrated, digital, clinical, diagnostic, prevention, outreach and specialist support services. The Framework is designed to enable Contracting Authorities to secure services that improve public health outcomes, promote early intervention and prevention, support vulnerable populations, and ensure equitable access to care. \nThe overall aim of the Framework is to provide a compliant ",
    "link": "https://www.find-tender.service.gov.uk/Notice/109437-2026",
-   "first_seen": "2026-11-19"
-  },
-  "ocds-h6vhtk-07bef9": {
-   "title": "Closed Landfill Monitoring and Maintenance",
-   "buyer": "Cumberland Council",
-   "value": 1200000,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-18T16:55:12+00:00",
-   "category": "",
-   "cpv_codes": [
-    "90000000",
-    "90000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "North West",
-   "summary": "The maintenance and monitoring of the 35 Closed Landfill Sites for which Cumberland Council (CC) and Westmorland and Furness Council (WAFC) (the Authorities) have statutory responsibility",
-   "link": "https://www.find-tender.service.gov.uk/Notice/109460-2026",
    "first_seen": "2026-11-19"
   },
   "ocds-h6vhtk-051d60": {
@@ -9484,8 +8570,8 @@
    "title": "Structural Repairs and Associated Works at 14 Southey Street, Barry, CF62 8EO",
    "buyer": "Vale of Glamorgan Council",
    "value": 72000.0,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-19T15:17:49+00:00",
+   "deadline": "2026-12-29T12:00:00+00:00",
+   "published": "2026-12-16T10:33:05+00:00",
    "category": "",
    "cpv_codes": [
     "45000000"
@@ -9494,7 +8580,7 @@
    "status": "active",
    "region": "Wales",
    "summary": "Underpinning, Structural Repairs and Associated Works to Existing attached Outhouse and shed",
-   "link": "https://www.find-tender.service.gov.uk/Notice/109855-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119037-2026",
    "first_seen": "2026-11-21"
   },
   "ocds-h6vhtk-07bfc6": {
@@ -9571,8 +8657,8 @@
    "title": "ICT-26-002 Tachograph Analysis and Support",
    "buyer": "the Education Authority",
    "value": 356610.0,
-   "deadline": "2026-12-17T15:00:00+00:00",
-   "published": "2026-12-10T09:40:07+00:00",
+   "deadline": "2027-01-07T15:00:00+00:00",
+   "published": "2026-12-16T09:53:11+00:00",
    "category": "",
    "cpv_codes": [
     "60000000",
@@ -9582,7 +8668,7 @@
    "status": "active",
    "region": "Northern Ireland",
    "summary": "The Education Authority NI (EANI) invites tenders for the provision of Tachograph Analysis and Support.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/116898-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/118992-2026",
    "first_seen": "2026-11-21"
   },
   "ocds-h6vhtk-07bfd2": {
@@ -9717,23 +8803,6 @@
    "region": "Northern Ireland",
    "summary": "Northern Ireland Environment Agency seeks to award a Contract for the Collection and Disposal of controlled waste at bonfire sites throughout Northern Ireland. The Supplier will be responsible for managing and delivering the specified services at the different sites in a flexible and responsive way. Suppliers should refer to the CfT documents for full details of the requirements of this contract.",
    "link": "https://www.find-tender.service.gov.uk/Notice/109957-2026",
-   "first_seen": "2026-11-21"
-  },
-  "ocds-h6vhtk-07bffa": {
-   "title": "Utilities Management and Brokerage Service",
-   "buyer": "ClwydAlyn Housing",
-   "value": 60000.0,
-   "deadline": "2026-12-16T14:00:00+00:00",
-   "published": "2026-11-30T09:11:39+00:00",
-   "category": "",
-   "cpv_codes": [
-    "71314000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Wales",
-   "summary": "ClwydAlyn is seeking a provider capable of delivering a comprehensive utilities management, procurement \nand brokerage service covering gas, electricity and associated utility requirements.\nTo respond to this opportunity, please click here: \nhttps://www.delta-esourcing.com/respond/26EK66QNNZ\nIf you experience any technical difficulties from accessing the above url, then please contact the Delta eSourcing Helpdesk on call 0800 923 9236 or email helpdesk@delta-esourcing.com.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/112847-2026",
    "first_seen": "2026-11-21"
   },
   "ocds-h6vhtk-07bffe": {
@@ -10206,8 +9275,8 @@
    "title": "Hopwood Hall College - Provision of Grounds Maintenance Services",
    "buyer": "Hopwood Hall College",
    "value": 425000.0,
-   "deadline": "2027-01-08T12:00:00+00:00",
-   "published": "2026-12-09T09:24:05+00:00",
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "published": "2026-12-16T13:42:07+00:00",
    "category": "",
    "cpv_codes": [
     "77314000"
@@ -10216,26 +9285,7 @@
    "status": "active",
    "region": "Not stated",
    "summary": "Hopwood Hall College is looking for a supplier for provision of Grounds Maintenance Services. For more information, please review tender documents.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/116392-2026",
-   "first_seen": "2026-11-21"
-  },
-  "ocds-h6vhtk-07c04f": {
-   "title": "Children's Domestic Abuse Service",
-   "buyer": "Dudley Metropolitan Borough Council",
-   "value": 499680,
-   "deadline": "2026-12-16T13:00:00+00:00",
-   "published": "2026-11-20T12:39:53+00:00",
-   "category": "",
-   "cpv_codes": [
-    "85000000",
-    "85300000",
-    "85310000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "West Midlands",
-   "summary": "The Council is seeking to procure Therapeutic Support Services for Child Victims of Domestic Abuse Residing in Safe Accommodation.\nThe service required will provide specialist therapeutic support for children and young people aged 4-18 years who have experienced, witnessed, or been affected by domestic abuse and are residing within eligible safe accommodation in Dudley, including refuge, sanctuary accommodation and council-provided temporary accommodation. \nThe service will deliver trauma-informed therapeutic interventions through a combination of one-to-one and group-based support. Full service requirements are set out in the Service Specification.\nTUPE is considered to apply.  In order to receive the TUPE information, please complete the TUPE Confidentiality Letter and return via the Cor",
-   "link": "https://www.find-tender.service.gov.uk/Notice/110142-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119215-2026",
    "first_seen": "2026-11-21"
   },
   "ocds-h6vhtk-07c054": {
@@ -10270,36 +9320,6 @@
    "region": "Not stated",
    "summary": "Requirement is for  a nationwide programme of fire risk assessments and fire safety strategies across the estate, which includes main HQ offices, regional offices and small garage buildings.",
    "link": "https://www.find-tender.service.gov.uk/Notice/110170-2026",
-   "first_seen": "2026-11-21"
-  },
-  "ocds-h6vhtk-0695f2": {
-   "title": "Recruitment, Reward, and Retention Solutions: Reward",
-   "buyer": "Mid South Essex NHS Foundation Trust",
-   "value": 145000000.0,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-20T13:50:57+00:00",
-   "category": "",
-   "cpv_codes": [
-    "75310000",
-    "72212450",
-    "66510000",
-    "79342321",
-    "85311300",
-    "34144900",
-    "66114000",
-    "75310000",
-    "79211110",
-    "79900000",
-    "85147000",
-    "85100000",
-    "85120000",
-    "85140000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "The Reward Solutions Framework (“Framework”) scope is to give Customers, within the public sector, access to suppliers who can deliver reward-related workforce solutions. This includes salary sacrifice employee benefits, salary sacrifice vehicle leasing including EV leasing and home charging, and wider employee support services such as occupational health and employee assistance programmes.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/110185-2026",
    "first_seen": "2026-11-21"
   },
   "ocds-h6vhtk-07c075": {
@@ -12597,23 +11617,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/117243-2026",
    "first_seen": "2026-11-24"
   },
-  "ocds-h6vhtk-07c26b": {
-   "title": "Access Improvements and Footpath Enhancement Work at Brocolitia",
-   "buyer": "Northumberland National Park Authority",
-   "value": 45000,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-24T12:22:35+00:00",
-   "category": "",
-   "cpv_codes": [
-    "45233253"
-   ],
-   "type": "works",
-   "status": "active",
-   "region": "North East",
-   "summary": "Northumberland National Park Authority are currently out to tender for a contractor to undertake access improvements and footpath enhancement work at Brocolitia, set within the Hadrian’s Wall World Heritage Site landscape. \nSuppliers that would like to take part in this tender process are invited to “Express Interest” at https://in-tendhost.co.uk/nnpa  upon which they will be given access to the full tender documentation delivery through this e-tendering system.\nWhen the tender documents have been made available involved suppliers will receive notification via email and the tender documents can be accessed from the \"My Tenders\" area of the e-tendering website (https://in-tendhost.co.uk/nnpa) and selecting the \"View Details\" button of this project. \nThe deadline for submissions of the tende",
-   "link": "https://www.find-tender.service.gov.uk/Notice/111138-2026",
-   "first_seen": "2026-11-24"
-  },
   "ocds-h6vhtk-07c274": {
    "title": "P1430 - Provision of Insurance",
    "buyer": "Northern Ireland Housing Executive",
@@ -12647,24 +11650,6 @@
    "region": "Wales",
    "summary": "Cardiff & Vale University Health Board is seeking a provider to deliver a managed lone\nworker safety solution. The contract will include the provision of lone worker technology,\nmonitoring services, management software, implementation, training, support and\nongoing account management. The solution will support the safety and welfare of staff\nworking alone through the provision of reliable emergency assistance, monitoring,\nreporting and compliance with relevant NHS and legislative requirements. The service\nmust be scalable, flexible and capable of supporting organisational needs throughout the\ncontract term.",
    "link": "https://www.find-tender.service.gov.uk/Notice/111157-2026",
-   "first_seen": "2026-11-24"
-  },
-  "ocds-h6vhtk-07c288": {
-   "title": "Skip Hire and Waste Recycling",
-   "buyer": "Barcud Shared Services",
-   "value": 150000.0,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-24T13:44:43+00:00",
-   "category": "",
-   "cpv_codes": [
-    "90000000",
-    "90000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Wales",
-   "summary": "The contract comprises two lots. Lot 1 – Skip Hire covers the delivery, exchange and collection of skips and RoRo containers at MVH sites. \nLot 2 – Recycling covers waste delivered by MVH vehicles to the Contractor’s permitted facility for weighing, sorting, recycling and disposal.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/111193-2026",
    "first_seen": "2026-11-24"
   },
   "ocds-h6vhtk-07c289": {
@@ -14472,7 +13457,7 @@
    "buyer": "Environment Agency",
    "value": 49995,
    "deadline": "2026-12-18T17:30:00+00:00",
-   "published": "2026-12-15T11:23:52+00:00",
+   "published": "2026-12-16T14:49:35+00:00",
    "category": "",
    "cpv_codes": [
     "71420000"
@@ -14481,7 +13466,7 @@
    "status": "active",
    "region": "East Midlands",
    "summary": "The purpose of this contract is to produce a landscape vision and masterplan for the Crowland and Cowbit Washes Flood Storage Area (FSR) for the Client on the 'Crowland and Cowbit Washes' project",
-   "link": "https://www.find-tender.service.gov.uk/Notice/118536-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119281-2026",
    "first_seen": "2026-11-26"
   },
   "ocds-h6vhtk-07c478": {
@@ -14737,23 +13722,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/118185-2026",
    "first_seen": "2026-11-26"
   },
-  "ocds-h6vhtk-07c4a6": {
-   "title": "Demolition of Rhos Point (Marine Drive, Rhos on Sea)",
-   "buyer": "Conwy County Borough Council",
-   "value": 100000.0,
-   "deadline": "2026-12-16T16:00:00+00:00",
-   "published": "2026-12-09T12:15:52+00:00",
-   "category": "",
-   "cpv_codes": [
-    "45100000"
-   ],
-   "type": "works",
-   "status": "active",
-   "region": "Wales",
-   "summary": "Conwy County Borough Council is currently seeking to procure a suitably qualified Contractor for the demolition of commercial buildings, except the Grade II Listed Tower, at Rhos Point, Marine Drive, Rhos on Sea. \nThe works are funded by the Local Growth Fund, where the demolition and making good will need to be completed by 31st March 2027.\nPlease contact procurement@conwy.gov.uk for the supporting documents pack.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/116548-2026",
-   "first_seen": "2026-11-26"
-  },
   "ocds-h6vhtk-06eeb8": {
    "title": "The Fosterline Service",
    "buyer": "Department for Education",
@@ -14827,8 +13795,8 @@
    "title": "PERIODIC INSPECTION AND TESTING OF ELECTRICAL INSTALLATION",
    "buyer": "Cardiff and Vale University Health Board",
    "value": 650000.0,
-   "deadline": "2026-12-21T12:00:00+00:00",
-   "published": "2026-11-26T14:32:22+00:00",
+   "deadline": "2027-01-11T12:00:00+00:00",
+   "published": "2026-12-16T15:09:26+00:00",
    "category": "",
    "cpv_codes": [
     "50710000"
@@ -14837,7 +13805,7 @@
    "status": "active",
    "region": "Wales",
    "summary": "Cardiff and Vale University Health Board have an ongoing requirement to meet the statutory requirement for the periodic inspection and testing of fixed wires. This contract’s aim is to protect property from damage by fire and heat originating from installation defects. There will be frequent reports issued to identify if any damages or deterioration to installations has occurred. \nThe inspection and testing will focus on the following equipment:\n•\tMain and sub-main distribution switchgear and cables.\n•\tLighting and general power final circuits.\n•\tPower circuits to all fixed equipment (3-phase and single phase) up to and including the main isolating switch.\n•\tEmergency lighting circuit (Central Battery Distribution Wiring).\n•\tCentral battery systems for emergency lighting. \n•\tInverter feed ",
-   "link": "https://www.find-tender.service.gov.uk/Notice/112173-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119314-2026",
    "first_seen": "2026-11-26"
   },
   "ocds-h6vhtk-07c4cc": {
@@ -15443,34 +14411,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/112314-2026",
    "first_seen": "2026-11-27"
   },
-  "ocds-h6vhtk-07c517": {
-   "title": "Upper Wellsprings Category A Fit Out",
-   "buyer": "Bolton Metropolitan Borough Council",
-   "value": null,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-26T17:10:17+00:00",
-   "category": "",
-   "cpv_codes": [
-    "32581000",
-    "45310000",
-    "45453100",
-    "45300000",
-    "71313200",
-    "39141000",
-    "45421151",
-    "35111300",
-    "45343100",
-    "45343200",
-    "45343220",
-    "45432000"
-   ],
-   "type": "works",
-   "status": "active",
-   "region": "North West",
-   "summary": "The Contract comprises the provision of a Category A fit-out and refurbishment of existing office accommodation within a public sector building. The works are intended to create modern, compliant and functional workspace accommodation suitable for occupation and future operational use. The Authority is seeking suitably qualified and experienced contractors to undertake a Category A fit-out and refurbishment of office accommodation within the Wellsprings building.\nThe project aims to provide a modern, functional and compliant workspace accommodation through the installation of new building services, interior finishes and associated facilities.\nThe proposed works include:\n•\tLot 1:\n\tElectrical works including the installation of power outlets, containment and associated infrastructure.\n\tDat",
-   "link": "https://www.find-tender.service.gov.uk/Notice/112321-2026",
-   "first_seen": "2026-11-27"
-  },
   "ocds-h6vhtk-07c518": {
    "title": "Echocardiography Insourcing 26 11",
    "buyer": "Royal Cornwall Hospital Trust",
@@ -15582,23 +14522,6 @@
    "region": "North West",
    "summary": "**This notice replaces the previous UK4 Tender notice that is detailed below**\nPlant & Vehicle Hire (Operated & Non-Operated) and Associated Services\nUK4: Tender notice\nNotice identifier: 2026/S 000-109473\nProcurement identifier (OCID): ocds-h6vhtk-054322\nPublished\n18 November 2026, 5:12pm\nLancashire County Council is undertaking a procurement exercise to establish a multi-lot, multi-supplier framework for the provision of Plant & Vehicle Hire (Operated & Non-Operated) and Associated Services, with an estimated total value of £11.6m over a four-year term.\nThe framework will support Lancashire County Council Fleet and Highways service areas, and will cover a broad range of plant items over 7 lots as detailed below;\nLot 1 - Non-Operated Plant\nLot 2 - Operated Plant\nLot 3 - Operated Vehicles\n",
    "link": "https://www.find-tender.service.gov.uk/Notice/112348-2026",
-   "first_seen": "2026-11-27"
-  },
-  "ocds-h6vhtk-07c535": {
-   "title": "Design Assistance to prepare specifications for a number  of structures projects",
-   "buyer": "Durham County Council",
-   "value": 50000,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-27T08:23:26+00:00",
-   "category": "Research and development services and related consultancy services",
-   "cpv_codes": [
-    "73000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "North East",
-   "summary": "Design Assistance to prepare specifications for a number  of structures projects NEPO212 - Support Services for the development of the Built \nEnvironment",
-   "link": "https://www.find-tender.service.gov.uk/Notice/112379-2026",
    "first_seen": "2026-11-27"
   },
   "ocds-h6vhtk-07c53c": {
@@ -16299,25 +15222,6 @@
    "summary": "The Council intends to appoint a suitably qualified Mechanical and Electrical Contractor to act as Principal Contractor for the design, supply, installation, testing, and commissioning of replacement office chiller plant with associated mechanical, electrical and building works at The Bristol & Bath Science Park, Emersons Green. The works are programmed for delivery during 2027, with all works to be completed and the installation fully operational by 25 June 2027.\nThe Council commissioned an engineering consultant to undertake an assessment of the existing office chiller plant to verify that its installed capacity remains appropriate for the building's cooling demand. The assessment concluded that the existing chillers are adequately sized, and consequently the replacement chillers will be",
    "link": "https://www.find-tender.service.gov.uk/Notice/112703-2026",
    "first_seen": "2026-11-27"
-  },
-  "ocds-h6vhtk-07c603": {
-   "title": "00454-AST Hazelmere Roof 2026",
-   "buyer": "Stonewater Limited",
-   "value": null,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-11-27T15:33:45+00:00",
-   "category": "",
-   "cpv_codes": [
-    "44112400",
-    "45260000",
-    "45261900"
-   ],
-   "type": "works",
-   "status": "active",
-   "region": "South East",
-   "summary": "Tender to procure a contractor for the replacement of roofs to communal stairwells and circulations areas at Hazelmere Close Barnett Wood Lane, Leatherhead, Surrey. Full details are available in the ITT documents, including specification.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.delta-esourcing.com/tenders/UK-UK-Leicester:-Roof./W8NC3J6T55\nTo respond to this opportunity, please click here: \nhttps://www.delta-esourcing.com/respond/W8NC3J6T55",
-   "link": "https://www.find-tender.service.gov.uk/Notice/112716-2026",
-   "first_seen": "2026-11-28"
   },
   "ocds-h6vhtk-06bcaf": {
    "title": "Sun Pavilion Catering Contract",
@@ -17691,7 +16595,7 @@
    "buyer": "Southern Housing",
    "value": 1480000.0,
    "deadline": "2027-01-15T12:00:00+00:00",
-   "published": "2026-12-09T14:22:38+00:00",
+   "published": "2026-12-16T14:37:58+00:00",
    "category": "",
    "cpv_codes": [
     "18000000",
@@ -17701,7 +16605,7 @@
    "status": "active",
    "region": "Not stated",
    "summary": "Provision of Uniform, Personal Protective Equipment (PPE) and Provision of an online portal for ordering these items",
-   "link": "https://www.find-tender.service.gov.uk/Notice/116641-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119266-2026",
    "first_seen": "2026-11-30"
   },
   "ocds-h6vhtk-07c727": {
@@ -18608,8 +17512,8 @@
    "title": "Asbestos Removal Works, Surveying & Air Testing",
    "buyer": "LONDON & QUADRANT HOUSING TRUST",
    "value": 9930000,
-   "deadline": "2027-01-05T12:00:00+00:00",
-   "published": "2026-12-01T14:56:36+00:00",
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "published": "2026-12-16T11:43:27+00:00",
    "category": "",
    "cpv_codes": [
     "50000000",
@@ -18619,8 +17523,8 @@
    "type": "services",
    "status": "active",
    "region": "North East",
-   "summary": "3.1\tDiscipline 1 - Asbestos Removals 3x lots: \n- Lot 1A - South (London) (Thames, South East, South West, South) estimated £150,000 per contractor PA (2x contractors)\n- Lot 1B - North (West, North East, East, North) estimated £150,000 per contractor PA (2x contractors)\n- Lot 1C - North West England estimated £50,000 PA (1x contractor)\nTo Include the following services: \n•\tAsbestos Remediation\n•\tAsbestos Removal\n•\tEmergency Works\nDiscipline 2 - Asbestos Surveying 3x lots:\n- Lot 2A - South (London) (Thames, Southeast, Southwest, South) estimated £320,000 per contractor PA (1x contractor)\n- Lot 2B - North (West, Northeast, East, North) estimated £320,000 per contractor PA (1x contractor)\n- Lot 2C - Northwest England estimated £90,000 PA (1x contractor)\nTo Include the following services: \n•\tAs",
-   "link": "https://www.find-tender.service.gov.uk/Notice/113663-2026",
+   "summary": "3.1\tDiscipline 1 - Asbestos Removals 3x lots:\n- Lot 1A - South (London) (Thames, South East, South West, South) estimated £150,000 per contractor PA (2x contractors)\n- Lot 1B - North (West, North East, East, North) estimated £150,000 per contractor PA (2x contractors)\n- Lot 1C - North West England estimated £50,000 PA (1x contractor)\nTo Include the following services:\n•\tAsbestos Remediation\n•\tAsbestos Removal\n•\tEmergency Works\nDiscipline 2 - Asbestos Surveying 3x lots:\n- Lot 2A - South (London) (Thames, Southeast, Southwest, South) estimated £320,000 per contractor PA (1x contractor)\n- Lot 2B - North (West, Northeast, East, North) estimated £320,000 per contractor PA (1x contractor)\n- Lot 2C - Northwest England estimated £90,000 PA (1x contractor)\nTo Include the following services:\n•\tAsbes",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119109-2026",
    "first_seen": "2026-12-02"
   },
   "ocds-h6vhtk-07c7f2": {
@@ -20097,23 +19001,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/114142-2026",
    "first_seen": "2026-12-03"
   },
-  "ocds-h6vhtk-07c919": {
-   "title": "Vehicle Hoists (2026)",
-   "buyer": "Home Office",
-   "value": 100000,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-12-02T13:59:17+00:00",
-   "category": "",
-   "cpv_codes": [
-    "42413500"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "The Buyer wishes to appoint a supplier to provide a complete vehicle-hoist solution at the Tourist Car Hall, Dover Eastern Docks, including the supply and installation of one new heavy-duty vehicle hoist, relocation and recommissioning of one existing four-tonne hoist, removal and compliant disposal of one ageing covert-bay hoist, associated enabling works, testing, commissioning, certification, warranty and handover, as detailed in the Statement of Requirements.\nThe Buyer may also require the supply and installation of additional vehicle hoists during the term of the Contract. However, there is no guarantee of any additional requirements or future work, and the Buyer makes no commitment to purchase further hoists under the Contract.\nThe successful Supplier must have the capability to unde",
-   "link": "https://www.find-tender.service.gov.uk/Notice/114144-2026",
-   "first_seen": "2026-12-03"
-  },
   "ocds-h6vhtk-07c91c": {
    "title": "T26-167ENV Horticultural Supplies",
    "buyer": "Derry City and Strabane District Council",
@@ -20317,7 +19204,7 @@
    "buyer": "Chesham Town Council",
    "value": null,
    "deadline": "2027-01-22T23:59:00+00:00",
-   "published": "2026-12-04T13:30:26+00:00",
+   "published": "2026-12-16T15:12:22+00:00",
    "category": "",
    "cpv_codes": [
     "43325000"
@@ -20326,7 +19213,7 @@
    "status": "active",
    "region": "South East",
    "summary": "The design and installation of a playground, including play equipment, surfacing, benches, bins and signage at Lowndes Park in Chesham.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/115147-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119321-2026",
    "first_seen": "2026-12-03"
   },
   "ocds-h6vhtk-07c955": {
@@ -21029,25 +19916,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/114546-2026",
    "first_seen": "2026-12-04"
   },
-  "ocds-h6vhtk-07c9f6": {
-   "title": "UR20 Robot",
-   "buyer": "UK Atomic Energy Authority",
-   "value": 90000,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-12-03T11:30:59+00:00",
-   "category": "",
-   "cpv_codes": [
-    "42997300",
-    "42900000",
-    "42990000"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "South East",
-   "summary": "The provision of a UR20 robot and associated peripherals as specified in T-138JA-26 - Document 5 - Statement of Requirements.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/114548-2026",
-   "first_seen": "2026-12-04"
-  },
   "ocds-h6vhtk-07c9fa": {
    "title": "Reach South Academy Trust ~ Cleaning Tender",
    "buyer": "Reach South Academy Trust",
@@ -21227,24 +20095,6 @@
    "region": "London",
    "summary": "This is an opening of the Onboarding Round 15 for Category 4 - Addressing resource inequality\nRounds will open and close throughout the lifetime of the Healthy Lives Dynamic Purchasing Vehicle at the Authorities discretion.\nThe initial \"Round\" for this Healthy Lives Dynamic Purchasing Vehicle will be open for twenty eight (28) calendar days.\nFollowing on from this, each \"Round\" will be open to new or previously unsuccessful Suppliers to submit their bid.\nA new Round will be opened within forty-eight (48) hours (excluding bank holidays and weekends) of a Round closing. Please note from time to time there may be a further delay in opening a new Round within the stated 48 hours. This means that applications can be submitted throughout the duration of the Healthy Lives Dynamic Purchasing Vehic",
    "link": "https://www.find-tender.service.gov.uk/Notice/114585-2026",
-   "first_seen": "2026-12-04"
-  },
-  "ocds-h6vhtk-07ca1f": {
-   "title": "FDIS - Cranwell Asbestos Removal to a single large property - FY2026/27 - Amey Central Region - East Midlands",
-   "buyer": "AMEY DEFENCE SERVICES LIMITED",
-   "value": 50000,
-   "deadline": "2026-12-16T11:59:00+00:00",
-   "published": "2026-12-03T12:53:44+00:00",
-   "category": "Refurbishment of run-down buildings",
-   "cpv_codes": [
-    "45262690",
-    "45262690"
-   ],
-   "type": "works",
-   "status": "active",
-   "region": "East Midlands",
-   "summary": "Central Region - East Midlands & North\nAsbestos removal and management of said works to a single large property near Cranwell.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/114615-2026",
    "first_seen": "2026-12-04"
   },
   "ocds-h6vhtk-07ca2e": {
@@ -26955,7 +25805,7 @@
    "buyer": "Oxfordshire County Council",
    "value": 200000.0,
    "deadline": "2027-01-15T12:00:00+00:00",
-   "published": "2026-12-10T11:45:20+00:00",
+   "published": "2026-12-16T15:05:34+00:00",
    "category": "",
    "cpv_codes": [
     "50000000"
@@ -26964,7 +25814,7 @@
    "status": "active",
    "region": "South East",
    "summary": "Oxfordshire County Council requires a suitably experienced Contractor to provide services for the collection, validation, handling and upload of traffic data from its Automatic Traffic Counter network, together with associated telemetry site visits, equipment maintenance, fault reporting and stock control.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/117004-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119307-2026",
    "first_seen": "2026-12-10"
   },
   "ocds-h6vhtk-07cf43": {
@@ -27886,23 +26736,6 @@
    "region": "Northern Ireland",
    "summary": "Derry City and Strabane District Council seeks to appoint a suitably qualified contractor for minor works at the following sites; Creggan Middle Reservoir; concrete repairs to the spillway channel and wave wall, installation of settlement monitoring point, pitching repairs and installation of toe drainage. Creggan Lower Reservoir; installation of access track, vegetation clearance and repairs to the bywash channel and pitching repairs. The works are anticipated to be completed with 16 weeks. Note that the above works do not constitute an exhaustive list of the works required under this contract, which shall be determined during the Invitation To Tender stage. Your submission must be submitted via eTendersNI, via this CFT. No other method of submissions will be accepted. Please refer to the",
    "link": "https://www.find-tender.service.gov.uk/Notice/117454-2026",
-   "first_seen": "2026-12-11"
-  },
-  "ocds-h6vhtk-07d03b": {
-   "title": "CHP Maintenance Neville Hall Hospital",
-   "buyer": "Aneurin Bevan University Health Board",
-   "value": 100000.0,
-   "deadline": "2026-12-16T12:00:00+00:00",
-   "published": "2026-12-11T10:40:41+00:00",
-   "category": "",
-   "cpv_codes": [
-    "50000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Wales",
-   "summary": "Aneurin Bevan Health Board requires a Maintenance Service for its Combined Heat and Power (CHP) System at Neville Hall Hospital.  The System has been maintained under a PFI agreement which is due to expire shortly and the Health Board is looking to award an initial one year maintenance agreement.\nThe awarded bidder will be expected to provide a fully comprehensive maintenance service covering all equipment identified within the specification, including planned preventative maintenance, major 60,000 hour overhaul, corrective maintenance, condition monitoring, technical support and emergency breakdown response",
-   "link": "https://www.find-tender.service.gov.uk/Notice/117473-2026",
    "first_seen": "2026-12-11"
   },
   "ocds-h6vhtk-07d041": {
@@ -28948,53 +27781,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/118178-2026",
    "first_seen": "2026-12-14"
   },
-  "ocds-h6vhtk-07d139": {
-   "title": "HHP Investment Works Framework - Lewis & Harris",
-   "buyer": "Hebridean Housing Partnership Ltd",
-   "value": null,
-   "deadline": "2027-01-29T12:00:00+00:00",
-   "published": "2026-12-14T09:56:22+00:00",
-   "category": "Construction work for houses",
-   "cpv_codes": [
-    "45211100",
-    "44221000",
-    "44221100",
-    "44221110",
-    "45421100",
-    "45421110",
-    "45421112",
-    "45421130",
-    "45421132",
-    "44221200",
-    "45421151",
-    "45211310",
-    "45232141",
-    "44112400",
-    "44112500",
-    "45260000",
-    "45261100",
-    "45261200",
-    "45310000",
-    "45311000",
-    "45311100",
-    "45311200",
-    "45317000",
-    "44313100",
-    "45342000",
-    "45233161",
-    "44115600",
-    "45211310",
-    "45261410",
-    "45320000",
-    "45261215"
-   ],
-   "type": "works",
-   "status": "active",
-   "region": "Scotland",
-   "summary": "This Invitation to Tender (ITT) is issued by Hebridean Housing Partnership Limited (HHP) for the establishment of the Lewis & Harris Investment Works Framework 2027–2032 (the Framework). The Framework will deliver HHP's planned investment works programme to its homes in the Isle of Lewis and Harris",
-   "link": "https://www.find-tender.service.gov.uk/Notice/117930-2026",
-   "first_seen": "2026-12-14"
-  },
   "ocds-h6vhtk-07d13a": {
    "title": "HHP Investment Works Framework - Lewis & Harris",
    "buyer": "Hebridean Housing Partnership Ltd",
@@ -29729,7 +28515,7 @@
    "buyer": "Cannock Chase District Council",
    "value": 30000,
    "deadline": "2027-01-04T12:00:00+00:00",
-   "published": "2026-12-14T15:43:29+00:00",
+   "published": "2026-12-16T14:35:03+00:00",
    "category": "",
    "cpv_codes": [
     "45112710"
@@ -29737,8 +28523,8 @@
    "type": "works",
    "status": "active",
    "region": "West Midlands",
-   "summary": "Cannock Chase Council is seeking a suitable contractor to plant a total of 230 trees, split across 34 sites throughout the district on Council owned land. \nOf the 230 trees, 176 trees are new locations and the contractor will be responsible for the planting and supply and installation of two wooden stakes, two ties, a 75 litre watering bag and irrigation pipe, metal mesh guard and 75cm circle of bark mulch per tree. \nOf the 230 trees, 54 are to replace trees that have failed over previous years. The existing stakes, ties and mesh guards can be reused, with a new 75cm circle of bark mulch applied per tree.\nThe trees will be supplied by the Council. Typically, they will be deciduous 8/10cm girth container grown trees, supplied in 45 litre grow bags. \nThe Council's objective is to increase th",
-   "link": "https://www.find-tender.service.gov.uk/Notice/118261-2026",
+   "summary": "Cannock Chase Council is seeking a suitable contractor to plant a total of 230 trees, split across 34 sites throughout the district on Council owned land.\nOf the 230 trees, 176 trees are new locations and the contractor will be responsible for the planting and supply and installation of two wooden stakes, two ties, a 75 litre watering bag and irrigation pipe, metal mesh guard and 75cm circle of bark mulch per tree.\nOf the 230 trees, 54 are to replace trees that have failed over previous years. The existing stakes, ties and mesh guards can be reused, with a new 75cm circle of bark mulch applied per tree.\nThe trees will be supplied by the Council. Typically, they will be deciduous 8/10cm girth container grown trees, supplied in 45 litre grow bags.\nThe Council's objective is to increase the t",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119264-2026",
    "first_seen": "2026-12-14"
   },
   "ocds-h6vhtk-07d1fa": {
@@ -29855,7 +28641,7 @@
    "buyer": "NOTTINGHAM COMMUNITY HOUSING ASSOCIATION LIMITED",
    "value": 1583333.33,
    "deadline": "2027-01-18T11:00:00+00:00",
-   "published": "2026-12-15T09:47:17+00:00",
+   "published": "2026-12-16T14:52:59+00:00",
    "category": "",
    "cpv_codes": [
     "39140000",
@@ -29866,7 +28652,7 @@
    "status": "active",
    "region": "Not stated",
    "summary": "NCHA maintains a stock of properties requiring the provision, replacement and maintenance of white goods, furniture and furnishings to support new tenancies, temporary accommodation, supported housing and void property turnaround.\nWe are seeking to appoint suitably qualified and experienced contractor(s) to deliver a high-quality, responsible and value for money service through a two-lot contract.\nThe procurement will consist of:\n•\tLot 1 - Supply and Delivery of White Goods, Furniture and Furnishings\n•\tLot 2 - Repair, Maintenance and Refurbishment of White Goods, Furniture and Furnishings.\nTenderers may bid for one or both lots.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/118434-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119286-2026",
    "first_seen": "2026-12-14"
   },
   "ocds-h6vhtk-07d214": {
@@ -30685,10 +29471,10 @@
   },
   "ocds-h6vhtk-069d83": {
    "title": "Railway Station Landlord Consent and Station Site surveys for Welcome Point installations",
-   "buyer": "RAIL DELIVERY GROUP LIMITED",
+   "buyer": "ATOC LIMITED",
    "value": 1000000,
    "deadline": "2027-02-12T12:00:00+00:00",
-   "published": "2026-12-15T11:10:12+00:00",
+   "published": "2026-12-16T10:28:33+00:00",
    "category": "",
    "cpv_codes": [
     "45213320",
@@ -30700,7 +29486,7 @@
    "status": "active",
    "region": "London",
    "summary": "The objective of this tender is to appoint a suitably qualified and experienced Supplier to provide integrated surveys, technical and structural assessments, detailed design, approvals and consents management, Designer and CDM Principal Designer duties, EIS coordination and final handover services for the Welcome Points Programme.\nATOC is looking for a supplier to identify the appropriate Welcome Point model, location and configuration for each station, develop coordinated designs, discharge its Designer and Principal Designer duties, manage applicable approvals and consents through to decisions and condition discharge, and coordinate EIS submissions and final handover through to documented acceptance by the relevant bodies.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/118519-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119032-2026",
    "first_seen": "2026-12-16"
   },
   "ocds-h6vhtk-07d296": {
@@ -31559,7 +30345,7 @@
    "buyer": "Places for People Group Ltd",
    "value": 37837215.53,
    "deadline": "2027-01-18T12:00:00+00:00",
-   "published": "2026-12-15T16:29:20+00:00",
+   "published": "2026-12-16T11:13:45+00:00",
    "category": "",
    "cpv_codes": [
     "39141000",
@@ -31613,8 +30399,8 @@
    "type": "works",
    "status": "active",
    "region": "Scotland",
-   "summary": "Places for People Group (PfP) is seeking tenders from suitably qualified and experienced suppliers for the establishment of a multi-supplier, multi-lot framework agreement for the design, supply and, where required, installation of kitchens and associated appliances across England and Scotland.\nThe framework will support kitchen requirements across PfP's Assets & Investment, New Developments (England & Scotland), Repairs & Facilities Management and Student Accommodation business areas. It will accommodate both supply-only and supply-and-installation arrangements, depending on the requirements of each lot.\nThe framework will be divided into six main lots, with geographical and tenure-based sub-lots where applicable:\nLot 1 – Assets & Investment: Supply-only kitchens across four geographical ",
-   "link": "https://www.find-tender.service.gov.uk/Notice/118862-2026",
+   "summary": "Places for People Group (PfP) is seeking tenders from suitably qualified and experienced suppliers for the establishment of a multi-supplier, multi-lot framework agreement for the design, supply and, where required, installation of kitchens and associated appliances across England and Scotland.\nThe framework will support kitchen requirements across PfP's Assets & Investment, New Developments (England & Scotland), Repairs & Facilities Management and Student Accommodation business areas. It will accommodate both supply-only and supply-and-installation arrangements, depending on the requirements of each lot.\nThe framework will be divided into six main lots, with geographical and tenure-based sub-lots where applicable:\nLot 1 - Assets & Investment: Supply-only kitchens across four geographical ",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119079-2026",
    "first_seen": "2026-12-16"
   },
   "ocds-h6vhtk-069913": {
@@ -31820,6 +30606,1185 @@
    "region": "East Midlands",
    "summary": "The scheme comprises the demolition of the former Robin Hood Chase shopping parade (former library, supermarket, takeaway and launderette units) and the construction of a new residential development of 17 no. new homes on Land off Robin Hood Chase, St Ann's, Nottingham (Phase 1). Plots 18-19 and the demolition of the garage block on Aster Road form a separate later phase (Phase 2) and are excluded from this Contract.\nThe accommodation comprises 10 no. two-storey houses (seven 3-bedroom / 5-person and three 2-bedroom / 4-person), a pair of 1-bedroom / 2-person maisonettes (Plots 6-7) and a two-storey block (Plots 13-17) containing 4 no. 2-bedroom / 4-person flats and 1 no. 1-bedroom / 2-person maisonette, each with its own ground floor entrance and private stair to the first floor units. Co",
    "link": "https://www.find-tender.service.gov.uk/Notice/118907-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d375": {
+   "title": "Research Translation and Industry Engagement Programme",
+   "buyer": "British Council",
+   "value": 100000.0,
+   "deadline": "2027-01-20T12:00:00+00:00",
+   "published": "2026-12-16T06:59:09+00:00",
+   "category": "",
+   "cpv_codes": [
+    "73110000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "London",
+   "summary": "The British Council seeks to commission a UK or India based university, higher education sector body, consultancy, or specialist organisation to undertake a strategic scoping study on research translation and industry engagement between UK universities and Indian industry. The appointed Supplier will be required not only to undertake the scoping study but also to design and pilot a capability enhancement programme informed by the findings of the scoping exercise. The commission therefore includes three interconnected phases:\n•\tScoping and needs assessment\n•\tProgramme design and curriculum development\n•\tPilot delivery, monitoring and evaluation",
+   "link": "https://www.find-tender.service.gov.uk/Notice/118916-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-06e9b4": {
+   "title": "DFC 6829961 IRISH STREET DEVELOPMENT SCHEME 2026",
+   "buyer": "The Department for Communities (DfC) and with Newry Mourne & Down District Council (NMDDC)",
+   "value": 13235000,
+   "deadline": "2027-03-15T23:59:59+00:00",
+   "published": "2026-12-16T08:51:03+00:00",
+   "category": "",
+   "cpv_codes": [
+    "71000000",
+    "45000000"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "Northern Ireland",
+   "summary": "The Authority is seeking a development proposal for this site known as “Irish Street Development Scheme\". The site is located within Downpatrick Town Centre, as defined within the Ards and North Down Area Plan and sits adjacent to the Primary Retail Core. The east end of the site falls within Downpatrick Centre Conservation Area, and the complete site lies within an area of Significant Archaeological Potential. The overall objective of this Procurement is to attract high quality development proposals that meet the Authority’s objectives for a high quality multi use scheme that is commercially led and provides sustainable urban regeneration. The Authority recognises the contribution that Suppliers can make to urban regeneration in terms of innovative high quality design, professional expert",
+   "link": "https://www.find-tender.service.gov.uk/Notice/118943-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d38a": {
+   "title": "PROVISION OF ENFORCEMENT AGENT SERVICES FOR THE COLLECTION OF CIVIL PARKING DEBT",
+   "buyer": "The District Council of Folkestone and Hythe",
+   "value": 1000000,
+   "deadline": "2027-01-29T13:00:00+00:00",
+   "published": "2026-12-16T09:00:19+00:00",
+   "category": "",
+   "cpv_codes": [
+    "79940000",
+    "98351110"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "South East",
+   "summary": "Folkestone & Hythe District Council (F&HDC) requires the appointment of TWO suitably qualified and experienced Enforcement Agent Provider to undertake the enforcement and recovery of unpaid parking penalty charge debts that have been registered with the Traffic Enforcement Centre (TEC) and for which a Warrant of Control has been issued by the Court.\nThe Providers shall deliver a professional, efficient, and compliant enforcement service in accordance with all relevant legislation, including the Traffic Management Act 2004, Tribunals, Courts and Enforcement Act 2007, the Taking Control of Goods (Miscellaneous Amendments) Regulations 2026. The service shall maximise debt recovery while ensuring fair, proportionate, and respectful treatment of residents, businesses, and vulnerable individuals",
+   "link": "https://www.find-tender.service.gov.uk/Notice/118949-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d38f": {
+   "title": "Hoo Leisure Centre – Replacement & Upgrade Air Handling Unit (AHU)",
+   "buyer": "Medway Council",
+   "value": 200000.0,
+   "deadline": "2027-01-29T17:00:00+00:00",
+   "published": "2026-12-16T09:10:03+00:00",
+   "category": "",
+   "cpv_codes": [
+    "39563530",
+    "42520000",
+    "45331210",
+    "45212100",
+    "45212110"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "South East",
+   "summary": "Medway Council is seeking quotes from prospective suppliers for replacement and upgrade of Air Handling Unit (AHU)at Hoo Leisure Centre. Medway Council operates a fully electronic procurement process and requires all bidders refer to the most up to date documents located within the Kent Business Portal and direct any communications they may have through the same system to support the integrity and transparency of this activity.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.kentbusinessportal.org.uk/tenders/UK-UK-Chatham:-Ventilation-ducting./545K96AR89\nTo respond to this opportunity, please click here: \nhttps://www.kentbusinessportal.org.uk/respond/545K96AR89",
+   "link": "https://www.find-tender.service.gov.uk/Notice/118958-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d399": {
+   "title": "Babik Court",
+   "buyer": "Newlon Housing Trust",
+   "value": 6000000.0,
+   "deadline": "2027-02-24T13:00:00+00:00",
+   "published": "2026-12-16T09:27:21+00:00",
+   "category": "",
+   "cpv_codes": [
+    "45262650",
+    "45320000",
+    "45321000"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "London",
+   "summary": "External Façade Remediation works, including firestopping around external façade penetrations, cavity barriers at parapet level and remediation of the curtain wall at compartment lines. Timber balcony decking to be replaced.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://newlon.delta-esourcing.com/tenders/UK-UK-London:-Cladding-works./8K2X727X66\nTo respond to this opportunity, please click here: \nhttps://newlon.delta-esourcing.com/respond/8K2X727X66",
+   "link": "https://www.find-tender.service.gov.uk/Notice/118971-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3ae": {
+   "title": "Thornhill Trail - Resurfacing Works",
+   "buyer": "Peak District National Park Authority",
+   "value": 45000,
+   "deadline": "2027-01-06T12:00:00+00:00",
+   "published": "2026-12-16T10:17:12+00:00",
+   "category": "",
+   "cpv_codes": [
+    "45233251"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "North East",
+   "summary": "The National Park Authority is looking for a suitably qualified and experienced contractor to undertake resurfacing works along a section of the Thornhill Trail. Location is Carr Lane, Thornhill, Derbyshire, S33 0AJ.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119012-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3b3": {
+   "title": "Study Abroad Student Accommodation Services",
+   "buyer": "LONDON METROPOLITAN UNIVERSITY",
+   "value": 3500000,
+   "deadline": "2027-02-05T17:00:00+00:00",
+   "published": "2026-12-16T10:23:42+00:00",
+   "category": "",
+   "cpv_codes": [
+    "98341000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "North East",
+   "summary": "London Metropolitan University is seeking to appoint a single accommodation provider to deliver Study Abroad Student Accommodation Services for approximately 80 students annually, for a period of 42 weeks per academic year.\nThe accommodation must be located within 30 minutes' travel time by public transport from the University's Holloway Road Campus and provide suitable furnished bedrooms, shared kitchen facilities, student welfare support, security, maintenance and associated accommodation management services.\nThe Contract will be for an initial period of three years, with the option to extend for two further one-year periods. The estimated total contract value is £3,500,000 excluding VAT, including all extension options.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119022-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3b5": {
+   "title": "Black Country-wide PCREF Independent Advisory and Assurance Function",
+   "buyer": "Black Country Healthcare NHS Foundation Trust",
+   "value": 58333.33,
+   "deadline": "2027-01-11T12:00:00+00:00",
+   "published": "2026-12-16T10:25:47+00:00",
+   "category": "",
+   "cpv_codes": [
+    "79419000",
+    "73210000",
+    "79315000",
+    "98133100",
+    "79313000",
+    "98200000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "West Midlands",
+   "summary": "We are looking to work with a partner to provide assurance, constructive challenge and meaningful community oversight of delivery of the Patient and Carer Race Equality Framework (PCREF) and the Trust’s anti-racism work across the Black Country. The requirement is to help ensure that racialised communities have a strong and credible voice in how the Trust identifies racial inequalities, makes decisions and delivers improvement, with a clear focus on translating community insight and evidence into measurable organisational action.\nThe successful provider will work across Dudley, Sandwell, Walsall and Wolverhampton, coordinating with local community partners and engaging inclusively with communities. The work will include scrutinising evidence and progress, bringing community priorities into",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119025-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3bd": {
+   "title": "Bishop's Stortford North Links Paths and Bridges (Cycle Route North)",
+   "buyer": "Bishop's Stortford Town Council",
+   "value": null,
+   "deadline": "2027-02-01T12:00:00+00:00",
+   "published": "2026-12-16T10:35:28+00:00",
+   "category": "",
+   "cpv_codes": [
+    "45221110",
+    "45233161",
+    "45233162"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "East of England",
+   "summary": "Bishop's Stortford Town Council is seeking to appoint a suitably qualified contractor to deliver a new 1.3km walking and cycling route, extending from Grange Paddocks Leisure Centre towards the northern boundary of the town.\nBishop's Stortford has a growing population with a need for sustainable transport options through the town and beyond. Whilst recreational walking and cycling forms part of the basis of this tender proposal, it is primarily designed to allow residents to travel efficiently as a viable alternative to vehicle use on the roads (especially for people travelling to and from work). The Town Council is also committed to the aim of protecting the Environment and the proposal goals are enshrined in its Strategic Plan for 2023-27 (available on the Town Council website www.bishop",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119041-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3cf": {
+   "title": "EBCT 480 Green Belt Review",
+   "buyer": "Erewash Borough Council",
+   "value": 70000.0,
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "published": "2026-12-16T11:04:49+00:00",
+   "category": "",
+   "cpv_codes": [
+    "71410000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "East Midlands",
+   "summary": "Erewash Borough Council (EBC) have now started work on a new Local Plan, which will be produced in conformity with the provisions of the new National Planning Policy Framework (NPPF) (Aug 2026). The Planning Policy team is currently embarking on developing an appropriate evidence base to ensure that a new Local Plan is able to be finalised and approved over the next 2.5 years, in line with Government expectations that councils should produce a Local Plan within a 30-month timeframe, once Gateway 1 is passed. This occurred at the end of October 2026. EBC are now seeking a suitably skilled contractor to manage the production of an NPPF-compliant Green Belt Review, assessing the purposes of the designation throughout Erewash which extends across 72% of the Borough. Given the notable time cons",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119072-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3d0": {
+   "title": "Tender for the Provision of Occupational Health and Employee Assistance Health Care Services to Employees",
+   "buyer": "Ards and North Down Borough Council",
+   "value": 650000,
+   "deadline": "2027-01-25T12:00:00+00:00",
+   "published": "2026-12-16T11:06:10+00:00",
+   "category": "",
+   "cpv_codes": [
+    "85140000",
+    "85140000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Northern Ireland",
+   "summary": "Tenders are sought by Ards and North Down Borough Council for the Provision of Occupational Health and Employee Assistance Health Care Services to Council Employees. \nThe requirement is split into 2no. Lots as follows:\n • Lot 1 - Occupational Health Service\n • Lot 2 - Employee Assistance Programme\nPlease see tender documents for full details of the requirement.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119073-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3d3": {
+   "title": "5233.JR.26 - Supply, Installation and Maintenance of a Benchtop Controlled-Atmosphere Hypoxic Workstation",
+   "buyer": "The University of Sheffield",
+   "value": 50000.0,
+   "deadline": "2027-01-08T12:00:00+00:00",
+   "published": "2026-12-16T11:11:35+00:00",
+   "category": "",
+   "cpv_codes": [
+    "38000000",
+    "50400000",
+    "51430000"
+   ],
+   "type": "goods",
+   "status": "active",
+   "region": "Yorkshire and the Humber",
+   "summary": "The University of Sheffield invites proposals for the supply, delivery, positioning, installation, commissioning, and training for one (1) benchtop controlled-atmosphere hypoxic workstation for the School of Medicine and Population Health, together with a 12-month baseline warranty and optional Years 2–5 post-warranty preventative maintenance and extended care cover.\nThe workstation requires programmable O2, CO2, temperature, and relative humidity control, H14 HEPA filtration, a transfer airlock, and full-front loading access for internal experimental apparatus, housed within a standard laboratory benchtop footprint. Contract award is anticipated in the week commencing 18 January 2027, with delivery and Site Acceptance Testing (SAT) required prior to the end of March 2027. Full technical s",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119077-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3d9": {
+   "title": "TACP 2026/27 - Works Associated with 8no. Properties in Ceredigion & Carmarthenshire",
+   "buyer": "ateb Housing Group Ltd",
+   "value": 225960.0,
+   "deadline": "2027-01-29T00:00:00+00:00",
+   "published": "2026-12-16T11:24:37+00:00",
+   "category": "",
+   "cpv_codes": [
+    "45000000",
+    "50000000"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "Wales",
+   "summary": "ateb is acquiring eight properties on the open market as part of the Welsh Government’s Transitional Accommodation Capital Programme (TACP) initiative. Six of the properties are in Ceredigion and two in Carmarthenshire.\nThe works being tendered are required to bring the properties up to meet the Welsh Housing Quality Standards (WHQS) reports prepared by ateb’s consultant G2 Ltd.\nateb is seeking to appoint two contractors to undertake the works across the two Counties. The successful contractors will be required to provide a programme of works demonstrating how the properties will be completed and made ready for occupation prior to the end of the financial year. This shall include the provision of all relevant testing , commissioning, and certification.\nThe successful contractors will be gi",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119089-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3e5": {
+   "title": "HHP Investment Works Framework - Uist & Barra",
+   "buyer": "Hebridean Housing Partnership Ltd",
+   "value": null,
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "published": "2026-12-16T11:44:21+00:00",
+   "category": "Construction work for houses",
+   "cpv_codes": [
+    "45211100",
+    "44221000",
+    "44221100",
+    "44221110",
+    "45421100",
+    "45421110",
+    "45421112",
+    "45421130",
+    "45421132",
+    "44221200",
+    "45421151",
+    "45211310",
+    "45232141",
+    "44112400",
+    "44112500",
+    "45260000",
+    "45261100",
+    "45261200",
+    "45310000",
+    "45311000",
+    "45311100",
+    "45311200",
+    "45317000",
+    "44313100",
+    "45342000",
+    "45233161",
+    "44115600",
+    "45211310",
+    "45261410",
+    "45320000",
+    "45261215"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "Scotland",
+   "summary": "This Invitation to Tender (ITT) is issued by Hebridean Housing Partnership Limited (HHP) for the establishment of the Uist & Barra Investment Works Framework 2027–2032 (the Framework). The Framework will deliver HHP's planned investment works programme to its homes in Uist and Barra.\nPlease note this replaces the contract notice DEC570752 which was incorrectly titled.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119112-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3e6": {
+   "title": "Provision of Gas and Electrical Audit Services",
+   "buyer": "North Ayrshire Council",
+   "value": 250000,
+   "deadline": "2027-01-27T12:00:00+00:00",
+   "published": "2026-12-16T11:44:43+00:00",
+   "category": "Auditing services",
+   "cpv_codes": [
+    "79212000",
+    "79210000",
+    "79212300",
+    "71631000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Scotland",
+   "summary": "North Ayrshire Council (“NAC”) invites tenders for the provision of gas and electrical audit services. NAC requires a supplier to carry out gas audits and electrical audits for new installations, servicing and repairs carried out by NAC's gas and electrical installers.\nThe anticipated contract start date is 1st April 2027 until 31st March 2030, with the option to extend by up to 24 months. Extensions will be at the sole discretion of NAC and subject to satisfactory performance and funding.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119113-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3e7": {
+   "title": "Post Office Branch - Levernside Road",
+   "buyer": "Post Office Limited",
+   "value": null,
+   "deadline": "2026-12-30T23:59:59+00:00",
+   "published": "2026-12-16T11:47:39+00:00",
+   "category": "",
+   "cpv_codes": [
+    "64114000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Scotland",
+   "summary": "Post Office Ltd is looking for a successful retailer to  either purchase or incorporate a Post Office Main into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Local branch - a dedicated Post Office area, a full range of services. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £8,000 - £14,000 per annum.\nFurther information can be found at: https://runapostoffice.co.uk/branch/levernside-road-post-office-g53-5eb?search_term=G53 5EB",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119114-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3e8": {
+   "title": "Clerk of Works services - term agreement",
+   "buyer": "South Lakes Housing",
+   "value": 150000,
+   "deadline": "2027-01-15T17:00:00+00:00",
+   "published": "2026-12-16T11:48:03+00:00",
+   "category": "",
+   "cpv_codes": [
+    "71315200",
+    "71315210",
+    "71315400"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "North West",
+   "summary": "South Lakes Housing (SLH) are looking to appoint a Clerk of Works to support the business in 2 distinct areas of our business and undertake inspections and reporting across it’s current and future sites. \n- SLH are aiming to deliver or acquire 250 new affordable homes across its new 3-year Business Strategy (2026-2029), with sites located (but not limited to) Kendal, Ulverston, Arnside, Barrow and Lancaster regions and need a traditional Clerk of Works to support this. \n- SLH deliver circa £8m worth of major works projects every year and are looking for a supplier who can offer ad-hoc support to deliver site based quality control and compliance inspections and sign off of completed works.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119115-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3e9": {
+   "title": "The design, construction, delivery, offloading and commissioning of an accessible self-contained toilet block",
+   "buyer": "West Bergholt Parish Council",
+   "value": null,
+   "deadline": "2027-02-05T16:00:00+00:00",
+   "published": "2026-12-16T11:48:25+00:00",
+   "category": "",
+   "cpv_codes": [
+    "24955000",
+    "34220000",
+    "45100000",
+    "45200000",
+    "45300000"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "East of England",
+   "summary": "The requirement is for a totally self contained toilet block with two male cubicles and urinals with two basins, radiator, hand dryer and two lights in one room, and a wheelchair accessible toilet with handrails, baby changing table, basin, hand dryer and radiator. Three toilet roll holders are required. The accessible toilet is to be fully DDA compliant, with an external access ramp and automatic door entry. A set of two steps are anticipated to be required to access the male toilets. An external sounding alarm is to be provided. Solar panels on the roof and battery storage is to provide all necessary electrical power with temperature controlled heating and hot water provided by LPG, such should similarly power a back-up generator. The floors, walls and ceiling are to be easily maintainab",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119116-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3f6": {
+   "title": "Post Office Branch - Brucehill Road",
+   "buyer": "Post Office Limited",
+   "value": null,
+   "deadline": "2026-12-30T23:59:59+00:00",
+   "published": "2026-12-16T12:11:48+00:00",
+   "category": "",
+   "cpv_codes": [
+    "64114000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Scotland",
+   "summary": "Post Office Ltd is looking for a successful retailer to  either purchase or incorporate a Post Office Local into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Local branch - a dedicated Post Office area, a full range of services. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £8,000 - £14,000 per annum. \nFurther information can be found at: https://runapostoffice.co.uk/branch/brucehill-road-post-office-g82-4ew?search_term=G82 4EW",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119142-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d3ff": {
+   "title": "Skips, Containers and Gantries - inspection, maintenance and replacement programme",
+   "buyer": "Bournemouth, Christchurch and Poole Council",
+   "value": 200000,
+   "deadline": "2027-01-20T23:59:00+00:00",
+   "published": "2026-12-16T12:30:15+00:00",
+   "category": "",
+   "cpv_codes": [
+    "50514000",
+    "44613300",
+    "44613700",
+    "44613800"
+   ],
+   "type": "goods",
+   "status": "active",
+   "region": "South West",
+   "summary": "Bournemouth, Christchurch and Poole (BCP) Council require a Supplier(s) to deliver a maintenance programme for Roll on/Roll off (RoRo) skips, standard skips, gantries and shipping containers, including the purchase of new units as required by BCP Council, including at its three Recycling Centres. \nThe works are being carried out on behalf of the Environment Team at BCP Council. \nThe tender will consist of 2 Lots:\n1. Lot 1 - maintenance and repair of RoRo skips, standard skips, \n2. Lot 2 - purchase of new RoRo skips, standard skips, gantries and shipping containers",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119154-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d412": {
+   "title": "Supply and Management of Microsoft 365 Charity Licences for St Basils",
+   "buyer": "ST BASILS",
+   "value": null,
+   "deadline": "2027-01-04T15:00:00+00:00",
+   "published": "2026-12-16T13:10:11+00:00",
+   "category": "",
+   "cpv_codes": [
+    "48000000",
+    "72268000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "North East",
+   "summary": "St Basils Housing Association invites suitably qualified suppliers to submit competitive tenders for the provision, renewal and management of Microsoft 365 charity licences.\nThe contract will replace the existing managed Microsoft 365 licensing arrangement.\nThe successful supplier will be required to provide:\nMicrosoft 365 charity licensing at competitive rates.\nMonthly invoicing.\nFlexibility to increase or decrease licence quantities monthly.\nFixed pricing throughout the 12-month contract.\nDedicated account management and regular review meetings.\nAppropriate service-level agreements and technical support.\nThe ability for St Basils' ICT team to administer licence changes where possible.\nTransparent pricing, including upfront and recurring costs.\nThe contract will support St Basils' operati",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119187-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d413": {
+   "title": "Leeds Culture Strategy Renewal (Previously Tender_657)",
+   "buyer": "Leeds City Council",
+   "value": null,
+   "deadline": "2027-01-18T12:00:00+00:00",
+   "published": "2026-12-16T13:10:17+00:00",
+   "category": "",
+   "cpv_codes": [
+    "79419000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Yorkshire and the Humber",
+   "summary": "Leeds is at a pivotal moment in its development. As the city celebrates Leeds 400 and works towards the ambitions of becoming a Healthy, Growing, Thriving and Resilient City, culture, creativity, and heritage have an important ‘civic infrastructure’ role to play in addressing inequality, improving quality of life, and supporting inclusive growth. Culture is a defining part of Leeds’s identity and extends beyond arts and cultural organisations to encompass the everyday experiences, creativity, and traditions of communities across the city. Leeds benefits from a rich cultural ecology that includes cultural institutions, creative businesses, community organisations, heritage assets, festivals, public art, libraries, museums, artists and freelancers. Together, these make a significant contribu",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119188-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d419": {
+   "title": "L26061-T-JWSJ Coffee Shop Multi Lot Tender",
+   "buyer": "LONDON LUTON AIRPORT OPERATIONS LIMITED",
+   "value": null,
+   "deadline": "2026-12-18T12:00:00+00:00",
+   "published": "2026-12-16T13:21:40+00:00",
+   "category": "Hotel, restaurant and retail trade services",
+   "cpv_codes": [
+    "55000000",
+    "55000000",
+    "55000000",
+    "55000000",
+    "55000000",
+    "55000000",
+    "55000000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Not stated",
+   "summary": "London Luton Airport Operations Limited (\"LLA\") is voluntarily advertising this opportunity through Find a Tender solely to enhance the profile and visibility of the opportunity. LLA does not consider to be subject to the Procurement Act 2023 and publication of this notice does not constitute an acceptance that the Procurement Act 2023 applies to LLA or to this procurement.\nLondon Luton Airport (LLA) is seeking to appoint Coffee Led Concession partners. This Coffee led Multi Lot Concession tender consists of 9 units/spaces in both airside and landside locations. This is a multi- category and lot tender for operators in the Coffee led category. The contract period is seven years for each lot and tendered opportunity.\nThis is a two-stage procurement process. Applicants successfully completin",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119197-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d421": {
+   "title": "Partnership Learning Trust ~ Catering Tender",
+   "buyer": "Partnership Learning Trust",
+   "value": null,
+   "deadline": "2027-01-22T12:00:00+00:00",
+   "published": "2026-12-16T13:32:12+00:00",
+   "category": "",
+   "cpv_codes": [
+    "55524000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "London",
+   "summary": "The successful Supplier will be required to provide Catering services for Eastbury primary and James Cambell Primary Schools,\nPlease note that this PSQ is running concurrently alongside the ITT. You will need to register separately for both the PSQ and the ITT. If you have any questions around the PSQ or the ITT please use the message centre feature in the ITT section of LTMS.\nConcurrent Competitive Flexible Procedure:\nThe Contracting Authority intends to award the contract on the basis of the most advantageous tender, assessed against criteria linked to the subject matter of the contract.\nThe contract value currently is forecast to have sales of £501k between the two schools in this academic year but the expectation is that this will rise with improved uptake.\nThe successful Supplier will",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119206-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d426": {
+   "title": "L26062-T-JWSJ Grab & Go Multi Lot Notice",
+   "buyer": "LONDON LUTON AIRPORT OPERATIONS LIMITED",
+   "value": null,
+   "deadline": "2026-12-18T12:00:00+00:00",
+   "published": "2026-12-16T13:37:12+00:00",
+   "category": "Hotel, restaurant and retail trade services",
+   "cpv_codes": [
+    "55000000",
+    "55000000",
+    "55000000",
+    "55000000",
+    "55000000",
+    "55000000",
+    "55000000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Not stated",
+   "summary": "London Luton Airport Operations Limited (\"LLA\") is voluntarily advertising this opportunity through Find a Tender solely to enhance the profile and visibility of the opportunity. LLA does not consider to be subject to the Procurement Act 2023 and publication of this notice does not constitute an acceptance that the Procurement Act 2023 applies to LLA or to this procurement.\nLondon Luton Airport (LLA) is seeking to appoint Food & Beverage Multi Lot Concession partners, consisting of 6 units/spaces in both airside and landside locations as summarised below. This is a multi- category and lot tender for operators in the Food & Beverage category. Bidders will need to evidence that they can deliver results in line with the airport's ambitions to enhance the retail experience and Food & Beverage ",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119212-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-06e693": {
+   "title": "Learning Disabilities and Autism Community Support Services",
+   "buyer": "Westminster City Council",
+   "value": 2048460,
+   "deadline": "2027-02-08T12:00:00+00:00",
+   "published": "2026-12-16T14:28:49+00:00",
+   "category": "",
+   "cpv_codes": [
+    "85310000",
+    "85312000",
+    "85312100",
+    "85312510",
+    "85310000",
+    "85312000",
+    "85312100",
+    "85312510",
+    "85310000",
+    "85312000",
+    "85312100",
+    "85312510",
+    "85310000",
+    "85312000",
+    "85312100",
+    "85312510"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "London",
+   "summary": "Westminster City Council and the Royal Borough of Kensington and Chelsea invite tenders to deliver services to support Adults with a Learning Disability and/or Autism in the community. \nThe procurement covers the WCC Enablement Centre (Lot 1), the RBKC Moderate-to-Complex Community Service (Lot 2) and separate Volunteering Opportunities Service contracts for Westminster (Lot 3A) and Kensington and Chelsea (Lot 3B); suppliers may bid for one or more lots, subject to the award restrictions set out in the ITT.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119260-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d427": {
+   "title": "SEAFRONT SKIP HIRE",
+   "buyer": "Bournemouth, Christchurch and Poole Council",
+   "value": 200000,
+   "deadline": "2027-01-20T23:59:00+00:00",
+   "published": "2026-12-16T13:44:00+00:00",
+   "category": "",
+   "cpv_codes": [
+    "90511000",
+    "90512000",
+    "90513000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "South West",
+   "summary": "Provision of skip hire services across the BCP seafront, including delivery, collection, and waste management. Services include mixed and dedicated waste skips, with ongoing and ad hoc requirements between Highcliffe and Lake Pier.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119216-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d429": {
+   "title": "Light Touch Flexible Framework Agreement for the provision of goods and services for Norfolk and Suffolk Music Hub NCCT43585",
+   "buyer": "Norfolk County Council",
+   "value": 3912000,
+   "deadline": "2027-01-29T10:00:00+00:00",
+   "published": "2026-12-16T13:45:26+00:00",
+   "category": "",
+   "cpv_codes": [
+    "79710000",
+    "79952000",
+    "79952000",
+    "79710000",
+    "79710000",
+    "79952000",
+    "79710000",
+    "79952000",
+    "79710000",
+    "79952000",
+    "80500000",
+    "37300000",
+    "37300000",
+    "37300000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "East of England",
+   "summary": "Light Touch Flexible Framework Agreement for the provision of goods and services for Norfolk and Suffolk Music Hub NCCT43585.\nA Music Hub is a partnership coordinated by a Hub Lead Organisation (HLO) that is responsible for supporting, delivering and enabling high quality music education for children and young people within a local area. Norfolk County Council is the HLO for the Norfolk and Suffolk Music Hub and is responsible for reporting to Arts Council England. The Norfolk and Suffolk Music Hub is overseen by an Executive Board made up of partners, local and national stakeholders and is chaired by an Independent Chair. 3. Background\nThe vision for all Music Hub partnerships is to enable children and young people to learn to sing, play an instrument and create music together, and to hav",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119220-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d42a": {
+   "title": "The Supply of Street Furniture Tolcarne Car Park Newquay",
+   "buyer": "CORSERV SOLUTIONS LIMITED",
+   "value": 60000,
+   "deadline": "2026-12-21T15:00:00+00:00",
+   "published": "2026-12-16T13:45:27+00:00",
+   "category": "",
+   "cpv_codes": [
+    "34928400",
+    "34928450"
+   ],
+   "type": "goods",
+   "status": "active",
+   "region": "South West",
+   "summary": "Corserv Solutions Ltd is seeking quotations from suitably qualified suppliers for the potential supply of external street furniture, security bollards and planters.\nThe anticipated requirements are outlined in the enquiry documents. All quantities are indicative and subject to confirmation.\nWhere specific manufacturers or products are referenced, equivalent alternatives may be considered, provided they meet the required technical specifications and quality standards. Corserv Solutions Ltd welcomes enquiries from suppliers capable of providing all or part of the  requirements.\nInterested suppliers are invited to contact the Procurement Team to obtain further information, including detailed technical specifications and anticipated requirements.For further information, please contact:\nCorserv",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119221-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d431": {
+   "title": "Provision of Remote Dispensing Service",
+   "buyer": "Imperial College Healthcare NHS Trust",
+   "value": null,
+   "deadline": "2027-01-20T12:00:00+00:00",
+   "published": "2026-12-16T14:01:01+00:00",
+   "category": "Pharmacy services",
+   "cpv_codes": [
+    "85149000",
+    "85100000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "London",
+   "summary": "Imperial College Healthcare NHS Trust (\"the Authority\") is seeking to procure a Remote Dispensing Service for its outpatients. Prescriptions issued by the Authority will be dispensed by the supplier from appropriately registered remote premises and delivered to patients at their home or another agreed location, including refrigerated medicines. The service will initially support the Authority's renal outpatients (an estimated 1,500–2,000 patients); other clinical specialities may be added during the contract.<br/><br/>To express interest and participate in the tender, please register and apply via the Atamis e-Sourcing Portal: https://atamis-1928.my.site.com/s/Welcome",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119230-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d432": {
+   "title": "Contract Hire of Minibuses & Vans for Derby College Group",
+   "buyer": "Derby College Group",
+   "value": 700000,
+   "deadline": "2027-01-26T12:00:00+00:00",
+   "published": "2026-12-16T14:04:51+00:00",
+   "category": "",
+   "cpv_codes": [
+    "34136100",
+    "34136200",
+    "34115200",
+    "34120000",
+    "34114400",
+    "34100000",
+    "34136000",
+    "34136100",
+    "34136200",
+    "34115200",
+    "34120000",
+    "34114400",
+    "34100000",
+    "34136000"
+   ],
+   "type": "goods",
+   "status": "active",
+   "region": "East Midlands",
+   "summary": "DCG operates a small fleet of minibuses and vans supporting learner transport, curriculum activity and Estates operations across its campuses. Vehicles are currently hired on a short-term basis from a supplier whose servicing base is outside the region, which creates avoidable resourcing pressure on DCG staff each time a vehicle is due for service, MOT or repair.\nDCG is therefore seeking to replace these arrangements with new vehicles on a fixed-term contract hire (lease), with routine servicing and MOTs delivered locally to the Roundhouse campus in Derby.\nThe intended outcome of the process is to determine the most advantageous tender (MAT) for each DCG lot and appoint a supplier able to deliver new vehicles by DCG's target dates, supported by local servicing that minimises operational do",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119233-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d43d": {
+   "title": "Re-design, supply and install play equipment and safety surfacing as required to extend an existing play facility at Haspalls Road Recreation Ground, Swaffham, PE37 7NZ",
+   "buyer": "Swaffham Town Council",
+   "value": 170000,
+   "deadline": "2027-02-05T23:59:59+00:00",
+   "published": "2026-12-16T14:26:54+00:00",
+   "category": "",
+   "cpv_codes": [
+    "37535000",
+    "43325000",
+    "45112723",
+    "45236210"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "North East",
+   "summary": "Swaffham Town Council invites tenders for the design, supply and installation of a new inclusive play area for children aged 1 to 6 years, extending the existing play facilities at Haspalls Road Recreation Ground, Swaffham, PE37 7NZ. The contract includes accessible and sensory play equipment, swings, climbing and imaginative-play features, safety surfacing, associated groundworks, foundations, drainage, installation, independent post-installation inspection and handover. The completed play area must be safe, durable, accessible and compliant with applicable standards, including BS EN 1176 and BS EN 1177. The available budget is £170,000 excluding VAT, with completion required by 14 May 2027.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119255-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d440": {
+   "title": "Gypsy & Traveller Site Waste Removal and Cleaning",
+   "buyer": "Bedford Borough Council",
+   "value": 200000.0,
+   "deadline": "2027-01-16T12:00:00+00:00",
+   "published": "2026-12-16T14:29:53+00:00",
+   "category": "",
+   "cpv_codes": [
+    "90611000",
+    "90900000",
+    "90910000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "East of England",
+   "summary": "A contractor is required to provide waste clearance services and regular site cleaning on the Council’s two gypsy and traveller sites",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119261-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d446": {
+   "title": "Tender For Provision Of Waste Wood Treatment Outlet",
+   "buyer": "Yorwaste Ltd",
+   "value": 840000.0,
+   "deadline": "2027-01-21T12:00:00+00:00",
+   "published": "2026-12-16T14:40:17+00:00",
+   "category": "",
+   "cpv_codes": [
+    "90514000",
+    "03416000",
+    "90510000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Yorkshire and the Humber",
+   "summary": "Yorwaste Ltd (“the Company”) is a waste management and recycling company based and operating in North Yorkshire. The Company is owned by North Yorkshire Council and City of York Council but run at arms-length. \nIn accordance with the Procurement Act 2023, the Company is inviting tenders for the provision of a waste wood treatment outlet for the reprocessing, recycling, material recovery and energy recovery of mixed Grade C and Grade D waste wood arising from the Company's Household Waste Recycling Centres and Waste Transfer Stations. \nThe Company will arrange transportation of the waste wood to the Contractor's nominated delivery point using its own haulage arrangements or a separately appointed haulage contractor. The deliveries are expected to arrive on walking floor trailers however fin",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119273-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d448": {
+   "title": "Conversion & Specialist Works Framework",
+   "buyer": "Bristol City Council",
+   "value": 17600000.0,
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "published": "2026-12-16T14:46:04+00:00",
+   "category": "",
+   "cpv_codes": [
+    "45000000",
+    "45111250",
+    "45223200",
+    "45112700",
+    "45232450"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "South West",
+   "summary": "Conversion & Specialist Works Framework\nLot 1 - Conversion, Extensions, Refurbishment & Adaptations Works\nLot 2 - Enabling & Investigation Works\nLot 3a - Non-Structural & Structural Repairs & Maintenance Works\nLot 3b - Specialist Structural Works\nLot 4 - External Works, Landscaping, Environmental Restoration & Drainage Works",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119276-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d452": {
+   "title": "LET Education Trust tender for catering services",
+   "buyer": "LET EDUCATION TRUST",
+   "value": 1655214.0,
+   "deadline": "2027-02-08T10:00:00+00:00",
+   "published": "2026-12-16T14:57:04+00:00",
+   "category": "",
+   "cpv_codes": [
+    "55524000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Not stated",
+   "summary": "LET Education Trust is a growing family of primary and secondary schools across Lancashire. The Trust are seeking a catering contractor to provide catering services to four of their schools, two primary and two secondary. The contract will be awarded for a period of 3 years commencing 1st September 2027 with an option to extend for a further one plus one years, which will be measured on the achievement of agreed Key Performance Indicators (KPI’s), from Day One of the contract. The Client is seeking a partnership to continue to maximise the opportunity of the catering facilities and to further enhance the dining experience for both staff and students. There is an opportunity to consider investment proposals which can be used to update the current facilities.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119294-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d457": {
+   "title": "HEIW WALES ASYLUM SEEKERS & REFUGEE DOCTORS (WARD)",
+   "buyer": "Health Education and Improvement Wales",
+   "value": 410000.0,
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "published": "2026-12-16T14:59:55+00:00",
+   "category": "",
+   "cpv_codes": [
+    "80000000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Wales",
+   "summary": "Health Education and Improvement Wales (HEIW) have a requirement to provide proactive support to asylum seeker and refugee doctors and dentists to further extend their English language and general communication skills and go on to pass relevant English examinations that are required for professional registration with the General Medical Council (GMC) or General Dental Council (GDC).",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119301-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-06bc10": {
+   "title": "1114EVEBS - Audio and Visual Equipment for City Hall and Wider Estate",
+   "buyer": "Leicester City Council",
+   "value": 800000.0,
+   "deadline": "2027-01-27T12:00:00+00:00",
+   "published": "2026-12-16T15:03:07+00:00",
+   "category": "",
+   "cpv_codes": [
+    "48000000",
+    "48000000"
+   ],
+   "type": "goods",
+   "status": "active",
+   "region": "East Midlands",
+   "summary": "Leicester City Council is seeking to appoint supplier(s) for the provision of audio-visual (AV) equipment across meeting and conference facilities within City Hall and the Council's wider operational estate.\nThe procurement has been structured into two separate lots, with Lot 1 covering specified rooms within City Hall and Lot 2 covering requirements across the wider operational estate.\nThe maximum potential contract duration is 10 years. This extended duration is intended to accommodate the anticipated lifecycle of the equipment, enabling it to remain operational until it reaches the end of its useful life.\nTo view tender documentation please view advert via Panacea, when tender documentation is complete please ensure you submit it via the Panacea submission portal. Submissions will not b",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119303-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07917a": {
+   "title": "Criminal Exploitation &amp; Disruption Hub",
+   "buyer": "London Borough of Lambeth",
+   "value": 322000.0,
+   "deadline": "2027-02-05T12:00:00+00:00",
+   "published": "2026-12-16T15:03:43+00:00",
+   "category": "",
+   "cpv_codes": [
+    "85312400",
+    "75200000",
+    "85300000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "London",
+   "summary": "The service will provide targeted support to Lambeth residents aged 18-34 who are vulnerable to criminal exploitation, serious violence, repeat victimisation and related safeguarding concerns. The service will operate as a core component of Lambeth&apos;s wider Criminal Exploitation &amp; Disruption Hub model and support a coordinated multi-agency response to the growing challenge of exploitation affecting young adults.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119306-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d459": {
+   "title": "Public Art Commission for Hafan Y Dderwen Extra Care Scheme, Penarth",
+   "buyer": "Wales and West Housing Association Ltd",
+   "value": 120000.0,
+   "deadline": "2027-02-01T17:00:00+00:00",
+   "published": "2026-12-16T15:08:50+00:00",
+   "category": "",
+   "cpv_codes": [
+    "92310000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Wales",
+   "summary": "Mae Enfys Developments, cangen ddatblygu Cymdeithas Tai Wales & West, yn chwilio am artist uchelgeisiol a llawn dychymyg i gynllunio a chreu gwaith celf gyhoeddus barhaol ar gyfer Hafan y Dderwen, cynllun gofal ychwanegol newydd ym Mhenarth. ⁠⁠\nMae hwn yn gyfle cyffrous i greu gwaith celf unigryw sy'n rhan annatod o'r mannau cyhoeddus o amgylch y datblygiad, gan wneud profiadau bob dydd preswylwyr ac ymwelwyr yn fwy pleserus a meithrin cysylltiadau cryfach â'r gymuned ehangach. ⁠ ⁠ ⁠\nRydym yn gwahodd artistiaid i fynegi eu diddordeb (gan gynnwys artistiaid unigol, partneriaethau artistiaid, grwpiau o artistiaid a stiwdios sy'n cael eu harwain gan artistiaid. Rhaid bod ganddynt hanes profedig o greu gwaith celf gyhoeddus barhaol o safon uchel, y profiad proffesiynol a thechnegol i gyflawni ",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119313-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d45c": {
+   "title": "Gas Servicing, Maintenance and Plumbing Term Contract",
+   "buyer": "University of South Wales",
+   "value": 790000.0,
+   "deadline": "2027-02-26T12:00:00+00:00",
+   "published": "2026-12-16T15:13:16+00:00",
+   "category": "",
+   "cpv_codes": [
+    "50531200",
+    "50720000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Wales",
+   "summary": "The University of South Wales is seeking a single provider for the servicing, maintenance and repair of gas appliances and heating plant across its estate, together with ad hoc plumbing and drainage works and a 24 hour, 7 day emergency call-out service.\nAttendance at a mandatory site visit is required. Registration for a site visit closes at 12:00 noon on Friday 15 January 2027 and visits will be completed by Friday 22 January 2027.\nThe Invitation to Tender and all associated documents are available through eTenderWales. itt code 127389 \nTenderer clarifications must be submitted through eTenderWales by 12:00 noon on Friday 12 February 2027.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119322-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d45f": {
+   "title": "One Horton Heath Public Bus Service",
+   "buyer": "Eastleigh Borough Council",
+   "value": 1250000,
+   "deadline": "2027-01-29T23:59:00+00:00",
+   "published": "2026-12-16T15:13:57+00:00",
+   "category": "",
+   "cpv_codes": [
+    "60100000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "South East",
+   "summary": "Eastleigh Borough Council (the Authority) is seeking to procure a Public Bus Service to serve the One Horton Heath development in Horton Heath, Eastleigh. The route shall serve the destinations of Eastleigh and Hedge End station and Eastleigh town centre and Southampton city centre. \nThe service will operate with a minimum of 60-minute intervals from early summer 2027 with the option for the Authority to increase this to 30-minute intervals from April 2028.\nThis shall be operated as a public bus under a Public Service Vehicle (PSV) Operator's Licence.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119325-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-06fa81": {
+   "title": "Provision of Window Cleaning, Reactive Cleaning & Associated Services (2026-30)",
+   "buyer": "University of Strathclyde",
+   "value": 1302282.0,
+   "deadline": "2027-01-20T12:00:00+00:00",
+   "published": "2026-12-16T15:19:51+00:00",
+   "category": "Accommodation, building and window cleaning services",
+   "cpv_codes": [
+    "90911000",
+    "90911300",
+    "90911200",
+    "90911100"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Scotland",
+   "summary": "This Contract Notice relates to a project to establish a Contract for the Provision of Window Cleaning, Reactive Cleaning & Associated Services (2026-30) (UOS-45472-2026).",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119333-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d464": {
+   "title": "Scaffolding",
+   "buyer": "University of Salford",
+   "value": 120000.0,
+   "deadline": "2027-01-22T12:00:00+00:00",
+   "published": "2026-12-16T15:20:12+00:00",
+   "category": "",
+   "cpv_codes": [
+    "44212310"
+   ],
+   "type": "goods",
+   "status": "active",
+   "region": "North West",
+   "summary": "The University of Salford is seeking to engage a contractor to provide Scaffolding services across the University Estate. \nFor full tender information and to express an interest please visit our InTend portal via https://supplier.in-tend.co.uk/salford/home.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119334-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d465": {
+   "title": "NEP Partner Framework",
+   "buyer": "Northumbria Healthcare NHS Foundation Trust",
+   "value": 5000000.0,
+   "deadline": "2027-02-15T12:00:00+00:00",
+   "published": "2026-12-16T15:20:15+00:00",
+   "category": "",
+   "cpv_codes": [
+    "72224000",
+    "72212442",
+    "72224000",
+    "80510000",
+    "72212441",
+    "48442000",
+    "48442000",
+    "72212441",
+    "48442000",
+    "48442000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "North East",
+   "summary": "The Authority intends to establish a Framework for the provision of advisory, consultancy, and optimisation services to support the ongoing development and effective use of NEP Cloud and related services. The focus is on helping NEP and its members gain maximum value from the platform through continuous improvement, informed decision-making, and alignment with evolving NHS priorities. Procurement Ref: C485970 / NH2283.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119335-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d466": {
+   "title": "West Highland Museum: Architect-Led Multi-Disciplinary Design Team",
+   "buyer": "West Highland Museum Trust",
+   "value": null,
+   "deadline": "2027-02-08T12:00:00+00:00",
+   "published": "2026-12-16T15:20:35+00:00",
+   "category": "Architectural, engineering and planning services",
+   "cpv_codes": [
+    "71240000",
+    "71220000",
+    "71000000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Scotland",
+   "summary": "The West Highland Museum (WHM), the ‘Client, seeks a suitably qualified design team to be their creative partner, in the delivery of the redevelopment of the West Highland Museum.\nThe commission has two appointment stages:\n- Development Stage: develop and coordinate the design, stakeholder consultation, support cost plan development (by a separately appointed Quantity Surveyor) and prepare information for the relevant National Lottery Heritage Fund (Heritage Fund) development-stage review and the Client’s decision to proceed to delivery.\n- Delivery Stage (subject to the Client exercising the break clause and confirming the appointment): technical design, procurement, production, installation, commissioning and completion of the works.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119336-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d469": {
+   "title": "DHSC:RFI Steps to Safety National Support Partner Project",
+   "buyer": "Department of Health & Social Care",
+   "value": 2000000.0,
+   "deadline": "2027-01-29T17:00:00+00:00",
+   "published": "2026-12-16T15:38:16+00:00",
+   "category": "",
+   "cpv_codes": [
+    "73000000",
+    "85000000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Not stated",
+   "summary": "Background\nHis Majesty’s Government (HMG) works to deliver better life chances for all. The Department of Health and Social Care (DHSC) are seeking to commission a partner to provide national support to NHS Integrated Care Board (ICBs) rolling out the Steps to Safety programme for victims and survivors of domestic abuse and sexual violence (DASV). \nThe national support partner will provide targeted mobilisation and delivery support to ICBs, develop resources that can be adapted locally, enable peer learning, and provide support with commissioning. The support partner will also provide support with general practice engagement and work to embed victims and survivors’ voices in national and local service delivery and design.\nTo participate in this tender opportunity, please follow the followi",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119362-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d46a": {
+   "title": "The UK's Real Estate Investment and Infrastructure Forum (UKREiiF) Pavillion Design",
+   "buyer": "CONNECTED PLACES CATAPULT",
+   "value": null,
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "published": "2026-12-16T15:22:59+00:00",
+   "category": "",
+   "cpv_codes": [
+    "79952000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Not stated",
+   "summary": "Supply the design of the CPC Pavilion for the UKREiiF 2027 event, taking place at the Royal Armouries in Leeds from 18-20 May 2027.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119342-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d470": {
+   "title": "CAFM & Asset management system - 2026",
+   "buyer": "The Education Training Collective",
+   "value": null,
+   "deadline": "2027-01-22T16:00:00+00:00",
+   "published": "2026-12-16T15:30:01+00:00",
+   "category": "",
+   "cpv_codes": [
+    "48000000"
+   ],
+   "type": "goods",
+   "status": "active",
+   "region": "North East",
+   "summary": "ETC is seeking to appoint a single supplier to provide, implement, host and support a modern cloud-based Computer Aided Facilities Management (CAFM) and Asset Management System.\nThe primary objective of the contract is to establish a single integrated platform for the management of estates assets, maintenance operations, statutory compliance, contractor management and estates reporting across all ETC sites which comprise of 7 individual main buildings over 5 sites.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119353-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d471": {
+   "title": "Provision of Beach Cleaning in Pembrokeshire",
+   "buyer": "Pembrokeshire County Council",
+   "value": 525000.0,
+   "deadline": "2027-02-01T14:00:00+00:00",
+   "published": "2026-12-16T15:30:42+00:00",
+   "category": "",
+   "cpv_codes": [
+    "90680000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Wales",
+   "summary": "Pembrokeshire County Council (the Council) invites you to submit a bid (called a “tender”) to provide comprehensive beach cleaning & management, waste bin emptying, and fly-tipping removal services across all designated public amenity beaches and adjacent areas within Pembrokeshire. The primary objective is to uphold high environmental and aesthetic standards, ensuring that beaches and surrounding environments are safe, clean, and welcoming for residents and visitors.\nThe contract will be for a 3 year period with an option to extend for a further period of up to 24 months.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119354-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-0783b8": {
+   "title": "DHSC: Health Survey for England 2028-31",
+   "buyer": "Department of Health & Social Care",
+   "value": 37200000.0,
+   "deadline": "2027-02-17T12:00:00+00:00",
+   "published": "2026-12-16T15:47:43+00:00",
+   "category": "",
+   "cpv_codes": [
+    "79311000",
+    "79311200",
+    "79311300",
+    "73110000",
+    "72316000",
+    "72317000",
+    "85111810",
+    "85145000",
+    "85148000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "North East",
+   "summary": "The Department of Health and Social Care (DHSC) is looking to appoint a contractor to deliver the Health Survey for England (HSE) for the 2028–2031 survey years. HSE is the principal national survey used to measure and monitor the health of adults and children living in private households in England. It provides nationally representative information on health status, health-related behaviours, long-term conditions, disease prevalence and health inequalities, combining interview data with physical and biological measurements. Its findings support national and local policymaking, inform the planning of health services and enable monitoring of trends over time.\nThe proposed requirement covers end-to-end survey delivery, including survey development, sampling, participant recruitment, mixed-mo",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119368-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d478": {
+   "title": "Cyclical Electrical Inspections & Remediations (EICRs) 2027",
+   "buyer": "Curo Places Limited",
+   "value": 2817337,
+   "deadline": "2027-01-11T17:00:00+00:00",
+   "published": "2026-12-16T15:48:30+00:00",
+   "category": "",
+   "cpv_codes": [
+    "71314100"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "South West",
+   "summary": "Curo are looking to appoint two providers to complete cyclical electrical inspections and remediations. This includes but is not limited to;\n• Electrical Inspection Testing (EICRs) across all general needs, market rent, choice and commercial offices/shops\n• We may on occasion ask for EICRs to be completed in our empty homes or communal areas\n• Remedial works identified from the inspection\n• Smoke detection updates and/or replacements\nThe successful service providers will be awarded five-year contracts with no option to extend.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119370-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d47d": {
+   "title": "Competitive Land, Design and Build Ballymena",
+   "buyer": "Ark Housing Association",
+   "value": 0,
+   "deadline": "2027-01-18T23:59:59+00:00",
+   "published": "2026-12-16T15:55:34+00:00",
+   "category": "",
+   "cpv_codes": [
+    "45000000"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "Northern Ireland",
+   "summary": "Ark Housing Association seeks to appoint successful economic operator(s) to provide Land, Design and Build projects in Ballymena for the provision of new build social housing. This will include the supply of land, design and construction of homes to meet statutory requirements, DfC Housing Association Guide and regulatory requirements and Ark Housing Association design standards and performance specifications. The competition seeks a minimum of 10 properties up to a maximum of 50.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119377-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-078e31": {
+   "title": "Provision of medical aid insurance to the British Embassy Luanda",
+   "buyer": "Foreign, Commonwealth and Development Office",
+   "value": 300000,
+   "deadline": "2027-01-18T16:00:00+00:00",
+   "published": "2026-12-16T15:56:26+00:00",
+   "category": "",
+   "cpv_codes": [
+    "66512220"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Not stated",
+   "summary": "To identify a reputable supplier that will provide 100% outpatient consultation fees, diagnostic tests, and treatment with a specialist if consented by individual including but not limited to pediatrician, gynecologist, dermatologist, physiotherapist, dentist, ophthalmologist, urologist, and psychiatrist in selected public hospitals and private clinics up to the annual ceiling amount.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119378-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d47f": {
+   "title": "Vital Signs Monitors and Associated Equipment",
+   "buyer": "Belfast Health and Social Care Trust",
+   "value": 5159403.03,
+   "deadline": "2027-01-29T23:59:59+00:00",
+   "published": "2026-12-16T15:57:55+00:00",
+   "category": "",
+   "cpv_codes": [
+    "33000000",
+    "33100000",
+    "33195000",
+    "33195100",
+    "33000000",
+    "33100000",
+    "33195000",
+    "33195100",
+    "33000000",
+    "33100000",
+    "33195000",
+    "33195100"
+   ],
+   "type": "goods",
+   "status": "active",
+   "region": "Northern Ireland",
+   "summary": "Vital Signs Monitors and Associated Equipment 6070828",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119380-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d480": {
+   "title": "2026-066 Engineering: Electricity Generation, Demand, Storage, Transmission and Distribution",
+   "buyer": "Ofgem",
+   "value": 1200000.0,
+   "deadline": "2027-01-15T12:00:00+00:00",
+   "published": "2026-12-16T16:01:17+00:00",
+   "category": "",
+   "cpv_codes": [
+    "71300000",
+    "79410000",
+    "65200000",
+    "65300000",
+    "65400000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Not stated",
+   "summary": "The provision of technical and engineering advice and services to assist the E&T directorate in delivering its core responsibilities for Electricity Distribution, Electricity Transmission, Electricity Generation and Electricity Storage. The use of this contract is to fulfil short term aims or peaks in workload where recruitment is not appropriate.\nSuccessful delivery will give Ofgem confidence that technical proposals have been reviewed consistently and objectively. Advice provided through the contract should help identify risks, highlight evidence gaps and improve understanding of the options available\nDescription of Services:  \nShort written advice \nRapid technical input \nReview of a specific issue \nDetailed technical reports \nStructured assessment of company submissions \nUndertaking sit",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119383-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d482": {
+   "title": "Harlow Underpass and Carpark Artwork",
+   "buyer": "Harlow District Council",
+   "value": 320000.0,
+   "deadline": "2027-01-22T12:00:59+00:00",
+   "published": "2026-12-16T16:03:13+00:00",
+   "category": "",
+   "cpv_codes": [
+    "50760000",
+    "45215500",
+    "45221200",
+    "37820000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "East of England",
+   "summary": "Harlow District Council has been delivering a phased Underpass Improvement Programme to enhance the appearance, safety and attractiveness of pedestrian routes throughout the town. More than half of the Council's underpasses have already been improved through previous phases of the programme, with completed sites receiving positive feedback and contributing to wider placemaking and regeneration objectives.\nThis procurement represents the next phase of the programme and seeks to deliver public artwork across the remaining identified underpasses, together with artwork opportunities at the Town Centre multi-storey car park stairwell elevations. The programme forms part of the Council's ongoing commitment to improving the public realm, creating more welcoming spaces for residents and visitors, ",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119386-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-0780a3": {
+   "title": "DATA GOVERNANCE SUPPORT",
+   "buyer": "Tyne and Wear Passenger Transport Executive T/A Nexus",
+   "value": 200000.0,
+   "deadline": "2027-01-22T12:00:00+00:00",
+   "published": "2026-12-16T16:03:53+00:00",
+   "category": "",
+   "cpv_codes": [
+    "72221000",
+    "72300000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "North East",
+   "summary": "Nexus is seeking to appoint a suitably qualified and experienced specialist consultancy to undertake an assessment of its current data management maturity and develop a sustainable Enterprise Data Management capability. \nThe purpose of this commission is to assess its current data management maturity and design a sustainable enterprise data management capability.  \n The appointed Supplier will be required to assess existing arrangements, identify gaps and opportunities for improvement, develop a target data operating model and governance frameworks, and produce a prioritised and costed three-year implementation roadmap. \nThe commission will establish the foundations required to improve data governance, reporting, analytics, data quality and future AI-enabled data optimisation.  The focus i",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119388-2026",
+   "first_seen": "2026-12-16"
+  },
+  "ocds-h6vhtk-07d484": {
+   "title": "Internal Reconfiguration Works",
+   "buyer": "Stanwell School",
+   "value": 100000,
+   "deadline": "2027-02-05T15:00:00+00:00",
+   "published": "2026-12-16T16:04:35+00:00",
+   "category": "",
+   "cpv_codes": [
+    "45000000"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "Wales",
+   "summary": "The works is the removal of internal partition walls to create an open-plan school library facility, inclusive of re-screeding the floor, adapting the existing suspended ceiling, installing and moving heating facilities (radiators) and electrical sockets.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119391-2026",
    "first_seen": "2026-12-16"
   }
  }

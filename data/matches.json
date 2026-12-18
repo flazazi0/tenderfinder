@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-17T11:48:16.629697+00:00",
+ "updated": "2026-12-18T11:28:56.557590+00:00",
  "tenders": [
+  {
+   "title": "2135 - RTPI Cloud Hosted System (Multi-lot)",
+   "buyer": "Aberdeenshire Council",
+   "region": "Scotland",
+   "value": null,
+   "deadline": "2027-01-29T14:00:00+00:00",
+   "first_seen": "2026-12-18",
+   "category": "IT services: consulting, software development, Internet and support",
+   "score": 1,
+   "why": "\"value for money\" in summary",
+   "summary": "Aberdeenshire Council currently operates a Real-Time Passenger Information (RTPI) service comprising digital display hardware, timetable management software, and real-time data services delivered through a combination of suppliers.\nTo support improved flexibility, accountability and value for money, the Council intends to procure replacement services through a multi-lot procurement structure.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/119870-2026"
+  },
+  {
+   "title": "Nature Investment Vehicle: Outline Business Plan and Delivery Framework",
+   "buyer": "ENTERPRISE CHESHIRE AND WARRINGTON",
+   "region": "Not stated",
+   "value": 80000,
+   "deadline": "2027-01-14T23:59:59+00:00",
+   "first_seen": "2026-12-18",
+   "category": "",
+   "score": 1,
+   "why": "\"feasibility\" in summary",
+   "summary": "Nature is key infrastructure for growth, providing not just a public good in its own right but supporting vital ecosystem services, supporting the water cycle, air quality, passive cooling, and agriculture amongst others. There are significant economic costs associated with nature degradation, including more frequent flood and drought events, and significant economic benefits that can be realised as a co-benefit to nature restoration. \nRecent work undertaken across the sub-region has identified significant local opportunities to utilise nature and environmental investment as a mechanism for delivering multiple outcomes simultaneously. These include our recent Local Nature Recovery Strategy, the recent Weaver-Gowy feasibility study, and our ongoing work on water planning - alongside the sig",
+   "link": "https://www.find-tender.service.gov.uk/Notice/120007-2026"
+  },
   {
    "title": "Strategic Flood Risk Assessment Level 1 - Surrey Heath Local Plan Review",
    "buyer": "Surrey Heath Borough Council",
@@ -259,7 +285,7 @@
    "score": 6,
    "why": "Business and management consultancy, \"town centre\" in title",
    "summary": "North Northamptonshire Council is considering the future introduction of parking charges and/or parking restrictions within town centres across North Northamptonshire.\nParking policy can influence town centre vitality, visitor behaviour, retail performance, congestion, sustainable transport choices, parking availability, and local authority finances. Evidence from other local authorities is often mixed and can be influenced by local circumstances, economic conditions, and the design of charging regimes.\nTo inform future policy development, the Council wishes to commission an independent, desk-based comparative assessment of the impacts of introducing parking charges and parking restrictions in towns comparable to those within North Northamptonshire.\nThe study should identify lessons, oppor",
-   "link": "https://www.find-tender.service.gov.uk/Notice/118888-2026"
+   "link": "https://www.find-tender.service.gov.uk/Notice/120219-2026"
   },
   {
    "title": "Utility Management and Performance Services",

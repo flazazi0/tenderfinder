@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-18T11:28:56.557590+00:00",
+ "updated": "2026-12-19T10:54:17.457760+00:00",
  "tenders": [
+  {
+   "title": "The design and submission of a planning application for SANG at Field Common",
+   "buyer": "Elmbridge Borough Council",
+   "region": "Not stated",
+   "value": 50000.0,
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "first_seen": "2026-12-19",
+   "category": "",
+   "score": 3,
+   "why": "Urban planning",
+   "summary": "1.5 Elmbridge Borough Council (EBC) is seeking to appoint a suitably qualified and experienced consultant to design a Suitable Alternative Natural Greenspace (SANG) at Land at Field Common Farm, Field Common Lane, Walton on Thames, Surrey, KT12 3QD (Field Common), prepare and submit a planning application and secure planning permission for the proposed use of the site as SANG on behalf of the council.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/120302-2026"
+  },
+  {
+   "title": "Evidence Review & GAP analysis for customer regional planning",
+   "buyer": "Consumer Council for Water",
+   "region": "North East",
+   "value": 25000,
+   "deadline": "2027-01-22T12:00:00+00:00",
+   "first_seen": "2026-12-19",
+   "category": "",
+   "score": 3,
+   "why": "Evaluation consultancy",
+   "summary": "CCW are seeking an external consultant to produce an analytical report on the current evidence of consumer representation and engagement in regional water planning. This will identify key evidence gaps and develop practical recommendations for ensuring consumers are effectively represented, with their interests reflected in future regional planning arrangements.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/120526-2026"
+  },
+  {
+   "title": "Landau Forte Charitable Trust - Catering Tender",
+   "buyer": "Landau Forte Charitable Trust",
+   "region": "East Midlands",
+   "value": null,
+   "deadline": "2027-04-16T12:00:00+01:00",
+   "first_seen": "2026-12-19",
+   "category": "",
+   "score": 1,
+   "why": "\"value for money\" in summary",
+   "summary": "The Requirement  \nThe successful Supplier will be required to provide Catering Tendered service for Landau Forte Charitable Trust \n•Contract start date: August 1st 2027.\n•Contract value: Circa1.9m in the year, excluding VAT. \n•Contract length: Three {3} +1 +1 under review with the Trust\n•Number of schools: 6 Schools\nWhat is the vision?\nTo provide high-quality, nutritious and sustainable catering services that enhance health, wellbeing, attendance, engagement and educational outcomes whilst delivering value for money and supporting the Trust's wider ambitions for inclusion, personal development and operational sustainability.\nWe recognise that nutrition is fundamental to learning, wellbeing and achievement. Our catering services will therefore be an integral component of the Trust's educati",
+   "link": "https://www.find-tender.service.gov.uk/Notice/120625-2026"
+  },
   {
    "title": "2135 - RTPI Cloud Hosted System (Multi-lot)",
    "buyer": "Aberdeenshire Council",

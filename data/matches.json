@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-23T12:30:53.798842+00:00",
+ "updated": "2026-12-24T12:39:25.964401+00:00",
  "tenders": [
+  {
+   "title": "Proposed Contract for Water Play Feasibility Study Brief",
+   "buyer": "Redditch Borough Council",
+   "region": "Not stated",
+   "value": 25000,
+   "deadline": "2027-03-01T12:00:00+00:00",
+   "first_seen": "2026-12-24",
+   "category": "",
+   "score": 6,
+   "why": "Feasibility study, advisory service, analysis, \"feasibility\" in title",
+   "summary": "Proposed Contract for Water Play Feasibility Study Brief  - Redditch",
+   "link": "https://www.find-tender.service.gov.uk/Notice/121966-2026"
+  },
   {
    "title": "Invitation to Tender for the Provision of a Brand Development and Strategic Market Services",
    "buyer": "Bolsover District Council",
@@ -45,13 +58,13 @@
    "buyer": "Stotfold Town Council",
    "region": "Not stated",
    "value": 50000,
-   "deadline": "2027-03-05T23:59:59+00:00",
+   "deadline": "2027-03-05T12:00:00+00:00",
    "first_seen": "2026-12-23",
    "category": "",
    "score": 1,
    "why": "\"green book\" in summary",
    "summary": "Stotfold Town Council invites tenders from suitably qualified providers for two lots. Lot 1 is HR Support and Lot 2 is Health and Safety Support. Tenderers may bid for either lot or both, and the Council may award each lot to a different provider.\nLot 1 covers HR advice, employee relations, case management, recruitment, contracts and policies, pay and conditions, training and reporting. It includes a first-year review of all employment contracts against the NJC Green Book and a review of the Council's pay scales.\nLot 2 covers competent-person health and safety advice, audits and inspections, risk assessment, fire safety, incident and RIDDOR support, contractor management, events, training and reporting. It includes an annual audit with inspections of the town council sites.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/121463-2026"
+   "link": "https://www.find-tender.service.gov.uk/Notice/122216-2026"
   },
   {
    "title": "RBBC-ADP-Market Operator for Redhill Market",

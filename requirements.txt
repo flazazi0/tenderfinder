@@ -1,1 +1,6 @@
-streamlit
+streamlit==1.69.0
+pandas>=2.2,<4
+pydeck>=0.9,<1
+altair>=5,<7
+detector-sdk==0.4.1
+psycopg[binary]>=3.2,<4

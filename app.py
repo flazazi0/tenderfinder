@@ -11,8 +11,16 @@ from datetime import datetime, timedelta, timezone
 
 import streamlit as st
 
+import tf_events
+
 MATCHES_FILE = os.path.join("data", "matches.json")
 NEW_DAYS = 2  # how long a tender keeps its "New" label
+
+if st.query_params.get("analytics") == "1":
+    st.set_page_config(page_title="Tender Finder Analytics", page_icon="📊", layout="wide")
+    import tf_admin
+    tf_admin.run()
+    st.stop()
 
 st.set_page_config(page_title="Tender Finder", page_icon="📋", layout="centered")
 
@@ -90,6 +98,7 @@ rows = [r for r in rows if r["days_left"] >= 0]
 
 new_count = sum(r["is_new"] for r in rows)
 st.caption(f"Updated {updated:%A %d %B, %H:%M} UTC · {len(rows)} open tenders that fit · {new_count} new")
+analytics = tf_events.privacy_controls()
 
 # --- Controls ---------------------------------------------------------------
 
@@ -97,10 +106,18 @@ show = st.segmented_control(
     "Show",
     ["New", "Last 7 days", "Closing this week", "All open"],
     default="New",
+    on_change=tf_events.track,
+    args=("filter",),
 )
-search = st.text_input("Search", placeholder="e.g. business case, regeneration, Devon")
+search = st.text_input(
+    "Search", placeholder="e.g. business case, regeneration, Devon",
+    key="tender_search", on_change=tf_events.search_changed,
+)
 regions = sorted({r["region"] for r in rows})
-picked_regions = st.multiselect("Region", regions, placeholder="All regions")
+picked_regions = st.multiselect(
+    "Region", regions, placeholder="All regions",
+    on_change=tf_events.track, args=("region",),
+)
 
 # --- Filter -----------------------------------------------------------------
 
@@ -132,7 +149,9 @@ right.download_button(
     file_name=f"tenders {today:%d %b %Y}.csv",
     mime="text/csv",
     disabled=not shown,
-    use_container_width=True,
+    width="stretch",
+    on_click=tf_events.track,
+    args=("download",),
 )
 
 if not shown:
@@ -141,10 +160,18 @@ if not shown:
     else:
         st.write("Nothing matches. Try clearing the search or region.")
 
-for row in shown:
+for index, row in enumerate(shown):
     with st.container(border=True):
         label = ":green-badge[New] " if row["is_new"] else ""
-        st.markdown(f"{label}**[{row['title']}]({row['link']})**")
+        key = f"{index}_{row['link'].rsplit('/', 1)[-1]}"
+        if analytics:
+            st.link_button(
+                f"{label}**{row['title']}**", row["link"], type="tertiary",
+                key=f"notice_{key}", on_click=tf_events.track, args=("open", row),
+                icon=":material/open_in_new:", icon_position="right",
+            )
+        else:
+            st.markdown(f"{label}**[{row['title']}]({row['link']})**")
 
         urgent = row["days_left"] <= 7
         closes = f"Closes {row['closes']} ({row['days_left']} days left)"
@@ -152,6 +179,11 @@ for row in shown:
             f"{row['buyer']} · {row['region']} · {money(row['value'])} · "
             + (f":red[{closes}]" if urgent else closes)
         )
-        with st.expander("Details"):
+        details_key = f"details_{key}"
+        with st.expander(
+            "Details", key=details_key,
+            on_change=tf_events.details_changed if analytics else "ignore",
+            args=(details_key, row),
+        ):
             st.caption(f"Why it matched: {row['why']}")
             st.write(row["summary"] or "No description given.")

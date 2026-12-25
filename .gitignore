@@ -1,0 +1,7 @@
+.streamlit/secrets.toml
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.sqlite*
+*Tender_Finder_Key*

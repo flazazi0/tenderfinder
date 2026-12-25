@@ -24,6 +24,8 @@ if st.query_params.get("analytics") == "1":
 
 st.set_page_config(page_title="Tender Finder", page_icon="📋", layout="centered")
 
+# Streamlit's page does not expose a --background-color CSS variable.
+panel = "#151a24" if st.context.theme.type == "dark" else "#ffffff"
 st.markdown("""
 <style>
 .stApp {
@@ -41,7 +43,11 @@ header[data-testid="stHeader"] {
     background: transparent;
 }
 [data-testid="stMainBlockContainer"] {
-    background-color: var(--background-color);
+    background-color: PANEL_COLOR;
+    margin: 5.5rem auto 3rem;
+    padding: 1.75rem clamp(1rem, 4vw, 2.25rem) 2.25rem;
+    width: calc(100% - 2rem);
+    box-shadow: 0 1.25rem 4rem rgba(0, 10, 33, .22);
     border-radius: 1rem;
 }
 @media (max-width: 70rem) {
@@ -50,7 +56,7 @@ header[data-testid="stHeader"] {
     }
 }
 </style>
-""", unsafe_allow_html=True)
+""".replace("PANEL_COLOR", panel), unsafe_allow_html=True)
 
 
 @st.cache_data(ttl=600)

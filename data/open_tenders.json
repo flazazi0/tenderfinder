@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-24T12:39:25.964401+00:00",
+ "last_run": "2026-12-25T12:25:56.500681+00:00",
  "tenders": {
   "ocds-h6vhtk-06f452": {
    "title": "UK DTE Projects (various upcoming)",
@@ -6761,7 +6761,7 @@
    "buyer": "Swanage Town Council",
    "value": 475000,
    "deadline": "2027-01-08T12:00:00+00:00",
-   "published": "2026-12-18T18:09:32+00:00",
+   "published": "2026-12-24T12:44:44+00:00",
    "category": "",
    "cpv_codes": [
     "90911000"
@@ -6770,7 +6770,7 @@
    "status": "active",
    "region": "South West",
    "summary": "The Council invites response to this Invitation to Tender (ITT) from suitably qualified suppliers (\"Suppliers\") for the provision of cleaning services to the Council's public toilets.\nThe key objective of the Tender is to appoint a competent supplier to provide high-quality cleaning services to the Council's public toilets to provide a positive image of the area, both for the local community as well as visitors.\nThe public toilets in Swanage provide a vital community asset to an area that has a wide range of community-related attractions and events incorporating sporting, leisure, heritage and cultural activities in addition to its reputation as the 'Queen of English seaside towns'.\nThe current contract commenced on 4 April 2022.\nThe Tender is for the delivery of the Public Toilet cleaning",
-   "link": "https://www.find-tender.service.gov.uk/Notice/120620-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122365-2026",
    "first_seen": "2026-11-24"
   },
   "ocds-h6vhtk-07c1cb": {
@@ -9202,27 +9202,6 @@
    "region": "South East",
    "summary": "UKRI-STFC is seeking to engage with specialist gas network providers that are registered under the Gas Industry Registration Scheme (GIRS) and have the capacity, capability, skills and competencies required to deliver a comprehensive gas network maintenance service.\nThe requirement relates to the planned and preventative maintenance of UKRI-STFC's private gas distribution network ensuring the safe and reliable flow of gas across the network and the provision of suitable records and evidence to support external audits, demonstrating compliance, safety and operational performance.",
    "link": "https://www.find-tender.service.gov.uk/Notice/112553-2026",
-   "first_seen": "2026-11-27"
-  },
-  "ocds-h6vhtk-07c5a8": {
-   "title": "Cisco support and subscriptions",
-   "buyer": "Bracknell Forest Borough Council",
-   "value": 119999.2,
-   "deadline": "2026-12-24T17:00:00+00:00",
-   "published": "2026-11-27T12:34:11+00:00",
-   "category": "",
-   "cpv_codes": [
-    "48210000",
-    "50610000",
-    "50312300",
-    "72710000",
-    "72000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "South East",
-   "summary": "The council is procuring Cisco software subscriptions and hardware support.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/112561-2026",
    "first_seen": "2026-11-27"
   },
   "ocds-h6vhtk-07c5a9": {
@@ -12050,25 +12029,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/113849-2026",
    "first_seen": "2026-12-02"
   },
-  "ocds-h6vhtk-07c869": {
-   "title": "Survey and Coding Certification for BSC RHIBs",
-   "buyer": "Home Office",
-   "value": 72000,
-   "deadline": "2026-12-24T17:00:00+00:00",
-   "published": "2026-12-07T03:47:55+00:00",
-   "category": "",
-   "cpv_codes": [
-    "34511100",
-    "34513550",
-    "50241100"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "This is notice of a Tender opportunity to perform the annual MCA Workboat survey and issue of MCA Workboat Code 3 certifications for each Border Security Command (BSC) RHIB for a full five-year certification period. The work should begin on 1st February 2027\nThe full package of works required is detailed in the Statement of Requirements and Pricing Tool available via the ITT.\nThe RHIBs are built in accordance with MCA Work Boat Code Edition 2 Amendment 1 and hold current certification for operation category 4/3R 10 Nautical Miles\nThe full package of works required is detailed in the Statement of Requirements and Pricing Tool available via the ITT. This is includes the location information for the site of the works. Please ensure you are familiar with thelocation requirements before bidding",
-   "link": "https://www.find-tender.service.gov.uk/Notice/115371-2026",
-   "first_seen": "2026-12-02"
-  },
   "ocds-h6vhtk-069720": {
    "title": "Domestic Abuse Safe Accommodation",
    "buyer": "Cheshire West and Chester Council",
@@ -14141,23 +14101,6 @@
    "region": "North East",
    "summary": "PLEASE SEE TENDER DOCUMENT FOR ALL TERMS AND CONDITONS AND FOR FORMS THAT MUST BE COMPLETED TO TENDER.\nTenders are invited for the provision of grounds maintenance services in accordance with the site schedules and service specification.  Suppliers should provide a clear, itemised tender and explain how they will deliver the required works and the commercial terms.\nThe Grounds maintenance services will cover:\n•\tWavendon Heights (excluding football pitches)\n•\tWavendon Recreation Ground (excluding football pitches) and green areas to the front and side of Wavendon Parish Office and Little Oaks Nursery building\n•\tSt Mary's Green (Walton Road)\n•\tSmall piece of land (traffic island) at the top of Stockwell Lane\n•\tAllotment Site - Glebe Farm (32 plots and 14 raised beds)\n•\tAllotment Site - Eagle",
    "link": "https://www.find-tender.service.gov.uk/Notice/114686-2026",
-   "first_seen": "2026-12-04"
-  },
-  "ocds-h6vhtk-07ca46": {
-   "title": "Cambridgeshire Handyperson Service",
-   "buyer": "South Cambridgeshire District Council",
-   "value": 243975.0,
-   "deadline": "2026-12-24T13:00:00+00:00",
-   "published": "2026-12-03T14:10:11+00:00",
-   "category": "",
-   "cpv_codes": [
-    "85300000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "East of England",
-   "summary": "SCDC is working with Councils in Cambridgeshire to recommission a Handyperson Service which is valued by local communities. Key elements of this service: • Delivers a home safety check and low-level housing adaptations and is a key element of delivering on the early intervention and prevention offer by reducing, preventing or delaying the point at which people need long term care and support. • Makes a key contribution to maintaining and improving the condition of housing, promoting wellbeing, making people safe, reducing the risk of falls, preventing unnecessary hospital admissions, and facilitating early discharge from hospital. • Is primarily for older people but also supports adults under 65 who have a long-term disability and are in need of support from a handyperson service. • Is tru",
-   "link": "https://www.find-tender.service.gov.uk/Notice/114693-2026",
    "first_seen": "2026-12-04"
   },
   "ocds-h6vhtk-07ca47": {
@@ -20876,7 +20819,7 @@
    "buyer": "Maldon Town Council",
    "value": 315000,
    "deadline": "2027-01-15T12:00:00+00:00",
-   "published": "2026-12-22T16:20:19+00:00",
+   "published": "2026-12-24T21:05:37+00:00",
    "category": "",
    "cpv_codes": [
     "77314000"
@@ -20885,7 +20828,7 @@
    "status": "active",
    "region": "East of England",
    "summary": "Maldon Town Council invites tenders from suitably qualified and experienced contractors for the provision of grounds maintenance and floral display services within Maldon, Essex.\nThe contract will commence on 1 April 2027 for an initial period of three years, ending on 31 March 2030, with the option to extend by up to a further two years, subject to satisfactory performance and mutual agreement.\nThe services include:\n- Grounds maintenance of three closed churchyards, two public gardens, four allotment sites and various open spaces.\n- Grass cutting, hedge cutting, shrub and flower bed maintenance and other associated grounds maintenance activities.\n- Provision, planting, installation, watering, maintenance and seasonal removal of summer and autumn/winter floral displays, including hanging b",
-   "link": "https://www.find-tender.service.gov.uk/Notice/121619-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122418-2026",
    "first_seen": "2026-12-12"
   },
   "ocds-h6vhtk-06a2e2": {
@@ -30867,11 +30810,11 @@
    "first_seen": "2026-12-24"
   },
   "ocds-h6vhtk-07dabd": {
-   "title": "SCC - CM - Social Care Case Management Consultancy (LiquidLogic)",
+   "title": "SCC - CM - Social Care Case Management Consultancy Services (LiquidLogic)",
    "buyer": "Surrey County Council",
    "value": 83333.33,
    "deadline": "2027-01-18T12:00:00+00:00",
-   "published": "2026-12-24T09:57:57+00:00",
+   "published": "2026-12-24T14:08:18+00:00",
    "category": "",
    "cpv_codes": [
     "72200000"
@@ -30880,7 +30823,7 @@
    "status": "active",
    "region": "South East",
    "summary": "The project will provide independent technical and strategic advice on how East and West Surrey can move from the shared Vesting Day environment to separate long-term systems for adults' and children's social care. The partner will gather and validate requirements, test existing assumptions and dependencies, and develop high-level designs for viable options, including adapting System C or adopting alternative products. The appraisal will inform a recommended architecture and operating model for each authority and a roadmap for the transition.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/122245-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122395-2026",
    "first_seen": "2026-12-24"
   },
   "ocds-h6vhtk-07dabf": {
@@ -30933,6 +30876,82 @@
    "summary": "The Department for Education (DfE) is seeking to appoint a supplier to deliver and manage the Independent Review Mechanism (IRM) for fostering and adoption services in England.\nThe IRM is a statutory service providing an independent and impartial review process for prospective and approved foster carers, adopters and adult adoptees who wish to challenge certain decisions made by fostering and adoption agencies. These include decisions relating to suitability to foster or adopt, changes to fostering approval and access to adoption records.\nThe successful supplier will be responsible for the end-to-end delivery and administration of the IRM in accordance with the Independent Review of Determinations (Adoption and Fostering) Regulations 2009 and other relevant legislation and statutory guidan",
    "link": "https://www.find-tender.service.gov.uk/Notice/122262-2026",
    "first_seen": "2026-12-24"
+  },
+  "ocds-h6vhtk-07db10": {
+   "title": "Orchard Learning Alliance Mechanical & Electrical Services",
+   "buyer": "Orchard Learning Alliance",
+   "value": 1000000.0,
+   "deadline": "2027-01-22T12:00:00+00:00",
+   "published": "2026-12-24T12:48:04+00:00",
+   "category": "",
+   "cpv_codes": [
+    "71334000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Not stated",
+   "summary": "Orchard Learning Alliance requires suitably qualified Contractors to bid for a contract covering Electrical and Mechanical, HVAC, PPM. across 10 of its schools.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122367-2026",
+   "first_seen": "2026-12-25"
+  },
+  "ocds-h6vhtk-07db23": {
+   "title": "POW-ITT-65202 - Ystradgynlais CMHT and TAWE Ward - Works",
+   "buyer": "Powys Teaching Health Board",
+   "value": 200000.0,
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "published": "2026-12-24T13:49:19+00:00",
+   "category": "",
+   "cpv_codes": [
+    "45000000"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "Wales",
+   "summary": "Powys Teaching Health Board requires a contractor to undertake Community Mental Health Team reconfiguration & Staff residence improvements at Ystradgynlais. The work comprises of the Community Metnal Health Team Reconfiguration, Staff residence Upgrades & Tawe Ward Upgrade.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122390-2026",
+   "first_seen": "2026-12-25"
+  },
+  "ocds-h6vhtk-07db33": {
+   "title": "TC032 - Adult Advocacy Service",
+   "buyer": "Bolton Metropolitan Borough Council",
+   "value": null,
+   "deadline": "2027-01-25T16:00:00+00:00",
+   "published": "2026-12-24T15:54:27+00:00",
+   "category": "",
+   "cpv_codes": [
+    "85000000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "North West",
+   "summary": "Bolton Council is looking to contract for an Adult Advocacy Service . The service delivers advocacy to support individuals and families to expresses their wishes, feeling and decisions to professionals when making decisions about there lives. The advocate encompasses the representing the individuals in meetings, and appointments, attending the meeting/appointments with individuals and coaching individuals to build confidence to advocate for themselves. The advocate with be the specialist ICA, IMAC, Independent and Non statutory. \nIt is intended for the Contract to be for 3 years with the option to extend for up to 2 x 12 month periods.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122413-2026",
+   "first_seen": "2026-12-25"
+  },
+  "ocds-h6vhtk-07db34": {
+   "title": "Morden Parade Restoration",
+   "buyer": "London Borough of Merton",
+   "value": 500000,
+   "deadline": "2027-01-14T00:00:00+00:00",
+   "published": "2026-12-24T16:11:50+00:00",
+   "category": "Architectural, construction, engineering and inspection services",
+   "cpv_codes": [
+    "71000000",
+    "71000000",
+    "71200000",
+    "71220000",
+    "71221000",
+    "71222000",
+    "71222100",
+    "71222200",
+    "71223000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "London",
+   "summary": "The works restore all eleven shops, and sections of the station frontage, to one approved design. The works include:• stone restoration• new shopfronts• roller shutters• laser-cut aluminium headers and panels• illuminated signs and window graphics• awnings• electrical works• remedial building and decoration works",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122414-2026",
+   "first_seen": "2026-12-25"
   }
  }
 }

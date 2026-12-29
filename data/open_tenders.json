@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-28T14:39:01.093005+00:00",
+ "last_run": "2026-12-29T13:46:21.106602+00:00",
  "tenders": {
   "ocds-h6vhtk-06f452": {
    "title": "UK DTE Projects (various upcoming)",
@@ -5596,23 +5596,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/109811-2026",
    "first_seen": "2026-11-21"
   },
-  "ocds-h6vhtk-07bfbe": {
-   "title": "Structural Repairs and Associated Works at 14 Southey Street, Barry, CF62 8EO",
-   "buyer": "Vale of Glamorgan Council",
-   "value": 72000.0,
-   "deadline": "2026-12-29T12:00:00+00:00",
-   "published": "2026-12-17T09:28:06+00:00",
-   "category": "",
-   "cpv_codes": [
-    "45000000"
-   ],
-   "type": "works",
-   "status": "active",
-   "region": "Wales",
-   "summary": "Underpinning, Structural Repairs and Associated Works to Existing attached Outhouse and shed",
-   "link": "https://www.find-tender.service.gov.uk/Notice/119535-2026",
-   "first_seen": "2026-11-21"
-  },
   "ocds-h6vhtk-06dfd3": {
    "title": "CP2771-26 - Coroners Service Body Transportation",
    "buyer": "Devon County Council",
@@ -6487,24 +6470,6 @@
    "region": "Yorkshire and the Humber",
    "summary": "Beyond Housing are currently out to tender for the provision of Customer Feedback Collection, Research & Insight Solution Services.\nSuppliers that would like to take part in this tender process are invited to \"Express Interest\" upon which the will be given access to the full tender documentation delivery through this e-tendering system.\nWhen the tender documents have been made available involved suppliers will receive notification via email and the tender documents can be accessed from the \"My Tenders\" area of this website and selecting the \"View Details\" button of this project.\nExpressions of interest will only be accepted until, and the deadline for submissions of the tender will be Thursday 7th January 2027 at 12noon. \nPlease allow sufficient time to make your return as late returns wil",
    "link": "https://www.find-tender.service.gov.uk/Notice/110601-2026",
-   "first_seen": "2026-11-23"
-  },
-  "ocds-h6vhtk-07c157": {
-   "title": "Supply, Delivery, Installation and Commissioning for Upgrade of Zinwave Distributed Antennae System (DAS) Hardware",
-   "buyer": "CAMBRIDGE UNIVERSITY HOSPITALS NHS FOUNDATION TRUST",
-   "value": 650000,
-   "deadline": "2026-12-29T13:00:00+00:00",
-   "published": "2026-12-01T11:36:46+00:00",
-   "category": "",
-   "cpv_codes": [
-    "32500000",
-    "51300000"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "East of England",
-   "summary": "Cambridge University Hospitals NHS Foundation Trust (CUH) invites tenders for Supply, Delivery, Installation and Commissioning for Upgrade of Zinwave Distributed Antennae System (DAS) Hardware.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/113442-2026",
    "first_seen": "2026-11-23"
   },
   "ocds-h6vhtk-07c169": {
@@ -8089,7 +8054,7 @@
    "buyer": "Cardiff and Vale College",
    "value": 960000.0,
    "deadline": "2027-01-12T12:00:00+00:00",
-   "published": "2026-12-18T07:26:37+00:00",
+   "published": "2026-12-29T10:01:32+00:00",
    "category": "",
    "cpv_codes": [
     "31000000",
@@ -8106,7 +8071,7 @@
    "status": "active",
    "region": "Wales",
    "summary": "The purchase of Robotic items under 3 lots for Cardiff and Vale New campus",
-   "link": "https://www.find-tender.service.gov.uk/Notice/120058-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122450-2026",
    "first_seen": "2026-11-26"
   },
   "ocds-h6vhtk-07c479": {
@@ -8280,7 +8245,7 @@
    "buyer": "Cardiff and Vale College",
    "value": 1024000.0,
    "deadline": "2027-01-11T12:00:00+00:00",
-   "published": "2026-12-18T07:29:53+00:00",
+   "published": "2026-12-29T10:14:38+00:00",
    "category": "",
    "cpv_codes": [
     "31000000",
@@ -8303,7 +8268,7 @@
    "status": "active",
    "region": "Wales",
    "summary": "The purchase of Automation, Renewable Energy and Green technology Training Systems for Cardiff and Vale new campuses",
-   "link": "https://www.find-tender.service.gov.uk/Notice/120061-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122453-2026",
    "first_seen": "2026-11-26"
   },
   "ocds-h6vhtk-06eeb8": {
@@ -9901,32 +9866,6 @@
    "region": "South East",
    "summary": "The provision of regulated ongoing storage of existing gametes (sperm and oocytes) and embryos in accordance with the Human Fertilisation and Embryology Act 1990 (as amended) and the Human Fertilisation and Embryology Act 2008, under a valid HFEA Storage Licence.",
    "link": "https://www.find-tender.service.gov.uk/Notice/112981-2026",
-   "first_seen": "2026-11-30"
-  },
-  "ocds-h6vhtk-07c68a": {
-   "title": "Visitor and Events Catering Services",
-   "buyer": "Design Dundee Limited (V&A Dundee)",
-   "value": 6300000,
-   "deadline": "2026-12-28T17:00:00+00:00",
-   "published": "2026-11-30T11:57:16+00:00",
-   "category": "Catering services",
-   "cpv_codes": [
-    "55520000",
-    "55520000",
-    "55500000",
-    "15000000",
-    "15895000",
-    "55300000",
-    "55520000",
-    "55500000",
-    "15000000",
-    "55300000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Scotland",
-   "summary": "V&A Dundee is seeking experienced, innovative and commercially capable catering partners to deliver distinctive visitor and events catering services that complement its role as Scotland’s design museum and as an internationally recognised cultural destination. This procurement covers two separate Lots, enabling suppliers to bid for the opportunity that best matches their expertise and operating model.\nBidders may apply for either Lot 1, Lot 2, or both lots, according to their experience, capability and proposed operating model. Each Lot will be assessed independently, and bidders applying for both Lots should ensure that their response clearly demonstrates their ability to meet the requirements of each.\nThe purpose of this stage 1 (SPD) is to assess bidders’ suitability, relevant experienc",
-   "link": "https://www.find-tender.service.gov.uk/Notice/112984-2026",
    "first_seen": "2026-11-30"
   },
   "ocds-h6vhtk-07c69a": {
@@ -13845,8 +13784,8 @@
    "title": "To improve the current playground for inclusivity of all ages and abilities along with additional surfacing for accessibility in all seasons.",
    "buyer": "Nuthurst Parish Council",
    "value": 27000,
-   "deadline": "2027-01-08T23:59:59+00:00",
-   "published": "2026-12-03T11:50:44+00:00",
+   "deadline": "2027-01-08T23:59:00+00:00",
+   "published": "2026-12-29T09:36:51+00:00",
    "category": "",
    "cpv_codes": [
     "37535200"
@@ -13855,7 +13794,7 @@
    "status": "active",
    "region": "North East",
    "summary": "Nuthurst Parish Council - Improvement of Mannings Heath Village Green Playground\nNuthurst Parish Council wishes to enhance an existing children's playground located on Mannings Heath Village Green (RH13 6JU). The playground, which is approximately 20m x 50m (1000sq m), is located at the southwestern edge of the village green.\nAims\nTo make the playground more inclusive. It lacks equipment for younger children (under 5) apart from the toddler swings. We would like the playground to include climbing, spinning, sliding, rocking, learning, social play, balancing, agility with sensory play inclusive play for all ages and all genders.\nThe surface is uneven and, in the winter, gets muddy with the mud being transferred onto the equipment. We are looking for a solution to this issue suggesting pathw",
-   "link": "https://www.find-tender.service.gov.uk/Notice/114567-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122441-2026",
    "first_seen": "2026-12-04"
   },
   "ocds-h6vhtk-07ca02": {
@@ -14956,23 +14895,6 @@
    "region": "Scotland",
    "summary": "The Oil and Pipelines Agency (OPA) requires the provision of specialist pipeline integrity inspection services at OFD Finnart. The requirement comprises intelligent in-line inspection (ILI), cleaning pigging, gauging, mapping, route verification and integrity assessment of six 16-inch fuel pipelines extending between Tanks 707-712 and the Ardarroch Splitter Manifold. \nThe Contractor shall provide all labour, specialist personnel, plant, equipment, temporary facilities, consumables and associated services necessary to undertake the inspection programme and deliver a comprehensive assessment of the condition and integrity of the pipeline assets. \nThe scope includes:\n•Temporary pig launching and receiving facilities.\n•Temporary pipeline modifications and tie-ins required to facilitate inspect",
    "link": "https://www.find-tender.service.gov.uk/Notice/115056-2026",
-   "first_seen": "2026-12-05"
-  },
-  "ocds-h6vhtk-07cb09": {
-   "title": "Cleaning Contract",
-   "buyer": "AMESBURY TOWN COUNCIL",
-   "value": 38000,
-   "deadline": "2026-12-28T16:00:00+00:00",
-   "published": "2026-12-04T11:46:23+00:00",
-   "category": "Cleaning and sanitation services in urban or rural areas, and related services",
-   "cpv_codes": [
-    "90600000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "South West",
-   "summary": "Amesbury Town Council is responsible for the public conveniences in Central Car Park, Amesbury and the Bowman Centre, Shears Drive Amesbury, and a compostable toilet near to its allotments on Stockport Avenue, Amesbury.  We are seeking tenders from competent contractors to ensure that the conveniences at all sites are clean, safe and fully operational throughout the agreed opening times.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/115061-2026",
    "first_seen": "2026-12-05"
   },
   "ocds-h6vhtk-07cb12": {
@@ -19224,7 +19146,7 @@
    "buyer": "MUTUAL ENERGY LIMITED",
    "value": null,
    "deadline": "2027-02-12T12:00:00+00:00",
-   "published": "2026-12-10T13:42:08+00:00",
+   "published": "2026-12-29T08:28:10+00:00",
    "category": "",
    "cpv_codes": [
     "48517000"
@@ -19233,7 +19155,7 @@
    "status": "active",
    "region": "Northern Ireland",
    "summary": "Mutual Energy Limited is tendering for an energy market modelling software provider to assist with regulatory compliance, reporting and network planning. The four sections of the scope are General Modelling Capability, Software Capability and Support, Inputs, and Outputs. More detail on the requirements is provided within the tender documents.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/117115-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122432-2026",
    "first_seen": "2026-12-10"
   },
   "ocds-h6vhtk-06e23a": {
@@ -25687,8 +25609,8 @@
    "title": "HSDU Generator",
    "buyer": "South Warwickshire NHS Foundation Trust",
    "value": 600000.0,
-   "deadline": "2027-01-19T17:00:00+00:00",
-   "published": "2026-12-17T14:41:09+00:00",
+   "deadline": "2027-01-26T17:00:00+00:00",
+   "published": "2026-12-29T12:04:13+00:00",
    "category": "",
    "cpv_codes": [
     "51111200",
@@ -25698,7 +25620,7 @@
    "status": "active",
    "region": "West Midlands",
    "summary": "SWFT-CS requires a complete turnkey solution delivered under a single package of responsibility. The Contractor shall assume responsibility for the design, coordination, installation, testing, commissioning and successful operation of the complete standby power system",
-   "link": "https://www.find-tender.service.gov.uk/Notice/119846-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122489-2026",
    "first_seen": "2026-12-18"
   },
   "ocds-h6vhtk-07d598": {
@@ -30918,6 +30840,60 @@
    "summary": "The works restore all eleven shops, and sections of the station frontage, to one approved design. The works include:• stone restoration• new shopfronts• roller shutters• laser-cut aluminium headers and panels• illuminated signs and window graphics• awnings• electrical works• remedial building and decoration works",
    "link": "https://www.find-tender.service.gov.uk/Notice/122414-2026",
    "first_seen": "2026-12-25"
+  },
+  "ocds-h6vhtk-07db51": {
+   "title": "Replacement Play Area",
+   "buyer": "Wortwell Parish Council",
+   "value": null,
+   "deadline": "2027-01-31T12:00:00+00:00",
+   "published": "2026-12-29T10:38:54+00:00",
+   "category": "",
+   "cpv_codes": [
+    "43325000"
+   ],
+   "type": "goods",
+   "status": "active",
+   "region": "North East",
+   "summary": "WORTWELL PARISH COUNCIL\nInvitation to Tender\nDesign, Supply and Installation of Inclusive Community Playground\nWortwell Parish Council invites tenders from suitably qualified and experienced playground contractors for the design, supply, removal of existing equipment, installation and commissioning of a new inclusive playground at the Parish Recreation Ground.\nThe Parish Council wishes to create a modern, durable and inclusive facility for children and young people up to 16 years of age.\nThe project includes:\n•\tRemoval and disposal of all existing play equipment, foundations and surfacing\n•\tNew inclusive Multiplay unit incorporating slide and climbing wall\n•\tToddler swing\n•\tBasket/Nest swing\n•\tWitches Hat climbing unit\n•\tInclusive wheelchair-accessible roundabout\n•\tSafety surfacing\n•\tTwo p",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122469-2026",
+   "first_seen": "2026-12-29"
+  },
+  "ocds-h6vhtk-07db52": {
+   "title": "GMCA 2247 Facilitation of the Greater Manchester Youth Combined Authority",
+   "buyer": "Greater Manchester Combined Authority",
+   "value": 180687,
+   "deadline": "2027-02-01T12:00:00+00:00",
+   "published": "2026-12-29T10:41:31+00:00",
+   "category": "",
+   "cpv_codes": [
+    "98133100",
+    "98133110"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "North East",
+   "summary": "This procurement is for facilitation of the Youth Combined Authority (YCA). The YCA is one of seven Equality Panels, established to advise, support and challenge Greater Manchester's political leaders and policy-makers to tackle the discrimination and disadvantage that cause injustice and inequality in society, and champion Greater Manchester as an inclusive city-region.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122472-2026",
+   "first_seen": "2026-12-29"
+  },
+  "ocds-h6vhtk-07db6f": {
+   "title": "Clinical Waste",
+   "buyer": "Medway Council",
+   "value": 72000.0,
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "published": "2026-12-29T13:01:07+00:00",
+   "category": "",
+   "cpv_codes": [
+    "90524000",
+    "90524100",
+    "90524200"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "South East",
+   "summary": "The Contractor shall provide the operational delivery of the household clinical waste collection, transportation, treatment and disposal service throughout the Medway administrative area, including scheduling and completing collection instructions issued by the Council.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.kentbusinessportal.org.uk/tenders/UK-UK-Chatham:-Medical-waste-services./5EGW2B5536\nTo respond to this opportunity, please click here: \nhttps://www.kentbusinessportal.org.uk/respond/5EGW2B5536",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122509-2026",
+   "first_seen": "2026-12-29"
   }
  }
 }

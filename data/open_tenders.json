@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-29T13:46:21.106602+00:00",
+ "last_run": "2026-12-30T12:58:51.320479+00:00",
  "tenders": {
   "ocds-h6vhtk-06f452": {
    "title": "UK DTE Projects (various upcoming)",
@@ -56,27 +56,6 @@
    "region": "Scotland",
    "summary": "FLS has established a Dynamic Purchasing System (DPS) for the provision of Invasive Vegetation Control (IVC) services across Scotland’s national forests and land, which commenced 8th September 2026.\nA Dynamic Purchasing System (DPS) is an electronic system established by a contracting authority to purchase commonly used goods, works or services in accordance with the Public Contracts (Scotland) Regulations 2015. Admittance to a DPS gives participants the opportunity to subsequently bid for relevant future opportunities which are procured through the DPS.\nThe purpose of the DPS is to provide a compliant route to market for FLS to procure services which are unable to be provided through existing contracts or to replace contracts which have terminated or expired.\nThe scope of the DPS is prima",
    "link": "https://www.find-tender.service.gov.uk/Notice/084828-2026",
-   "first_seen": "2026-10-08"
-  },
-  "ocds-h6vhtk-06f584": {
-   "title": "Debt Collection",
-   "buyer": "United Utilities Water Limited",
-   "value": 43554266.8,
-   "deadline": "2026-12-29T16:00:00+00:00",
-   "published": "2026-09-11T10:24:07+01:00",
-   "category": "",
-   "cpv_codes": [
-    "79940000",
-    "79940000",
-    "79940000",
-    "79940000",
-    "79940000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "North West",
-   "summary": "The Scope of this proposed service will be for supply of Specialist Debt Collection Agency and Business Process Outsourcing (BPO) providers to deliver standard Live 1st and 2nd, Doorstep visits, specialist vulnerable customer, Final accounts, Trace & Collect, low value placement & Probate/Deceased. DCAs play a key part in reducing the debt currently held by United Utilities. The scope of this tender covers household (Domestic) debt only. The objective for all Suppliers to undertake Debt Collection activities and secure payment of money owed by debtors, in-line with Fair Pay Guidelines. United Utilities will provide Customer Data containing the details of the Debts to the Supplier who will work through the agreed processes to collect the Debts and remit the collected funds back to United Ut",
-   "link": "https://www.find-tender.service.gov.uk/Notice/086252-2026",
    "first_seen": "2026-10-08"
   },
   "ocds-h6vhtk-02cbe7": {
@@ -651,40 +630,6 @@
    "region": "North East",
    "summary": "Design and construct a pump BMX Track, potential relocation of existing play equipment and install new community sports equipment on Drayton Bassett Playing Fields - Rectory Close, Drayton Bassett, Tamworth, Staffordshire, B78 3UH",
    "link": "https://www.find-tender.service.gov.uk/Notice/092424-2026",
-   "first_seen": "2026-10-08"
-  },
-  "ocds-h6vhtk-077e74": {
-   "title": "Post Office Branch - Dodworth",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-29T23:59:59+00:00",
-   "published": "2026-10-01T11:35:38+01:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Yorkshire and the Humber",
-   "summary": "Post Office Ltd is looking for a successful retailer to either purchase the current business or incorporate a Post Office Local into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Local - integrating Post Office services into a vibrant and sustainable retail business, so they can be offered over the same opening hours. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £8,000 - £14,000 per annum.\nFurther information can be found at: https://runapostoffice.co.uk/branch/dodworth-post-office-s75-3rf?search_term=S75 3RF",
-   "link": "https://www.find-tender.service.gov.uk/Notice/092758-2026",
-   "first_seen": "2026-10-08"
-  },
-  "ocds-h6vhtk-077e7b": {
-   "title": "Post Office Branch - Inchture",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-29T23:59:59+00:00",
-   "published": "2026-10-01T11:46:41+01:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Scotland",
-   "summary": "Post Office Ltd is looking for a successful retailer to either purchase the current business or incorporate a Post Office Local into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Local - integrating Post Office services into a vibrant and sustainable retail business, so they can be offered over the same opening hours. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £19,800 - £22,000 per annum.\nFurther information can be found at: https://runapostoffice.co.uk/branch/inchture-post-office-perth-ph14-9rn?search_term=PH14 9RN",
-   "link": "https://www.find-tender.service.gov.uk/Notice/092769-2026",
    "first_seen": "2026-10-08"
   },
   "ocds-h6vhtk-04cca5": {
@@ -1498,31 +1443,6 @@
    "summary": "This procurement seeks a 24-month support, maintenance, and training contract for the OBSIDIAN Electronic Surveillance (ES) system, a critical Electromagnetic Spectrum (EMS) exploitation capability used by the Field Army. The contract will run from February 2027 to February 2029.\nThe contractor will provide full in-service support, including routine maintenance, break/fix repairs, and software and firmware updates. The contract also includes annual trainer recertification, user training, secure connectivity support for deployed and home base operations, OEM liaison, engineering assurance, and quarterly performance reporting.\nSuppliers must ensure full operational availability of OBSIDIAN systems, compliance with MOD safety and environmental standards, and delivery of all training and conne",
    "link": "https://www.find-tender.service.gov.uk/Notice/101176-2026",
    "first_seen": "2026-10-27"
-  },
-  "ocds-h6vhtk-069ca9": {
-   "title": "PRO004917-Services-Framework-Operational Technology Build Only",
-   "buyer": "United Utilities Water Limited",
-   "value": 20000000,
-   "deadline": "2026-12-30T00:00:00+00:00",
-   "published": "2026-10-27T08:34:39+00:00",
-   "category": "",
-   "cpv_codes": [
-    "51000000",
-    "51100000",
-    "51200000",
-    "51300000",
-    "51400000",
-    "51500000",
-    "51600000",
-    "51700000",
-    "51800000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "North West",
-   "summary": "United Utilities is seeking to establish a multi-supplier framework for the provision of Operational Technology (OT) Build Only Works across its water and wastewater infrastructure assets. The framework will support the delivery of OT installation, integration, commissioning and associated build activities required to maintain, enhance and expand operational technology systems across a range of operational sites. The framework is intended to provide access to suitably qualified and experienced suppliers capable of delivering safe, efficient and high-quality OT build services, supporting United Utilities' operational and capital investment programmes. The procurement will be undertaken using a Competitive Flexible Procedure and will comprise a Conditions of Participation Questionnaire (COPQ",
-   "link": "https://www.find-tender.service.gov.uk/Notice/101293-2026",
-   "first_seen": "2026-10-28"
   },
   "ocds-h6vhtk-06b87b": {
    "title": "Architecture and Urbanism Framework 4",
@@ -7149,28 +7069,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/111392-2026",
    "first_seen": "2026-11-25"
   },
-  "ocds-h6vhtk-05d736": {
-   "title": "Less Lethal Weapons (LLW) 0-50m Systems Framework for Policing",
-   "buyer": "Home Office",
-   "value": 120000000,
-   "deadline": "2026-12-29T23:59:00+00:00",
-   "published": "2026-11-25T09:16:33+00:00",
-   "category": "",
-   "cpv_codes": [
-    "35220000",
-    "35320000",
-    "35330000",
-    "35220000",
-    "35320000",
-    "35330000"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "The Home Office is seeking to establish a multi-supplier framework for the provision of Less Lethal Weapon systems for policing, comprising Small Calibre Impact Launcher systems (SCILs), and Kinetic Impact Projectile systems (KIPs), to supplement existing Less Lethal Weapons capability. \nThe Framework is divided into two Lots (Lot 1 - SCILs, Lot 2 - KIPs), covering the provision of complete Systems and associated goods and services required to support their operational use throughout the Framework term. This is expected to include, as applicable, launchers, impact and marking ammunition, training ammunition, associated components and accessories, training and training materials, technical documentation, support and maintenance services, repairs, replacement parts, consumables, quality assu",
-   "link": "https://www.find-tender.service.gov.uk/Notice/111398-2026",
-   "first_seen": "2026-11-25"
-  },
   "ocds-h6vhtk-077680": {
    "title": "Closed Landfill - Monitoring, Maintenance and Management",
    "buyer": "Oxfordshire County Council",
@@ -11797,23 +11695,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/113819-2026",
    "first_seen": "2026-12-02"
   },
-  "ocds-h6vhtk-07c85a": {
-   "title": "Project Smith - Lambeth",
-   "buyer": "NHS South East London Integrated Care Board",
-   "value": 474250,
-   "deadline": "2026-12-29T17:00:00+00:00",
-   "published": "2026-12-01T17:46:21+00:00",
-   "category": "",
-   "cpv_codes": [
-    "85100000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "London",
-   "summary": "Project Smith supports community development for empowerment of local residents, leading to improved\nhealth and wellbeing. It recognises that the community and people are assets and have connections that can\nimprove health and well-being at local level.\nProject Smith is part of Lambeth Together, Lambeth's local care partnership that brings together health, social\ncare and voluntary and statutory sector partners to join up care.\nProject Smith engages and works\ncollaboratively with local residents to identify and co-produce ways to improve their own health and\nwellbeing and strengthen the health and wellbeing of their communities.\nProject Smith has two programme areas:\n• A community grants scheme - The Lambeth Well Being Fund\n• A community connector programme - training local residents in be",
-   "link": "https://www.find-tender.service.gov.uk/Notice/113828-2026",
-   "first_seen": "2026-12-02"
-  },
   "ocds-h6vhtk-07c85c": {
    "title": "The Provision of Arboriculture Services",
    "buyer": "Together Housing Association Limited",
@@ -15315,8 +15196,8 @@
    "title": "47556 Upgrading Remote Condition Monitoring System for the National Lift Estate",
    "buyer": "NETWORK RAIL INFRASTRUCTURE LIMITED",
    "value": 6280000,
-   "deadline": "2027-01-12T12:00:00+00:00",
-   "published": "2026-12-04T13:58:38+00:00",
+   "deadline": "2027-01-19T12:00:00+00:00",
+   "published": "2026-12-29T16:14:11+00:00",
    "category": "",
    "cpv_codes": [
     "45313100"
@@ -15325,27 +15206,7 @@
    "status": "active",
    "region": "Not stated",
    "summary": "Supply, installation, commissioning, and support of a manufacturer-neutral remote condition monitoring (RCM) solution and wireless-connected autodiallers (EN 81-28 emergency communication) for up to a maximum of 940 lifts comprising of a core 753 passenger lifts at stations across Network Rail’s estate. These are the lifts not covered by the earlier direct award to SafeLine (the SafeLine Estate). Only these 753 lifts are committed at award. A further 187 lifts are priced as an option, which Network Rail may order once funding is confirmed. Any core completion dates strictly relate to the delivery of the 753 lifts.\nThe scope includes: monitoring equipment (Units) and an autodialler for every lift, vested in Network Rail at the supplier’s site until installation; surveys, installation, testi",
-   "link": "https://www.find-tender.service.gov.uk/Notice/115175-2026",
-   "first_seen": "2026-12-05"
-  },
-  "ocds-h6vhtk-0783ff": {
-   "title": "Community Impact Fund - Programme Management Office",
-   "buyer": "North East Combined Authority",
-   "value": 680000,
-   "deadline": "2026-12-29T14:00:00+00:00",
-   "published": "2026-12-04T14:05:03+00:00",
-   "category": "",
-   "cpv_codes": [
-    "72224000",
-    "79411000",
-    "79412000",
-    "79421000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "North East",
-   "summary": "The North East Mayoral Strategic Authority (North East MSA) is seeking to appoint an experienced Programme Management Office (PMO) Partner, with expertise in developing and mobilising Social Outcomes Partnerships (SOPs), to enable successful delivery of the two-year £12m North East Community Impact Fund (CIF). \nThe chosen PMO Partner will provide the central programme management function for CIF, coordinating and overseeing the programme's commissioned delivery partners, ensuring effective delivery, performance management and supporting North East MSA governance and decision-making. \nThey will also work with commissioners, VCSE organisations and investors to identify, develop, mobilise and support the delivery of SOPs that will enable achievement of the core aims of the CIF, which include ",
-   "link": "https://www.find-tender.service.gov.uk/Notice/115182-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122567-2026",
    "first_seen": "2026-12-05"
   },
   "ocds-h6vhtk-06cbc8": {
@@ -19556,23 +19417,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/117320-2026",
    "first_seen": "2026-12-10"
   },
-  "ocds-h6vhtk-07cfeb": {
-   "title": "Cardiff and Vale UHB - Private Patient Services Review",
-   "buyer": "Cardiff and Vale University Health Board",
-   "value": 50000.0,
-   "deadline": "2026-12-29T14:00:00+00:00",
-   "published": "2026-12-14T10:26:33+00:00",
-   "category": "",
-   "cpv_codes": [
-    "79000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "Cardiff and Vale University Health Board has provided private patient services across a range of specialties for many years, although the scale of activity and associated income has reduced significantly since the early 2000s. An external review should recognise that the Health Board already operates private patient services and is not seeking to establish a new service from first principles. \nThe purpose of this exercise is to review, modernise and evaluate opportunities to optimise and potentially expand the existing private patient business in a manner that supports NHS services whilst remaining fully consistent with Welsh Government policy, NHS values and the overriding requirement that NHS patients must not be disadvantaged.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/117957-2026",
-   "first_seen": "2026-12-10"
-  },
   "ocds-h6vhtk-07cff2": {
    "title": "Boston College: Provision of a Financial Management System",
    "buyer": "Boston College",
@@ -20707,7 +20551,7 @@
    "buyer": "Maldon Town Council",
    "value": 315000,
    "deadline": "2027-01-15T12:00:00+00:00",
-   "published": "2026-12-24T21:05:37+00:00",
+   "published": "2026-12-30T12:38:49+00:00",
    "category": "",
    "cpv_codes": [
     "77314000"
@@ -20716,7 +20560,7 @@
    "status": "active",
    "region": "East of England",
    "summary": "Maldon Town Council invites tenders from suitably qualified and experienced contractors for the provision of grounds maintenance and floral display services within Maldon, Essex.\nThe contract will commence on 1 April 2027 for an initial period of three years, ending on 31 March 2030, with the option to extend by up to a further two years, subject to satisfactory performance and mutual agreement.\nThe services include:\n- Grounds maintenance of three closed churchyards, two public gardens, four allotment sites and various open spaces.\n- Grass cutting, hedge cutting, shrub and flower bed maintenance and other associated grounds maintenance activities.\n- Provision, planting, installation, watering, maintenance and seasonal removal of summer and autumn/winter floral displays, including hanging b",
-   "link": "https://www.find-tender.service.gov.uk/Notice/122418-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122638-2026",
    "first_seen": "2026-12-12"
   },
   "ocds-h6vhtk-06a2e2": {
@@ -27615,7 +27459,7 @@
    "buyer": "Northumberland County Council",
    "value": null,
    "deadline": "2027-01-15T12:00:00+00:00",
-   "published": "2026-12-18T16:19:21+00:00",
+   "published": "2026-12-29T14:50:42+00:00",
    "category": "",
    "cpv_codes": [
     "85300000",
@@ -27625,7 +27469,7 @@
    "status": "active",
    "region": "North East",
    "summary": "Northumberland County Council (NCC) are seeking to commission a Provider to offer an independent mediation service for parents and young people who wish to go to tribunal. The fundamental objective is to reach an agreed solution wherever possible, negating the need to proceed to a tribunal. Service delivery will be either virtual or telephone and on occasion face-to-face.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/120561-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122533-2026",
    "first_seen": "2026-12-19"
   },
   "ocds-h6vhtk-06e918": {
@@ -30894,6 +30738,104 @@
    "summary": "The Contractor shall provide the operational delivery of the household clinical waste collection, transportation, treatment and disposal service throughout the Medway administrative area, including scheduling and completing collection instructions issued by the Council.\nFor more information about this opportunity, please visit the eSourcing portal at: \nhttps://www.kentbusinessportal.org.uk/tenders/UK-UK-Chatham:-Medical-waste-services./5EGW2B5536\nTo respond to this opportunity, please click here: \nhttps://www.kentbusinessportal.org.uk/respond/5EGW2B5536",
    "link": "https://www.find-tender.service.gov.uk/Notice/122509-2026",
    "first_seen": "2026-12-29"
+  },
+  "ocds-h6vhtk-07db7b": {
+   "title": "GMCA 2247 - Facilitation of Greater Manchester Youth Combined Authority",
+   "buyer": "Greater Manchester Combined Authority",
+   "value": 180687.0,
+   "deadline": "2027-02-01T12:00:00+00:00",
+   "published": "2026-12-29T14:28:12+00:00",
+   "category": "",
+   "cpv_codes": [
+    "98133100",
+    "98133110"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Not stated",
+   "summary": "This procurement is for facilitation of the Youth Combined Authority (YCA). The YCA is one of seven Equality Panels, established to advise, support and challenge Greater Manchester’s political leaders and policy-makers to tackle the discrimination and disadvantage that cause injustice and inequality in society, and champion Greater Manchester as an inclusive city-region.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122527-2026",
+   "first_seen": "2026-12-30"
+  },
+  "ocds-h6vhtk-078e53": {
+   "title": "ECS6 Framework",
+   "buyer": "NATURAL ENGLAND",
+   "value": 100000000.0,
+   "deadline": "2027-02-26T12:00:00+00:00",
+   "published": "2026-12-30T10:23:09+00:00",
+   "category": "",
+   "cpv_codes": [
+    "90710000",
+    "90710000",
+    "90710000",
+    "90710000",
+    "90710000",
+    "90710000",
+    "90710000",
+    "90710000",
+    "90710000",
+    "90710000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "London",
+   "summary": "The ECS6 Framework is a flexible procurement tool used by Natural England and other Defra group bodies to contract in services from vetted and approved Suppliers. The Framework is due to launch on 1st August 2027 and will operate over a 7-year period, with a 1-year option to extend.\nECS6 will follow on from the current Environment, Training, Advice and Facilitation (ETAF) Framework and will support projects across Natural England and the wider Defra Group.  \nThe main objectives of the Framework are to provide a range of advisory support, facilitation activities, and training services through an integrated, consistent, targeted, high quality, and cost-effective framework.\nWe are looking for Suppliers who are able to provide these services in one or more of the following topic areas:\n1. Wate",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122593-2026",
+   "first_seen": "2026-12-30"
+  },
+  "ocds-h6vhtk-07dba5": {
+   "title": "Grounds Maintenance",
+   "buyer": "Tupton Parish Council",
+   "value": 48000.0,
+   "deadline": "2027-01-11T17:00:00+00:00",
+   "published": "2026-12-30T10:34:59+00:00",
+   "category": "Repair and maintenance services",
+   "cpv_codes": [
+    "50000000",
+    "50800000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "North East",
+   "summary": "The maintenance and care of Northside Recreation Area, Ford Street Playground area, the Community Hub environs, and public areas throughout the parish of Tupton including commercial mowing, mulch mowing, strimming and brush  cutting, fine mowing and hedge trimming and cutting",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122601-2026",
+   "first_seen": "2026-12-30"
+  },
+  "ocds-h6vhtk-07dbad": {
+   "title": "Garden Maintenance Tender",
+   "buyer": "Tupton Parish Council",
+   "value": null,
+   "deadline": "2027-01-11T17:00:00+00:00",
+   "published": "2026-12-30T11:10:14+00:00",
+   "category": "",
+   "cpv_codes": [
+    "50000000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "North East",
+   "summary": "The Maintenance and care of the community garden and the environs of Tupton Village Hall in the parish of Tupton including mowing, strimming and brush cutting, general gardening and maintenance and hedge trimming and cutting",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122616-2026",
+   "first_seen": "2026-12-30"
+  },
+  "ocds-h6vhtk-07dbb1": {
+   "title": "RFQ2026/54 - NMANDD PEACEPLUS - Food Hygiene and Allergen Awareness Training",
+   "buyer": "Newry, Mourne and Down District Council (NMD)",
+   "value": 26229.92,
+   "deadline": "2027-01-21T12:00:00+00:00",
+   "published": "2026-12-30T11:30:06+00:00",
+   "category": "",
+   "cpv_codes": [
+    "80000000",
+    "92000000",
+    "98000000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Not stated",
+   "summary": "Competent and creative suppliers are invited to tender for the design, development, and delivery of Food Hygiene and Allergen Awareness Training.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122622-2026",
+   "first_seen": "2026-12-30"
   }
  }
 }

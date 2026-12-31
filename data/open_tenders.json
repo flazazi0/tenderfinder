@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-30T12:58:51.320479+00:00",
+ "last_run": "2026-12-31T13:18:10.640395+00:00",
  "tenders": {
   "ocds-h6vhtk-06f452": {
    "title": "UK DTE Projects (various upcoming)",
@@ -630,27 +630,6 @@
    "region": "North East",
    "summary": "Design and construct a pump BMX Track, potential relocation of existing play equipment and install new community sports equipment on Drayton Bassett Playing Fields - Rectory Close, Drayton Bassett, Tamworth, Staffordshire, B78 3UH",
    "link": "https://www.find-tender.service.gov.uk/Notice/092424-2026",
-   "first_seen": "2026-10-08"
-  },
-  "ocds-h6vhtk-04cca5": {
-   "title": "HH108-27-HB Adult Social Care Commissioning Flexible Framework",
-   "buyer": "NHS Highland",
-   "value": 2421000000.0,
-   "deadline": "2026-12-31T12:00:00+00:00",
-   "published": "2026-10-02T09:59:39+01:00",
-   "category": "Health and social work services",
-   "cpv_codes": [
-    "85000000",
-    "85000000",
-    "85144100",
-    "85312100",
-    "98000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Scotland",
-   "summary": "NHS Highland, acting as the Lead Agency for Integrated Health and Social Care for Adults on behalf of the Highland Health and Social Care Partnership (HHSCP), is reopening its established Flexible Framework Agreement for the provision of Adult Social Care Services across the Highland Council area.\nThis framework reopening will allow:\nexisting framework providers to apply for admission to additional service lots; and potential new providers to apply for admission to the flexible framework.\nThe services covered by the framework are:\nLot 1: Care at Home Services\nSub Lot 1A: Care at Home\nSub Lot 1B: Enhanced Responder Service\nSub Lot 1C: Specialist Overnight Service\nLot 2: Residential and Nursing Care Home Placements\nLot 3: Registered Day Care Services\nLot 4: Supported Living Services\nSub Lot ",
-   "link": "https://www.find-tender.service.gov.uk/Notice/093151-2026",
    "first_seen": "2026-10-08"
   },
   "ocds-h6vhtk-05040e": {
@@ -3795,23 +3774,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/106786-2026",
    "first_seen": "2026-11-11"
   },
-  "ocds-h6vhtk-07b8fd": {
-   "title": "Outpatient Pharmacy Services",
-   "buyer": "Portsmouth Hospitals University NHS Trust",
-   "value": 30700000,
-   "deadline": "2026-12-31T00:00:00+00:00",
-   "published": "2026-11-10T16:42:17+00:00",
-   "category": "Pharmacy services",
-   "cpv_codes": [
-    "85149000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "South East",
-   "summary": "Delivery of the outpatient pharmacy services within the Queen Alexandra hospital at Portsmouth Hospitals University NHS Trust.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/106870-2026",
-   "first_seen": "2026-11-11"
-  },
   "ocds-h6vhtk-069ded": {
    "title": "Framework Agreement for the Provision of Facilities Management Repair and Maintenance Services",
    "buyer": "North East Lincolnshire Borough Council",
@@ -5979,25 +5941,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/110268-2026",
    "first_seen": "2026-11-21"
   },
-  "ocds-h6vhtk-07c0ab": {
-   "title": "Provision of Insurance and Related Services to Education Authority, & GMIMS",
-   "buyer": "the Education Authority",
-   "value": 145000,
-   "deadline": "2026-12-30T15:00:00+00:00",
-   "published": "2026-11-20T15:42:39+00:00",
-   "category": "",
-   "cpv_codes": [
-    "66510000",
-    "66510000",
-    "66510000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Northern Ireland",
-   "summary": "Provision of Insurance and related Services to - Education Authority, & GMIMS. To be managed by Arthur J Gallagher Insurance\nBrokers Ltd as the contracting authority's appointed insurance broker and adviser.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/110283-2026",
-   "first_seen": "2026-11-21"
-  },
   "ocds-h6vhtk-07c0c2": {
    "title": "Contractor Services Framework Agreement",
    "buyer": "Caledonian Maritime Assets Ltd (Utility)",
@@ -6346,27 +6289,6 @@
    "region": "Not stated",
    "summary": "Fully comprehensive service of planned maintenance of lift installations across the North Wales Region on a set schedule and to reactive to call outs.",
    "link": "https://www.find-tender.service.gov.uk/Notice/110526-2026",
-   "first_seen": "2026-11-23"
-  },
-  "ocds-h6vhtk-07c147": {
-   "title": "Provision of Lincolnshire Primary Care Dental Services and Orthodontics Service",
-   "buyer": "NHS Lincolnshire Integrated Care Board",
-   "value": 49038410.0,
-   "deadline": "2026-12-31T00:00:00+00:00",
-   "published": "2026-11-23T13:18:45+00:00",
-   "category": "Dental-practice services",
-   "cpv_codes": [
-    "85131000",
-    "85131000",
-    "85131000",
-    "85131000",
-    "85131000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "East Midlands",
-   "summary": "NHS Lincolnshire Integrated Care Board (ICB) (referred to as the Commissioner) is inviting suitably qualified and experienced providers to express interest in delivering the Primary Care Dental Services (3 Lots) and Primary Care Orthodontic Service (1 Lot) by responding to this opportunity as required and described in this document, and within the published Competitive Process.<br/><br/>The Commissioner is looking to procure 4 separate Personal Dental Services (PDS) Agreements for the following lots within the ICBs location:<br/><br/>1.\tLot 1 - Primary Care Dental Services - Lincoln<br/>2.\tLot 2 - Primary Care Dental Services - Boston<br/>3.\tLot 3 - Primary Care Dental Services – Skegness<br/>4.\tLot 4 - Primary Care Orthodontic Services - Lincolnshire<br/><br/>These are new services and ar",
-   "link": "https://www.find-tender.service.gov.uk/Notice/110573-2026",
    "first_seen": "2026-11-23"
   },
   "ocds-h6vhtk-06dc13": {
@@ -7158,28 +7080,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/111515-2026",
    "first_seen": "2026-11-25"
   },
-  "ocds-h6vhtk-07c346": {
-   "title": "Falls and Frailty Awareness Sessions",
-   "buyer": "Birmingham City Council",
-   "value": 50000,
-   "deadline": "2026-12-31T12:00:00+00:00",
-   "published": "2026-11-25T11:26:55+00:00",
-   "category": "",
-   "cpv_codes": [
-    "80561000",
-    "85000000",
-    "85100000",
-    "85140000",
-    "85144000",
-    "85323000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "West Midlands",
-   "summary": "Birmingham City Council (the Council) is seeking to procure a community falls and frailty prevention programme for a two-year period. The appointed provider will be required to deliver awareness and education sessions in high-footfall community locations, as well as with established community groups, to increase understanding among vulnerable older adults of the risks associated with falls and frailty, and to promote practical measures that can help prevent falls and maintain independence\nThe contract for the services will commence February 2027 and will be in place for a period of 2 years.\nThis Request for Quotations is being issued using the Council's e-tendering system 'In-tend' and organisations must ensure that they are registered users. The procurement process will be managed using t",
-   "link": "https://www.find-tender.service.gov.uk/Notice/111527-2026",
-   "first_seen": "2026-11-25"
-  },
   "ocds-h6vhtk-07c349": {
    "title": "Managed Maintenance Service for Data Centres",
    "buyer": "University of St Andrews",
@@ -7747,24 +7647,6 @@
    "region": "Northern Ireland",
    "summary": "Apex Housing Association wishes to appoint a contractor to deliver responsive repairs, void property works and planned maintenance to properties owned or managed by Apex Housing Association and Newington Housing Association in Northern Ireland under a Measured Term Contract (MTC).\nThe services will include emergency, urgent and routine repairs, the refurbishment of vacant properties for re-letting, and planned maintenance works, together with associated labour, materials, plant, supervision and waste disposal.\nWorks will be instructed as required throughout the contract period, with quantities dependent on demand and the participating associations' maintenance programmes. The contractor must deliver the works within the specified response times, coordinate access with tenants and staff, an",
    "link": "https://www.find-tender.service.gov.uk/Notice/112498-2026",
-   "first_seen": "2026-11-26"
-  },
-  "ocds-h6vhtk-07c41e": {
-   "title": "Travel Management Company Services – Egypt 2027",
-   "buyer": "British Council",
-   "value": null,
-   "deadline": "2026-12-31T12:00:00+00:00",
-   "published": "2026-11-26T05:29:32+00:00",
-   "category": "",
-   "cpv_codes": [
-    "60400000",
-    "60410000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "London",
-   "summary": "The British Council Egypt is seeking to sign a Framework Agreement with a government registered and reputed Travel Management Company located and operating in Egypt to oversee and service our business travel requirements.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/111889-2026",
    "first_seen": "2026-11-26"
   },
   "ocds-h6vhtk-07c41f": {
@@ -9449,28 +9331,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/112731-2026",
    "first_seen": "2026-11-28"
   },
-  "ocds-h6vhtk-07966a": {
-   "title": "Satellite-Enabled Heat and Humidity Risk Management for NHS Estates",
-   "buyer": "Department for Science, Innovation & Technology",
-   "value": 1250000,
-   "deadline": "2026-12-30T14:00:00+00:00",
-   "published": "2026-12-03T14:05:34+00:00",
-   "category": "",
-   "cpv_codes": [
-    "34712000",
-    "34712100",
-    "73000000",
-    "73300000",
-    "48000000",
-    "48420000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Not stated",
-   "summary": "The UK Space Agency (UKSA) is seeking innovative proposals to research, develop and demonstrate satellite-enabled approaches to identifying, assessing and predicting heat and humidity risks across NHS estates. The competition will fund research and development addressing specific technical uncertainties in translating satellite-derived environmental information into reliable, actionable intelligence for NHS estates and facilities management.\nSuccessful projects will work with participating NHS Trusts, relevant national NHS stakeholders and strategic partners to assess how satellite-derived information, combined with other relevant data where appropriate, could improve understanding of where heat and humidity risk is greatest; support prioritisation of buildings and sites for mitigation act",
-   "link": "https://www.find-tender.service.gov.uk/Notice/114685-2026",
-   "first_seen": "2026-11-28"
-  },
   "ocds-h6vhtk-07c61c": {
    "title": "Bristol Tennis Court Operator",
    "buyer": "Bristol City Council",
@@ -10019,23 +9879,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/113082-2026",
    "first_seen": "2026-11-30"
   },
-  "ocds-h6vhtk-07c6ca": {
-   "title": "Post Office Branch - Walsden",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-30T23:59:59+00:00",
-   "published": "2026-11-30T14:24:21+00:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "North West",
-   "summary": "Post Office Ltd is looking for a successful retailer to either purchase the current business or incorporate a Post Office Local into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Local - integrating Post Office services into a vibrant and sustainable retail business, so they can be offered over the same opening hours. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £8,000 - £9,000 per annum.\nFurther information can be found at: \nhttps://runapostoffice.co.uk/branch/walsden-post-office-todmorden-ol14-7sn?search_term=walsden-west-yorkshire",
-   "link": "https://www.find-tender.service.gov.uk/Notice/113091-2026",
-   "first_seen": "2026-11-30"
-  },
   "ocds-h6vhtk-06a9c8": {
    "title": "Specialist Assessment and Restorative Service for Neighbour Nuisance and Antisocial Behaviour",
    "buyer": "Portsmouth City Council",
@@ -10106,23 +9949,6 @@
    "region": "East Midlands",
    "summary": "Provision of three Digital Transformation Specialists (DTSs) to support delivery of the Made Smarter East Midlands Programme across Greater Lincolnshire, Leicestershire and Northamptonshire. The service will provide specialist support to manufacturing SMEs through business engagement, digital road mapping, account management and referrals into programme interventions, including grants, leadership, training and Industrial Digital Technology Advice (IDTA) support. The contract is for an initial period of 12 months commencing 1 April 2027, with an option to extend for a further 12 months",
    "link": "https://www.find-tender.service.gov.uk/Notice/113122-2026",
-   "first_seen": "2026-11-30"
-  },
-  "ocds-h6vhtk-07c6dc": {
-   "title": "Supply of Cleaning Materials",
-   "buyer": "Mansfield District Council",
-   "value": 140000,
-   "deadline": "2026-12-31T12:00:00+00:00",
-   "published": "2026-11-30T14:51:26+00:00",
-   "category": "",
-   "cpv_codes": [
-    "39830000"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "East Midlands",
-   "summary": "Nottinghamshire County Council on behalf of Mansfield District Council intends to appoint a supplier within the Nottinghamshire County and Derbyshire area to provide cleaning materials for use by its departments and services. The requirement covers the products listed in the Council's pricing schedule and, where requested, other suitable cleaning materials agreed with the Council.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/113124-2026",
    "first_seen": "2026-11-30"
   },
   "ocds-h6vhtk-07c6e1": {
@@ -10496,23 +10322,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/113252-2026",
    "first_seen": "2026-11-30"
   },
-  "ocds-h6vhtk-07c728": {
-   "title": "Disposal of Glass Waste for Mansfield District Council",
-   "buyer": "Mansfield District Council",
-   "value": 600000,
-   "deadline": "2026-12-31T12:00:00+00:00",
-   "published": "2026-11-30T17:19:24+00:00",
-   "category": "",
-   "cpv_codes": [
-    "90510000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "East Midlands",
-   "summary": "Nottinghamshire County Council on behalf of Mansfield District Council intends to appoint a supplier for the disposal and recycling of mixed glass EWC No 20 01 02 from Mansfield District Council, that the Council's fleet of Glass Recycling Vehicles will directly deliver to the appointed waste transfer station between the normal working hours Monday to Friday of 0700 and 1600, and on Saturdays as agreed from time to time and related to the collection of glass waste during periods of Public Holiday and including the Festive period.\nAny contractor tendering for this project is required to have a dedicated tipping location within a 10km radius of Hermitage Way Depot, NG18 5GU.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/113255-2026",
-   "first_seen": "2026-12-02"
-  },
   "ocds-h6vhtk-07c72e": {
    "title": "Ascot Fire Station Refurbishment",
    "buyer": "Royal Berkshire Fire Authority",
@@ -10564,23 +10373,6 @@
    "region": "North West",
    "summary": "EV cable trays are support systems used to safely route, protect, and organise electrical cables associated with Electric Vehicle (EV) charging infrastructure. They are commonly installed in car parks, public charging hubs, commercial premises, depots, and residential developments where multiple EV charging points are required.\nThe Authority is looking to appoint a contractor to supply and install approximately 510 E.V. Cable Trays in residential areas.",
    "link": "https://www.find-tender.service.gov.uk/Notice/114402-2026",
-   "first_seen": "2026-12-02"
-  },
-  "ocds-h6vhtk-07c73d": {
-   "title": "Post Office Branch - Royal Hillsborough",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-30T23:59:59+00:00",
-   "published": "2026-12-01T08:40:40+00:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Northern Ireland",
-   "summary": "Post Office Ltd is looking for a successful retailer to incorporate a Post Office Local into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Local - integrating Post Office services into a vibrant and sustainable retail business, so they can be offered over the same opening hours. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £30,050 - £34,000 per annum.\nhttps://runapostoffice.co.uk/branch/royal-hillsborough-post-office-bt26-6aw?search_term=BT29 4\nFurther information can be found at:",
-   "link": "https://www.find-tender.service.gov.uk/Notice/113289-2026",
    "first_seen": "2026-12-02"
   },
   "ocds-h6vhtk-079094": {
@@ -10782,23 +10574,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/115711-2026",
    "first_seen": "2026-12-02"
   },
-  "ocds-h6vhtk-07c777": {
-   "title": "Post Office Branch - Pwllheli",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-30T23:59:59+00:00",
-   "published": "2026-12-01T10:52:00+00:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Wales",
-   "summary": "Post Office Ltd is looking for a successful retailer to incorporate a Post Office Main into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Main branch - a dedicated Post Office area, a full range of services. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £64,500 - £71,000 per annum.\nFurther information can be found at:\nhttps://runapostoffice.co.uk/branch/pwllheli-post-office-pwllheli-ll53-5by?search_term=LL53 5BA",
-   "link": "https://www.find-tender.service.gov.uk/Notice/113395-2026",
-   "first_seen": "2026-12-02"
-  },
   "ocds-h6vhtk-0784d6": {
    "title": "Deprivation of Liberty Safeguards Mental Health Assessment Service",
    "buyer": "Kent County Council",
@@ -10839,23 +10614,6 @@
    "region": "Wales",
    "summary": "The purchase of Workshop Tool Control Automotive Equipment and Secure Asset Storage for our new campuses under three lots",
    "link": "https://www.find-tender.service.gov.uk/Notice/120062-2026",
-   "first_seen": "2026-12-02"
-  },
-  "ocds-h6vhtk-07c789": {
-   "title": "Post Office Branch - Llandybie",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-30T23:59:59+00:00",
-   "published": "2026-12-01T11:16:58+00:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Wales",
-   "summary": "Post Office Ltd is looking for a successful retailer to incorporate a Post Office Main into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Main branch - a dedicated Post Office area, a full range of services. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £12,500 - £15,500 per annum.\nFurther information can be found at: \nhttps://runapostoffice.co.uk/branch/llandybie-post-office-ammanford-sa18-3ur?search_term=SA18 1AA",
-   "link": "https://www.find-tender.service.gov.uk/Notice/113421-2026",
    "first_seen": "2026-12-02"
   },
   "ocds-h6vhtk-07c78b": {
@@ -12944,7 +12702,7 @@
    "buyer": "Chesham Town Council",
    "value": null,
    "deadline": "2027-01-22T23:59:00+00:00",
-   "published": "2026-12-18T10:44:52+00:00",
+   "published": "2026-12-31T09:14:40+00:00",
    "category": "",
    "cpv_codes": [
     "43325000"
@@ -12953,7 +12711,7 @@
    "status": "active",
    "region": "South East",
    "summary": "The design and installation of a playground, including play equipment, surfacing, benches, bins and signage at Lowndes Park in Chesham.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/120178-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122710-2026",
    "first_seen": "2026-12-03"
   },
   "ocds-h6vhtk-07c955": {
@@ -15265,26 +15023,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/115199-2026",
    "first_seen": "2026-12-05"
   },
-  "ocds-h6vhtk-07cb61": {
-   "title": "SOL30446 SOL Fostering Marketing Campaign 2027",
-   "buyer": "Solihull Metropolitan Borough Council",
-   "value": 30000.0,
-   "deadline": "2027-01-08T12:00:00+00:00",
-   "published": "2026-12-04T14:31:35+00:00",
-   "category": "",
-   "cpv_codes": [
-    "79341400",
-    "79340000",
-    "79342200",
-    "79342000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "West Midlands",
-   "summary": "Solihull Council require a large-scale marketing campaign, across both digital and out of home platforms. We have an existing brand and design assets which can be used for this campaign, however some design work will need to be included to create ads for channels not used previously, and for new versions of our existing ad sizes.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/115206-2026",
-   "first_seen": "2026-12-05"
-  },
   "ocds-h6vhtk-07cb64": {
    "title": "Counselling Service for Occupational Health",
    "buyer": "Greater Manchester Combined Authority",
@@ -16234,23 +15972,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/115602-2026",
    "first_seen": "2026-12-07"
   },
-  "ocds-h6vhtk-07cc45": {
-   "title": "Post Office Branch - Rheidol Avenue",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-30T23:59:59+00:00",
-   "published": "2026-12-07T13:15:57+00:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Wales",
-   "summary": "Post Office Ltd is looking for a successful retailer to incorporate a Post Office Main into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Main branch - a dedicated Post Office area, a full range of services. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £13,500 - £16,500 per annum. \nFurther information can be found at: https://runapostoffice.co.uk/branch/rheidol-avenue-post-office-swansea-sa6-7js?search_term=SA6 7JS",
-   "link": "https://www.find-tender.service.gov.uk/Notice/115604-2026",
-   "first_seen": "2026-12-07"
-  },
   "ocds-h6vhtk-07cc47": {
    "title": "(Football & Coaching) Provision of Alternative Education  for Respect Collaboration Trust",
    "buyer": "RESPECT COLLABORATION TRUST",
@@ -16319,23 +16040,6 @@
    "region": "London",
    "summary": "Westminster City Council is seeking a suitably qualified and experienced contractor to provide responsive void property repairs, security and clearance services across its corporate property portfolio in Westminster. Services will include lawful support for the removal of unauthorised occupants, emergency property securing, temporary fencing and hoarding, waste and debris clearance, minor repairs, cleaning and reinstatement works. The contract will operate on a call-off basis, with individual work orders issued as requirements arise. The initial contract duration is 12 months, with a maximum aggregate value of £95,000 excluding VAT. The contractor must provide emergency and urgent response capabilities and comply with applicable health and safety, safeguarding and waste-disposal requiremen",
    "link": "https://www.find-tender.service.gov.uk/Notice/115614-2026",
-   "first_seen": "2026-12-07"
-  },
-  "ocds-h6vhtk-07cc52": {
-   "title": "Post Office Branch - Newcastle Emlyn",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-30T23:59:59+00:00",
-   "published": "2026-12-07T13:35:13+00:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Wales",
-   "summary": "Post Office Ltd is looking for a successful retailer to either purchase the current business or incorporate a Post Office Local into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Local - integrating Post Office services into a vibrant and sustainable retail business, so they can be offered over the same opening hours. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £28,500 - £35,500 per annum.\nFurther information can be found at: https://runapostoffice.co.uk/branch/newcastle-emlyn-post-office-newcastle-emlyn-sa38-9aj?search_term=SA38 9AJ",
-   "link": "https://www.find-tender.service.gov.uk/Notice/115624-2026",
    "first_seen": "2026-12-07"
   },
   "ocds-h6vhtk-07cc54": {
@@ -20551,7 +20255,7 @@
    "buyer": "Maldon Town Council",
    "value": 315000,
    "deadline": "2027-01-15T12:00:00+00:00",
-   "published": "2026-12-30T12:38:49+00:00",
+   "published": "2026-12-31T12:28:13+00:00",
    "category": "",
    "cpv_codes": [
     "77314000"
@@ -20560,7 +20264,7 @@
    "status": "active",
    "region": "East of England",
    "summary": "Maldon Town Council invites tenders from suitably qualified and experienced contractors for the provision of grounds maintenance and floral display services within Maldon, Essex.\nThe contract will commence on 1 April 2027 for an initial period of three years, ending on 31 March 2030, with the option to extend by up to a further two years, subject to satisfactory performance and mutual agreement.\nThe services include:\n- Grounds maintenance of three closed churchyards, two public gardens, four allotment sites and various open spaces.\n- Grass cutting, hedge cutting, shrub and flower bed maintenance and other associated grounds maintenance activities.\n- Provision, planting, installation, watering, maintenance and seasonal removal of summer and autumn/winter floral displays, including hanging b",
-   "link": "https://www.find-tender.service.gov.uk/Notice/122638-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122739-2026",
    "first_seen": "2026-12-12"
   },
   "ocds-h6vhtk-06a2e2": {
@@ -22452,7 +22156,7 @@
    "buyer": "Truro City Council",
    "value": 55000,
    "deadline": "2027-01-29T12:00:00+00:00",
-   "published": "2026-12-17T09:30:56+00:00",
+   "published": "2026-12-31T08:56:13+00:00",
    "category": "",
    "cpv_codes": [
     "45450000"
@@ -22461,7 +22165,7 @@
    "status": "active",
    "region": "North East",
    "summary": "Truro City Council is inviting tenders from suitably qualified and experienced contractors to undertake external refurbishment works at Lower Lemon Street Public Conveniences, Truro, Cornwall.\nThe proposed works include:\nReplacement of the existing roof covering with natural slate.\nRepairs and refurbishment to the roof lantern (cupola).\nRepairs and replacement of fascias, soffits and verges.\nReplacement of rainwater goods.\nReplacement of windows and associated making good.\nExternal render repairs and preparation.\nFull external redecoration.\nAssociated preparatory works, vegetation removal and minor external repairs.\nThe building occupies a prominent location in Truro city centre, above the tidal river at Lemon Quay. Contractors must consider the constraints associated with the building's l",
-   "link": "https://www.find-tender.service.gov.uk/Notice/119539-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122708-2026",
    "first_seen": "2026-12-16"
   },
   "ocds-h6vhtk-07d2aa": {
@@ -23768,23 +23472,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/119113-2026",
    "first_seen": "2026-12-16"
   },
-  "ocds-h6vhtk-07d3e7": {
-   "title": "Post Office Branch - Levernside Road",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-30T23:59:59+00:00",
-   "published": "2026-12-16T11:47:39+00:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Scotland",
-   "summary": "Post Office Ltd is looking for a successful retailer to  either purchase or incorporate a Post Office Main into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Local branch - a dedicated Post Office area, a full range of services. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £8,000 - £14,000 per annum.\nFurther information can be found at: https://runapostoffice.co.uk/branch/levernside-road-post-office-g53-5eb?search_term=G53 5EB",
-   "link": "https://www.find-tender.service.gov.uk/Notice/119114-2026",
-   "first_seen": "2026-12-16"
-  },
   "ocds-h6vhtk-07d3e8": {
    "title": "Clerk of Works services - term agreement",
    "buyer": "South Lakes Housing",
@@ -23823,23 +23510,6 @@
    "region": "East of England",
    "summary": "The requirement is for a totally self contained toilet block with two male cubicles and urinals with two basins, radiator, hand dryer and two lights in one room, and a wheelchair accessible toilet with handrails, baby changing table, basin, hand dryer and radiator. Three toilet roll holders are required. The accessible toilet is to be fully DDA compliant, with an external access ramp and automatic door entry. A set of two steps are anticipated to be required to access the male toilets. An external sounding alarm is to be provided. Solar panels on the roof and battery storage is to provide all necessary electrical power with temperature controlled heating and hot water provided by LPG, such should similarly power a back-up generator. The floors, walls and ceiling are to be easily maintainab",
    "link": "https://www.find-tender.service.gov.uk/Notice/119116-2026",
-   "first_seen": "2026-12-16"
-  },
-  "ocds-h6vhtk-07d3f6": {
-   "title": "Post Office Branch - Brucehill Road",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-30T23:59:59+00:00",
-   "published": "2026-12-16T12:11:48+00:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "Scotland",
-   "summary": "Post Office Ltd is looking for a successful retailer to  either purchase or incorporate a Post Office Local into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Local branch - a dedicated Post Office area, a full range of services. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £8,000 - £14,000 per annum. \nFurther information can be found at: https://runapostoffice.co.uk/branch/brucehill-road-post-office-g82-4ew?search_term=G82 4EW",
-   "link": "https://www.find-tender.service.gov.uk/Notice/119142-2026",
    "first_seen": "2026-12-16"
   },
   "ocds-h6vhtk-07d3ff": {
@@ -30244,23 +29914,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/122073-2026",
    "first_seen": "2026-12-24"
   },
-  "ocds-h6vhtk-07da52": {
-   "title": "Post Office Branch - Long Whatton",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-30T23:59:59+00:00",
-   "published": "2026-12-23T15:27:24+00:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "East Midlands",
-   "summary": "Post Office Ltd is looking for a successful retailer to incorporate a Post Office Local into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Local - integrating Post Office services into a vibrant and sustainable retail business, so they can be offered over the same opening hours. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £8,000 to £14,000 per annum.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/122077-2026",
-   "first_seen": "2026-12-24"
-  },
   "ocds-h6vhtk-07da53": {
    "title": "Term Contract for the Supply of Nuclear Extract",
    "buyer": "University of Dundee",
@@ -30836,6 +30489,225 @@
    "summary": "Competent and creative suppliers are invited to tender for the design, development, and delivery of Food Hygiene and Allergen Awareness Training.",
    "link": "https://www.find-tender.service.gov.uk/Notice/122622-2026",
    "first_seen": "2026-12-30"
+  },
+  "ocds-h6vhtk-078e01": {
+   "title": "UKRI-6270 Mechanical Services",
+   "buyer": "UK Research & Innovation (UKRI)",
+   "value": 7000000.0,
+   "deadline": "2027-01-29T17:00:00+00:00",
+   "published": "2026-12-30T13:09:14+00:00",
+   "category": "",
+   "cpv_codes": [
+    "50712000",
+    "45000000"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "South West",
+   "summary": "The UK Research and Innovation (UKRI) intends to procure a contract for the delivery of Mechanical Services across its estate in Oxfordshire.\nThe purpose of this procurement opportunity is to appoint a specialist supplier to provide Mechanical Engineering and Associated Services via ‘call off’ task orders over the contracted period. \nThe contract will principally cover the Rutherford Appleton Laboratory in Oxfordshire, Chilbolton Observatory in Hampshire, The Cosener’s House in Abingdon and Mary Lyon Centre at MRC Harwell, with provision to include other UKRI-managed sites. The successful supplier will be expected to work safely alongside UKRI-STFC’s and MRC's in-house team within operational scientific environments, delivering high-quality services, asset reliability and value for money.\n",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122646-2026",
+   "first_seen": "2026-12-31"
+  },
+  "ocds-h6vhtk-07dbd4": {
+   "title": "Supply of Good Manufacturing Practice Grade Media for Production",
+   "buyer": "NHS Blood and Transplant",
+   "value": 100000.0,
+   "deadline": "2027-01-29T12:00:00+00:00",
+   "published": "2026-12-30T14:49:22+00:00",
+   "category": "",
+   "cpv_codes": [
+    "33696000"
+   ],
+   "type": "goods",
+   "status": "active",
+   "region": "South West",
+   "summary": "NHS Blood and Transplant is inviting tenders for the supply and delivery of Good Manufacturing Practice grade media in 10 litre and 5 litre containers to its Clinical Biotechnology Centre in Filton. NHS Blood and Transplant intends to award a four-year contract to one supplier.\nInterested suppliers should log in to or register on Atamis and search for opportunity reference C461067 to access the full specification and tender documents.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122670-2026",
+   "first_seen": "2026-12-31"
+  },
+  "ocds-h6vhtk-07dbe3": {
+   "title": "Professional Services Framework",
+   "buyer": "Orbit Group Limited",
+   "value": 169000000.0,
+   "deadline": "2027-02-02T10:00:00+00:00",
+   "published": "2026-12-30T16:13:40+00:00",
+   "category": "",
+   "cpv_codes": [
+    "66171000",
+    "66130000",
+    "66150000",
+    "66180000",
+    "66190000",
+    "66520000",
+    "66600000",
+    "79200000",
+    "79000000",
+    "71311000",
+    "71300000",
+    "71315210",
+    "71320000",
+    "75251110",
+    "79710000",
+    "71320000",
+    "71800000",
+    "71334000",
+    "79900000",
+    "71220000",
+    "71356000",
+    "71220000",
+    "71240000",
+    "71240000",
+    "71541000",
+    "72224000",
+    "71356000",
+    "71541000",
+    "71241000",
+    "71541000",
+    "71244000",
+    "71324000",
+    "71314000",
+    "71314000",
+    "71313000",
+    "71420000",
+    "77000000",
+    "45262640",
+    "90700000",
+    "71313000",
+    "90700000",
+    "71313000",
+    "90700000",
+    "71313000",
+    "71351914",
+    "90700000",
+    "80540000",
+    "90700000",
+    "71313000",
+    "90700000",
+    "71317100",
+    "75251110",
+    "71315300",
+    "71355000",
+    "71315300",
+    "71355000",
+    "71315300",
+    "71355000",
+    "70000000",
+    "73210000",
+    "79400000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Not stated",
+   "summary": "Orbit wish to procure a framework of suitable suppliers to provide Professional Services requirements across its group. This is a closed framework for a term of 4 years. \nOrbit intends to make the Framework Agreement accessible to other eligible public sector organisations to call off contracts from upon commencement of the Framework. \nThe Lots available under this framework are as follows:\nLot 1 - Financial, Audit & Specialist Advisory Services \nLot 2 - People Services \nLot 3 - Civil and Structural Engineering \nLot 4 - Building Services Engineering (M&E)\n           Sub-Lot 4a - Mechanical and Electrical Core Services \n           Sub-Lot 4b - Fire, Compliance and Security Services \n           Sub-Lot 4c - Public Health Engineering Services \n           Sub-Lot 4d - Lift Engineering Consulta",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122696-2026",
+   "first_seen": "2026-12-31"
+  },
+  "ocds-h6vhtk-07dbe8": {
+   "title": "PROVISION OF A WRITTEN TRANSLATION SERVICE FROM ENGLISH (EN) TO WELSH (CY) FOR CWM TAF MORGANNWG UNIVERSITY HEALTH BOARD",
+   "buyer": "Cwm Taf Morgannwg University Health Board",
+   "value": 60000.0,
+   "deadline": "2027-02-05T17:00:00+00:00",
+   "published": "2026-12-31T08:27:24+00:00",
+   "category": "",
+   "cpv_codes": [
+    "79530000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Wales",
+   "summary": "CTMUHB is seeking to procure provision of timely and accurate written translation services from English to Welsh.\nThe need will mainly consist of various corporate reports, patient leaflets, job descriptions and advertisements, meeting minutes, web text and presentation slides. Due to the nature of our work, some of our documents will also be highly technical in nature and will require expertise for translation in all areas of the health and care sector. The provider must therefore be able to deal with highly technical and complex information, such as clinical advice and medical job descriptions, as well as basic content such as for social media or the website.\nAll text must be proof-read before returning it to CTMUHB, ensuring that the text:\n•\tis grammatically correct\n•\tis easy to underst",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122705-2026",
+   "first_seen": "2026-12-31"
+  },
+  "ocds-h6vhtk-07dbf2": {
+   "title": "CBC-2219-T-SM Symmetry Park Biggleswade Shuttle Bus",
+   "buyer": "Central Bedfordshire Council",
+   "value": null,
+   "deadline": "2027-02-05T10:00:00+00:00",
+   "published": "2026-12-31T10:29:06+00:00",
+   "category": "",
+   "cpv_codes": [
+    "60100000",
+    "60112000",
+    "60130000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "East of England",
+   "summary": "Central Bedfordshire Council is seeking a suitable operator to deliver a scheduled shuttle bus service between Biggleswade Interchange, Bus Station and Symmetry Park. The service will operate seven days a week, providing accessible and reliable transport to support connectivity with local employment opportunities and encourage sustainable travel.\nThe Council will provide as much support and information as it can to help guide you through the quotation process. Questions asked together with the response, will be made available to all tenderers, to ensure a fair and consistent approach to all. \nIf there is anything you are not sure about or need clarification on, please use the Correspondence facility within the In-tend electronic tendering system. Last date for receiving questions on the In",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122722-2026",
+   "first_seen": "2026-12-31"
+  },
+  "ocds-h6vhtk-07dbf6": {
+   "title": "Project - Provision of Funeral Director Services",
+   "buyer": "Leeds Teaching Hospitals NHS Trust",
+   "value": 600000.0,
+   "deadline": "2027-02-03T12:00:00+00:00",
+   "published": "2026-12-31T11:08:54+00:00",
+   "category": "",
+   "cpv_codes": [
+    "98371000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Yorkshire and the Humber",
+   "summary": "To Facilitate Hospital Funerals for the Leeds Teaching Hospitals NHS Trust",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122730-2026",
+   "first_seen": "2026-12-31"
+  },
+  "ocds-h6vhtk-07dbf8": {
+   "title": "Pavilions Refurbishment - Jubilee Playing Fields",
+   "buyer": "Alton Town Council",
+   "value": 900000,
+   "deadline": "2027-02-16T23:59:59+00:00",
+   "published": "2026-12-31T12:02:37+00:00",
+   "category": "",
+   "cpv_codes": [
+    "45000000",
+    "50000000",
+    "92000000"
+   ],
+   "type": "works",
+   "status": "active",
+   "region": "North East",
+   "summary": "Refurbishment of two pavilions at Jubilee Playing Fields, Alton.  The Charles Read (predominantly for football) and the Harry Baker (predominantly for cricket).",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122736-2026",
+   "first_seen": "2026-12-31"
+  },
+  "ocds-h6vhtk-07dbfe": {
+   "title": "Operational Due Diligence Consultancy Services",
+   "buyer": "Nest Corporation",
+   "value": 500000,
+   "deadline": "2027-02-15T12:00:00+00:00",
+   "published": "2026-12-31T12:47:34+00:00",
+   "category": "",
+   "cpv_codes": [
+    "79412000",
+    "79412000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "London",
+   "summary": "Operational Due Diligence (ODD) consultancy services to support Nest Invest's oversight of external investment managers and associated fund structures. The services include:\nbespoke ODD reviews of prospective managers\nperiodic and event-driven monitoring of existing managers\nprovision of existing ODD reports\ntargeted and thematic reviews\nattendance at governance meetings\nReviews cover priority risk areas: cyber security and technology, valuation, AI and automation, fraud and financial crime, regulatory compliance, and operational resilience. Reports must be evidence-based, give residual-risk ratings that map to Nest's internal ODD ratings, and set out recommendations and actions. The services do not include a review of Nest's own internal processes. Nest intends to appoint up to two suppli",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122748-2026",
+   "first_seen": "2026-12-31"
+  },
+  "ocds-h6vhtk-07dc00": {
+   "title": "External Audit Services",
+   "buyer": "Nacro",
+   "value": null,
+   "deadline": "2027-05-21T23:59:59+01:00",
+   "published": "2026-12-31T12:50:14+00:00",
+   "category": "",
+   "cpv_codes": [
+    "79212000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "Not stated",
+   "summary": "Nacro invites eligible, experienced audit firms to tender for independent external audit services. The appointment will support the Board of Trustees and Finance, Risk and Audit Committee (FRAC) in financial reporting and assurance. The objectives are high-quality, proportionate, risk-focused audit; reliable delivery; effective challenge; and demonstrable value for money.\nThe procurement is intended to lead to a recommendation from FRAC to the Board and a formal auditor appointment at the September 2027 AGM, subject to applicable law and Nacro's governing documents. The contract and statutory appointment are distinct: no procurement decision overrides statutory appointment formalities. The first audit will relate to the year ending 31 March 2028. Extensions are at Nacro's discretion, subje",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122751-2026",
+   "first_seen": "2026-12-31"
   }
  }
 }

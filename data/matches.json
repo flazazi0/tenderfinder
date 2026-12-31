@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-30T12:58:51.320479+00:00",
+ "updated": "2026-12-31T13:18:10.640395+00:00",
  "tenders": [
+  {
+   "title": "Operational Due Diligence Consultancy Services",
+   "buyer": "Nest Corporation",
+   "region": "London",
+   "value": 500000,
+   "deadline": "2027-02-15T12:00:00+00:00",
+   "first_seen": "2026-12-31",
+   "category": "",
+   "score": 3,
+   "why": "Financial management consultancy",
+   "summary": "Operational Due Diligence (ODD) consultancy services to support Nest Invest's oversight of external investment managers and associated fund structures. The services include:\nbespoke ODD reviews of prospective managers\nperiodic and event-driven monitoring of existing managers\nprovision of existing ODD reports\ntargeted and thematic reviews\nattendance at governance meetings\nReviews cover priority risk areas: cyber security and technology, valuation, AI and automation, fraud and financial crime, regulatory compliance, and operational resilience. Reports must be evidence-based, give residual-risk ratings that map to Nest's internal ODD ratings, and set out recommendations and actions. The services do not include a review of Nest's own internal processes. Nest intends to appoint up to two suppli",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122748-2026"
+  },
+  {
+   "title": "External Audit Services",
+   "buyer": "Nacro",
+   "region": "Not stated",
+   "value": null,
+   "deadline": "2027-05-21T23:59:59+01:00",
+   "first_seen": "2026-12-31",
+   "category": "",
+   "score": 1,
+   "why": "\"value for money\" in summary",
+   "summary": "Nacro invites eligible, experienced audit firms to tender for independent external audit services. The appointment will support the Board of Trustees and Finance, Risk and Audit Committee (FRAC) in financial reporting and assurance. The objectives are high-quality, proportionate, risk-focused audit; reliable delivery; effective challenge; and demonstrable value for money.\nThe procurement is intended to lead to a recommendation from FRAC to the Board and a formal auditor appointment at the September 2027 AGM, subject to applicable law and Nacro's governing documents. The contract and statutory appointment are distinct: no procurement decision overrides statutory appointment formalities. The first audit will relate to the year ending 31 March 2028. Extensions are at Nacro's discretion, subje",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122751-2026"
+  },
   {
    "title": "Proposed Contract for Water Play Feasibility Study Brief",
    "buyer": "Redditch Borough Council",

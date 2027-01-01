@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-31T13:18:10.640395+00:00",
+ "last_run": "2027-01-01T13:49:35.805900+00:00",
  "tenders": {
   "ocds-h6vhtk-06f452": {
    "title": "UK DTE Projects (various upcoming)",
@@ -2719,23 +2719,6 @@
    "summary": "This tender opportunity has been issued by Aspire Academy Trust (the Trust) and Tenderers are invited to tender for the provision of grounds maintenance services (the Service). Full details of all contract requirements are given in document - Document 2. Specification of Requirement. The Trust requires the Contractor to deliver the Service in full compliance with horticultural best practice, the Service Specification, and all associated tender documentation and ensure that service delivery is consistent across all sites. The Contractor shall be responsible for the provision of appropriately qualified and experienced horticultural personnel to undertake the Service.",
    "link": "https://www.find-tender.service.gov.uk/Notice/120459-2026",
    "first_seen": "2026-11-03"
-  },
-  "ocds-h6vhtk-07962c": {
-   "title": "Ground Maintenance",
-   "buyer": "Stoke Golding Parish Council",
-   "value": 90000.0,
-   "deadline": "2026-12-31T23:59:00+00:00",
-   "published": "2026-11-03T09:47:28+00:00",
-   "category": "Repair and maintenance services",
-   "cpv_codes": [
-    "50000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "North East",
-   "summary": "Ground maintenance tender to include two cemeteries and a church yard , recreational ground and open spaces around the village",
-   "link": "https://www.find-tender.service.gov.uk/Notice/104024-2026",
-   "first_seen": "2026-11-04"
   },
   "ocds-h6vhtk-079642": {
    "title": "Goods-Framework-Water Industry Fittings",
@@ -6836,24 +6819,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/111429-2026",
    "first_seen": "2026-11-24"
   },
-  "ocds-h6vhtk-07c29d": {
-   "title": "Lift Maintenance at Science Museum Group",
-   "buyer": "Science Museum Group",
-   "value": 325000,
-   "deadline": "2026-12-31T17:00:00+00:00",
-   "published": "2026-11-24T14:19:55+00:00",
-   "category": "",
-   "cpv_codes": [
-    "50750000",
-    "50750000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "London",
-   "summary": "The Science Museum wishes to establish a contract for the provision of Lift Maintenance Services at its Science Mueum site in London and Science & Innovation Park in  Wroughton.  The scope includes Electric traction passenger, goods and goods/passenger lifts, Platform lifts and Escalators.\nThe contract term will be 3 years with the option to extend by a further 2 years.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/111228-2026",
-   "first_seen": "2026-11-24"
-  },
   "ocds-h6vhtk-07b2a1": {
    "title": "Provisions",
    "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
@@ -7984,23 +7949,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/112086-2026",
    "first_seen": "2026-11-26"
   },
-  "ocds-h6vhtk-07c49d": {
-   "title": "MRC LMB Automated Ultramicrotome",
-   "buyer": "UK Research & Innovation (UKRI)",
-   "value": 113000.0,
-   "deadline": "2026-12-31T17:00:00+00:00",
-   "published": "2026-11-26T12:28:58+00:00",
-   "category": "",
-   "cpv_codes": [
-    "38000000"
-   ],
-   "type": "goods",
-   "status": "active",
-   "region": "East of England",
-   "summary": "The provision of an Automated Ultramicrotome system",
-   "link": "https://www.find-tender.service.gov.uk/Notice/112096-2026",
-   "first_seen": "2026-11-26"
-  },
   "ocds-h6vhtk-07c4a0": {
    "title": "ID 5827808 - DfI - Rathlin Island Ferry Service Provision",
    "buyer": "Department for Infrastructure (DfI)",
@@ -8555,29 +8503,6 @@
    "link": "https://www.find-tender.service.gov.uk/Notice/120059-2026",
    "first_seen": "2026-11-27"
   },
-  "ocds-h6vhtk-07c511": {
-   "title": "Apprenticeship Suppliers Flexible Framework",
-   "buyer": "West Sussex County Council",
-   "value": 50000000.0,
-   "deadline": "2027-01-01T12:00:00+00:00",
-   "published": "2026-11-26T16:58:18+00:00",
-   "category": "",
-   "cpv_codes": [
-    "80000000",
-    "80000000",
-    "80000000",
-    "80000000",
-    "80000000",
-    "80000000",
-    "80000000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "South East",
-   "summary": "West Sussex County Council are creating a new Flexible Framework for Apprenticeships under 'Light Touch' to onboard training delivery providers. This framework is intended to establish a flexible and high-quality pool of approved Apprenticeship Suppliers who can deliver a broad range of services across defined Lots:\nLot 1 Health & Social Care\nLot 2 Education, Early Years & Community Support\nLot 3 Business, Administration & Management\nLot 4 Digital, Technology & Data\nLot 5 Creative, Cultural, Media, Marketing & Design\nLot 6 Engineering, Construction, Built Environment, Transport,\nEnvironment & Sustainability\nLot 7 Public Services, Legal, Compliance, Procurement, Protective\nServices & Community Safety\nThe total contract value is £50 million, this has been split between all lots as an estimat",
-   "link": "https://www.find-tender.service.gov.uk/Notice/112313-2026",
-   "first_seen": "2026-11-27"
-  },
   "ocds-h6vhtk-06f519": {
    "title": "REGIONAL INTEGRATED PEST MANAGEMENT SERVICE FOR HYWEL DDA UNIVERSITY HEALTH BOARD AND SWANSEA BAY UNIVERSITY HEALTH BOARD",
    "buyer": "Hywel Dda University Health Board",
@@ -8903,7 +8828,7 @@
    "buyer": "Greater Manchester Combined Authority",
    "value": 3600000,
    "deadline": "2027-01-15T12:00:00+00:00",
-   "published": "2026-11-27T12:12:59+00:00",
+   "published": "2026-12-31T14:47:25+00:00",
    "category": "",
    "cpv_codes": [
     "35111100"
@@ -8912,7 +8837,7 @@
    "status": "active",
    "region": "North West",
    "summary": "Greater Manchester Combined Authority on behalf of Greater Manchester Fire and Rescue Service requires the supply of breathing apparatus, including associated equipment and services.",
-   "link": "https://www.find-tender.service.gov.uk/Notice/112550-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122764-2026",
    "first_seen": "2026-11-27"
   },
   "ocds-h6vhtk-06e92d": {
@@ -16415,7 +16340,7 @@
    "buyer": "Thanet District Council",
    "value": 148949.0,
    "deadline": "2027-01-20T14:00:00+00:00",
-   "published": "2026-12-07T16:59:37+00:00",
+   "published": "2026-12-31T17:48:34+00:00",
    "category": "",
    "cpv_codes": [
     "34928470",
@@ -16427,7 +16352,7 @@
    "status": "active",
    "region": "South East",
    "summary": "Thanet District Council is seeking an experienced multidisciplinary Exhibition and Interpretation Design team to transform the Ramsgate Clock House into an engaging and inspiring exhibition space that brings its rich museum collection to life, telling its unique stories. As a Grade II* Listed landmark and a vital catalyst for local heritage-led regeneration, the Clock House has been through a refurbishment, including sensitive restoration. This next phase of robust community co-curation, and exceptional design standards across RIBA Stages 2 to 7 will reactivate this iconic harbourside building into a sustainable, accessible, and vibrant cultural hub for residents and visitors.\nThanet District Council is now seeking to appoint an Exhibition Design and Interpretation Consultant to develop de",
-   "link": "https://www.find-tender.service.gov.uk/Notice/115814-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122789-2026",
    "first_seen": "2026-12-07"
   },
   "ocds-h6vhtk-07ccc0": {
@@ -19938,7 +19863,7 @@
    "buyer": "Science Museum Group",
    "value": 150000,
    "deadline": "2027-02-10T23:59:00+00:00",
-   "published": "2026-12-11T15:37:34+00:00",
+   "published": "2026-12-31T15:39:10+00:00",
    "category": "",
    "cpv_codes": [
     "92521000",
@@ -19954,7 +19879,7 @@
    "status": "active",
    "region": "North West",
    "summary": "The Technicians Gallery project is a partnership with the Gatsby Charitable Foundation and offers a wonderful opportunity to fulfil the mission of both organisations, while complementing the UK government’s Industrial Strategy and Greater Manchester Local Industrial Strategy. Both the Museum and Gatsby are committed to strengthening the country’s science and engineering skills. This project addresses this concern through promoting technicians and technician careers, both highlighting the current shortage in the workforce, and opening up science and engineering opportunities to an audience that often feels this path is closed to them. \nSMG is seeking suitably qualified and experienced suppliers to design and deliver digital interactives for the gallery. This tender is divided into four sepa",
-   "link": "https://www.find-tender.service.gov.uk/Notice/117780-2026",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122772-2026",
    "first_seen": "2026-12-11"
   },
   "ocds-h6vhtk-06df7e": {
@@ -24955,23 +24880,6 @@
    "region": "Not stated",
    "summary": "NHS Blood and Transplant (NHSBT) are undertaking a procurement process for the supply of devices and associated consumables and services for Point of Care (POC) Haemoglobin (Hb) testing devices. The POC Hb testing devices are required to deliver a Hb result immediately, in order to assess the donor's eligibility to donate. The device will be required to provide a Hb result from both capillary and venous blood samples. As a general overview of the requirement, the supplier(s) will be responsible for:\na) Provision of POC Hb devices;\nb) Provision of consumables, quality control consumables and cleaning consumables;\nc) Packaging and transportation to NHSBT;\nd) Provision of Repair, Maintenance and Calibration (as applicable to the device); and\ne) Provision of training and support.\nFull details ",
    "link": "https://www.find-tender.service.gov.uk/Notice/119755-2026",
-   "first_seen": "2026-12-18"
-  },
-  "ocds-h6vhtk-07d55e": {
-   "title": "Post Office Branch - Hollyhedge Road",
-   "buyer": "Post Office Limited",
-   "value": null,
-   "deadline": "2026-12-31T23:59:59+00:00",
-   "published": "2026-12-17T12:57:09+00:00",
-   "category": "",
-   "cpv_codes": [
-    "64114000"
-   ],
-   "type": "services",
-   "status": "active",
-   "region": "North West",
-   "summary": "Post Office Ltd is looking for a successful retailer to incorporate a Post Office Main into their existing or proposed business.\nThe offer available in this Post Office would be:\nPost Office Main branch - a dedicated Post Office area, a full range of services. The exact layout and design will be agreed with you to suit your business.\nEstimated Post Office fees:\nIn the current location in the range of £62,100 - £69,000 per annum.\nFurther information can be found at: https://runapostoffice.co.uk/branch/hollyhedge-road-post-office-manchester-m22-4qn",
-   "link": "https://www.find-tender.service.gov.uk/Notice/119757-2026",
    "first_seen": "2026-12-18"
   },
   "ocds-h6vhtk-07d565": {
@@ -30708,6 +30616,58 @@
    "summary": "Nacro invites eligible, experienced audit firms to tender for independent external audit services. The appointment will support the Board of Trustees and Finance, Risk and Audit Committee (FRAC) in financial reporting and assurance. The objectives are high-quality, proportionate, risk-focused audit; reliable delivery; effective challenge; and demonstrable value for money.\nThe procurement is intended to lead to a recommendation from FRAC to the Board and a formal auditor appointment at the September 2027 AGM, subject to applicable law and Nacro's governing documents. The contract and statutory appointment are distinct: no procurement decision overrides statutory appointment formalities. The first audit will relate to the year ending 31 March 2028. Extensions are at Nacro's discretion, subje",
    "link": "https://www.find-tender.service.gov.uk/Notice/122751-2026",
    "first_seen": "2026-12-31"
+  },
+  "ocds-h6vhtk-07dc0c": {
+   "title": "Provision of training targeted to the London Borough of Sutton Adult & Childrens Social Care Workforce - 2027-2029",
+   "buyer": "London Borough of Sutton",
+   "value": 300000,
+   "deadline": "2027-01-27T12:00:00+00:00",
+   "published": "2026-12-31T15:15:35+00:00",
+   "category": "",
+   "cpv_codes": [
+    "80000000",
+    "85000000",
+    "98000000",
+    "80000000",
+    "85000000",
+    "98000000",
+    "80000000",
+    "85000000",
+    "98000000",
+    "80000000",
+    "85000000",
+    "98000000",
+    "80000000",
+    "85000000",
+    "98000000",
+    "80000000",
+    "85000000",
+    "98000000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "London",
+   "summary": "The London Borough of Sutton (\"The Authority\") is seeking to commission Supplier(s) for the delivery of high standard targeted training courses in four specific areas: adult health and  social care, social work and related professional development, safeguarding competency  requirements, and statutory foster care training requirements. \nOur programmes are targeted to Council staff, safeguarding partners and the wider private sector,  voluntary and independent sector. \nWe aim to meet a broad range of needs which include those  who require basic awareness training, continuous professional development and advanced and  specialist training for practice leaders, managers and strategic roles.",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122769-2026",
+   "first_seen": "2027-01-01"
+  },
+  "ocds-h6vhtk-07dc12": {
+   "title": "URS and Envac Waste & Recycling Collection Services",
+   "buyer": "London Borough of Barking and Dagenham",
+   "value": 280000,
+   "deadline": "2027-01-25T12:00:00+00:00",
+   "published": "2026-12-31T15:58:22+00:00",
+   "category": "",
+   "cpv_codes": [
+    "90511000",
+    "90512000"
+   ],
+   "type": "services",
+   "status": "active",
+   "region": "London",
+   "summary": "The Council intends to appoint a suitable specialist Contractor to provide waste and recycling collection services from Underground Refuse Storage (URS) systems on the Gascoigne Estate, Barking, and the Envac pneumatic waste collection system at Barking Riverside. The Contractor will provide all specialist vehicles, equipment, labour and management needed to deliver a safe, efficient and compliant service in line with relevant legislation and Council requirements. The contract will commence on 1 March 2027 for a period of one (1) year, and the service must be flexible enough to accommodate new sites, changes in waste volumes and additional collection frequencies.\nFurther information and tender documents are available on our e-tendering portal https://lbbd.bravosolution.co.uk/web/login.shtm",
+   "link": "https://www.find-tender.service.gov.uk/Notice/122778-2026",
+   "first_seen": "2027-01-01"
   }
  }
 }
